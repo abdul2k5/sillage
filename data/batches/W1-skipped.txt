@@ -1,0 +1,99 @@
+Chanel Bleu de Chanel (Eau de Toilette): Chanel's own description (citrus, grapefruit, pink pepper, ginger / cedar, vetiver / incense, sandalwood, labdanum) and Nordstrom's pyramid (vetiver and pink pepper top, ginger base) tier the notes differently; chanel.com refuses page fetches.
+Chanel Chance Eau Tendre: Chanel gives only grapefruit, quince, jasmine, white musk untiered; the one retailer pyramid (Nordstrom set: citron, jasmine / teakwood / amber) does not contain the brand's notes.
+Valentino Born in Roma Uomo Intense: the brand's US page puts nutmeg and lavandin in the heart, the .com page lavandin only.
+Valentino Born in Roma Uomo Coral Fantasy: the brand's pyramid (apple / sage / tobacco) and its own key notes (apple, sage, cinnamon) disagree.
+Valentino Voce Viva: the brand's pages disagree on whether jasmine and ginger are in the composition.
+Valentino Born in Roma Donna Yellow Dream: the brand's US page sells it as Eau de Parfum, the international page as Eau de Toilette.
+Valentino Born in Roma Uomo Extradose: one brand page has spices, bergamot, mandarin / lavandin / vetiver, guaiac; the Extradose page names ginger and lavender instead.
+Valentino Born in Roma Purple Melancholia (Donna and Uomo): Donna's notes are given without clear tiers and the brand classifies it differently on its two sites; Uomo is sold as Eau de Toilette on one page and Eau de Parfum on another.
+Valentino Born in Roma Ruby Uomo: base given only as a "woody cream accord", no real base note.
+Valentino Uomo Born in Roma Rendez-Vous The Gold: discontinued, brand page is garbled.
+Givenchy Gentleman (Eau de Toilette): the brand's note list puts lavender in the heart, its own copy calls it a top note, and the Italian page puts it in the base.
+Givenchy Gentleman Boisée: the brand's pages give two hearts (iris, peru balsam vs iris, cedar, cacao).
+Givenchy L'Interdit (Eau de Toilette): the brand's note list gives bigarade orange as the only top note, its own copy says orange, bergamot and mandarin.
+Givenchy Gentleman Eau de Toilette Intense: the brand's US note list has bergamot and cardamom on top, the UK and French pages add basil.
+Givenchy Irresistible Eau de Toilette Fraîche: only a partial pyramid was readable (heart given as an addition to another version).
+Givenchy Very Irrésistible (Eau de Toilette): the brand's product page (blackcurrant, violet leaf, basil verbena / rose, star anise / magnolia) and its gift-set page (star anise top, rose heart, no base) disagree.
+Givenchy Gentlemen Only: the base is given only as a "skin accord".
+Givenchy Pi: heart is the fantasy note "Infinium", and the brand's gift sets tier the notes differently from the product page.
+Givenchy Dahlia Divin: the brand's US/UK pages give a jasmine heart, the French-language page jasmine and rose.
+Givenchy Givenchy Pour Homme: the brand's pyramid (davana / olibanum wood / cedar) and its own copy (adds cardamom or coriander) disagree.
+Givenchy Ange ou Démon Le Secret: base given only as "blond wood".
+Prada Luna Rossa Black: Prada lists the notes flat (bergamot, angelica, amber wood, coumarin, patchouli) with no pyramid.
+Prada L'Homme (Eau de Toilette): Prada gives a flat list; its copy puts neroli in the base and amber/iris in the heart, its key notes are pepper, geranium, patchouli.
+Prada L'Homme L'Eau: Prada gives a flat note list only.
+Prada Luna Rossa (Eau de Toilette): no complete pyramid on Prada's pages.
+Prada Luna Rossa Sport: Prada gives only base notes plus a flat list.
+Prada Paradoxe Virtual Flower: Prada's note fields (bergamot / jasmine / musk) and its own copy (adds neroli and ambrette) disagree.
+Prada Candy: Prada describes only a musk, benzoin, caramel accord, no pyramid.
+Prada Infusion d'Iris: Prada's US listing (iris / neroli, mandarin / benzoin) and worldwide listing (mandarin, neroli, galbanum / orris / cedar, benzoin, incense) disagree.
+Prada Infusion de Mandarine: Prada's product page (mandarin / bitter orange, orange blossom / musk) and collection page (adds neroli, opoponax, no musk) disagree.
+Prada Amber Pour Homme: Prada gives a flat note list only.
+Dior Miss Dior (Eau de Parfum): Selfridges (lily of the valley, peony, iris / rose / musk, vanilla, benzoin, tonka, sandalwood) and Dillard's (rose / vanilla, tonka / sandalwood, patchouli, rosewood) disagree; no brand pyramid found.
+Dior Sauvage (Eau de Parfum): Dior's page (bergamot top, vanilla heart), Selfridges and Harrods all tier the notes differently.
+Dior Dior Homme Parfum: no listing gives base notes.
+Dior Miss Dior Blooming Bouquet: Dior's regional pages differ (bergamot vs sweet pea and bergamot top; some add white cedar to the heart).
+Dior Sauvage Eau Forte: Dior describes the notes in tiers but gives no concentration that fits the catalog's list.
+Dior Poison Girl: Dior's pages mix Eau de Toilette and Eau de Parfum copy and give no single pyramid.
+Dior Fahrenheit Parfum: Dior's pages give no top note and disagree on where the leather sits.
+Dior Dior Homme Cologne: Dior describes grapefruit blossom, bergamot and musk without tiers.
+Dior J'adore Parfum d'Eau: Dior describes neroli, jasmine and magnolia without tiers.
+Dior Miss Dior Parfum: only the solid-perfume page has a pyramid; the spray's own pyramid was not found.
+Dior Hypnotic Poison (Eau de Parfum): Dior gives no top note and no single pyramid.
+Gucci Guilty Elixir de Parfum Pour Homme: Selfridges, Harrods, Sephora and Macy's give four different pyramids; Gucci's page names only benzoin.
+Gucci Bloom Ambrosia di Fiori: Gucci lists the notes without tiers.
+Gucci Bloom Ambrosia d'Oro: Gucci's pyramid is mostly trade-named materials (Golden Globe, Poison Charmer NaturePrint, Romandolide) that can't be written as notes.
+Gucci Guilty Absolute (Pour Homme, 2017): Gucci describes a linear structure with no pyramid.
+Prada Paradigme: Prada's product page (bergamot / geranium / ambery woods) and its Paradigme page (opening of peru balsam, benzoin, guaiac; geranium, bergamot, musk heart) disagree.
+Prada Paradigme Le Parfum: Prada's note fields (geranium / leather-vanilla / Amberever) and its own copy (peru balsam, benzoin, guaiac in the opening) disagree.
+Prada La Femme (Eau de Parfum): flat note list only. La Femme Intense: Prada's regional pages tier the notes differently.
+Prada L'Homme Intense: flat note list; Prada's copy puts tonka both at the top and in the heart.
+Prada L'Homme Absolu: no notes found on Prada's pages.
+Prada Infusion de Gingembre: Prada's pyramid has a vetiver base, its own copy calls it a musk and citrus base.
+Prada Infusion de Fleur d'Oranger: Prada's product page (neroli / orange blossom / jasmine, sandalwood) and Les Infusions page (adds mandarin, no sandalwood) disagree.
+Prada Infusion de Rose: flat note list only.
+Valentino Valentina: discontinued; its key-notes list (adds orange blossom) disagrees with its pyramid.
+Chanel Coco Noir: Chanel's page (bergamot top), Nordstrom (grapefruit, bergamot) and Dillard's (grapefruit) disagree on the top; bases differ too.
+Chanel Gabrielle (Eau de Parfum): no listing gives a top or base note.
+Chanel Allure Homme Sport Eau Extrême: Chanel and retailers give only untiered key notes.
+Chanel Allure Homme (Eau de Toilette): Chanel's page (bergamot / vetiver, black pepper) and Nordstrom/Dillard's (mandarin, coriander / tonka, labdanum / black pepper) disagree.
+Chanel Chance (Eau de Toilette): Chanel lists the notes without tiers.
+Chanel Antaeus: Chanel lists the notes without tiers.
+Chanel Chance Eau Vive: only a Nordstrom pyramid, not checked against Chanel; Nordstrom's Chanel pyramids proved unreliable (Chance Eau Tendre).
+Dior Dior Addict (Eau de Parfum): Harrods (silkwood blossom, mandarin, orange blossom / cereus, rose / vanilla, sandalwood, tonka) and Nordstrom/Dior copy (orange blossom / jasmine / vanilla) disagree.
+Dior Dune: Dior's US page (blackcurrant, mandarin / rose, jasmine / woody accord) and Swiss page (peony heart, vanilla base) disagree.
+Dior Joy (Eau de Parfum): Dior gives no full pyramid. Joy Intense: Dior's regional pages disagree on the base.
+Dior J'adore (Eau de Toilette): no base notes on Dior's pages.
+Chanel Bleu de Chanel Parfum: Nordstrom prints the same pyramid for the Parfum and the Eau de Toilette (reused), and Chanel gives no tiers.
+Chanel Coco Mademoiselle Intense: no pyramid from Chanel or retailers.
+Chanel Chance Eau Fraîche (Eau de Toilette): flat note list only.
+Chanel Allure (Eau de Parfum): flat note list only.
+Dior Dior Homme Original: Dior's pages give a top note and base note only.
+Dior Poison (Eau de Toilette): Dior names a top and base note but does not label the heart.
+Dior Oud Ispahan: Dior describes only oud and rose, no pyramid.
+Dior Gris Dior: Dior lists citrus, rose, violet, oakmoss without tiers.
+Dior Fahrenheit Parfum: Dior's Parfum pages give no tiers.
+Prada Candy Kiss: Prada describes a musk accord with vanilla and orange blossom, no pyramid.
+Dior Pure Poison: Dior names heart and base notes but no top note.
+Dior Poison Girl (Eau de Toilette): Dior's pages describe phases without a labelled pyramid, and its page titles mix Eau de Toilette and Eau de Parfum.
+Prada Infusion d'Oeillet: Prada's Middle East page (mandarin, clove / patchouli / sandalwood) and Netherlands page (flat list with styrax and vanilla) disagree.
+Prada Infusion de Santal Chai: the pyramid is accords only (chai latte accord, creamy sandalwood accord).
+Chanel Sycomore: Chanel's UK copy (juniper, pink pepper, aldehydes / vetiver, tobacco) and a US Q&A pyramid (pink pepper, juniper / vetiver, cypress, violet / sandalwood, balsams) disagree.
+Chanel Coromandel: Chanel lists patchouli, incense, benzoin without tiers.
+Chanel Pour Monsieur: Chanel describes the notes without tiers.
+Valentino Uomo Noir Intense: discontinued, and its key-ingredient list (patchouli, tonka, leather) disagrees with its pyramid.
+Dior J'adore Intense: Dior's Indonesian page (woody notes, vanilla base) and US/international pages (sandalwood, vanilla base) disagree.
+Chanel Cristalle (Eau de Toilette): Chanel gives only a prose progression (citrus / hyacinth, honeysuckle / jasmine trail), no listed pyramid.
+Chanel N°5 (Eau de Toilette): Nordstrom (ylang-ylang, aldehydes top) and Chanel's pages (ylang-ylang, neroli top; newer copy rose, jasmine, ylang-ylang) disagree.
+Chanel Gabrielle Essence: Chanel names four flowers without tiers; no base listed.
+Chanel Coco Mademoiselle (Eau de Toilette): Chanel names top and heart notes but no base notes.
+Chanel Allure Homme Édition Blanche: Chanel names lemon, sandalwood, vetiver, vanilla without tiers.
+Chanel Allure Sensuelle: Chanel names rose, incense, patchouli without tiers.
+Chanel Chance Eau Tendre (Eau de Parfum): no pyramid; Chanel names jasmine and rose only.
+Prada Candy Gloss: Prada describes the layers only in prose and also mentions rose and musk outside them; older product code.
+Prada Candy Florale: no notes named.
+Dior Hypnotic Poison (Eau de Parfum): Harrods' pyramid (jasmine, orange blossom / tonka / vanilla) omits Dior's key notes bitter almond and musk.
+Dior Pure Poison: Harrods' pyramid has a sandalwood, cedar, amber base; Dior names white musk as the base.
+Dior Joy (Eau de Parfum): flat note lists only (Harrods, Selfridges).
+Prada Infusion d'Amande: Prada's 1A1044 listing (bergamot / star anise / almond, sandalwood) and 1A0380 listings (mandarin, bitter almond / star anise, heliotrope / tonka, musk) disagree.
+NOT REACHED (search budget): Chanel still needs 14, Dior 7, Valentino 3, Prada 2. Chanel and Dior rarely publish tiered pyramids, so most of their remaining fragrances are likely to end up here too.

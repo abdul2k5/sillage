@@ -1,0 +1,10 @@
+Yves Saint Laurent Y Le Parfum: sources disagree (brand lists geranium, pine, patchouli, fir balsam as key notes after the reformulation; retailer pyramids show the older grapefruit/lavender/tonka version).
+Yves Saint Laurent La Nuit de L'Homme Bleu Electrique: brand page redirected; only a minor non-listed retailer had a pyramid.
+Yves Saint Laurent Saharienne: retailer page truncated before the notes.
+Yves Saint Laurent Cinema: verified (John Lewis) but left out because the YSL target of 22 was reached.
+Giorgio Armani Prive Bois d'Encens: brand page has only prose (vetiver, cedar, incense), no pyramid; Sephora page moved.
+Giorgio Armani Prive Oud Royal: brand lists only three key notes; no retailer pyramid reachable.
+Emporio Armani In Love With You: retailer page was garbled ("UNKNOWN"), so I could not confirm the product.
+Giorgio Armani Ocean di Gioia: discontinued; left out.
+Giorgio Armani My Way Parfum: Dillard's page failed to load.
+Prada (all 18), Valentino (all 15), Givenchy (all 15): not started. The shared web-search budget for this turn (200 searches across all agents) ran out, so no listings could be found.

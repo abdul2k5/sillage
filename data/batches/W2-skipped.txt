@@ -1,0 +1,98 @@
+Burberry Hero (Eau de Toilette): Burberry names juniper, black pepper, bergamot, cedar without tiers.
+Burberry Her (Eau de Parfum): no pyramid; Burberry gives only prose (berries, violet, jasmine, woods, amber).
+Bvlgari Man in Black (Eau de Parfum): Bvlgari's regional pages disagree (some add iris to the heart, tonka to the base, tobacco to the top).
+Bvlgari Man Terrae Essence: base is only a fantasy 'Terrae accord'.
+Bvlgari Man Wood Essence: Bvlgari's US page (vetiver heart) and India page (guaiac heart) disagree.
+Bvlgari Pour Homme (Eau de Toilette): Bvlgari's Austria page (guaiac, cardamom heart) and US page (guaiac, black pepper heart) disagree.
+Bvlgari Aqva Amara: the heart is only a fantasy 'rich water' accord.
+Bvlgari Man Extreme: Bvlgari's US page (citrus, coriander / cypress, vetiver) and Swiss page (grapefruit, bergamot, cactus / freesia, cardamom) disagree.
+Bvlgari Man (original): Bvlgari's page gives a pyramid but does not state the concentration.
+Bvlgari Goldea (original): only an old press release found.
+Bvlgari Aqva Atlantiqve, Omnia Paraiba: no listing found.
+Hugo Boss Boss Bottled Elixir: the brand's 100ml page (incense / vetiver / cedar) and 50ml page (adds cardamom, patchouli) disagree.
+Hugo Boss Boss Bottled Parfum: only a Selfridges pyramid made of accords (fig tree roots accord, vegetal leather accord); product unavailable.
+Hugo Boss The Scent (Eau de Toilette): the brand gives prose only (ginger, maninka, leather), no pyramid.
+Hugo Boss Boss Bottled Infinite: base given only as 'woody base'; other brand pages give no pyramid.
+Montblanc Legend (Eau de Toilette): Montblanc's product page (lavender, citrus, bergamot / cedar, rose, jasmine / evernyl, sandalwood, tonka) and collection page (oakmoss, bergamot / cedar, pomarose / sandalwood, tonka) disagree.
+Burberry Mr. Burberry (Eau de Parfum): Burberry gives prose only.
+Mugler A*Men (Eau de Toilette): Mugler names patchouli, vanilla, coffee (and lavender on another page) without tiers.
+Kenzo Homme: no listing found.
+Ralph Lauren Polo (green, Eau de Toilette): Ralph Lauren's page (lime, basil, vetiver / leather, tobacco, cedar / balsam, patchouli, oakmoss) and the Dillard's/Macy's gift-set pyramid (pine, thyme, basil / leather, tobacco, tarragon / patchouli, oakmoss, incense) disagree.
+Afnan Supremacy Silver: Afnan's main page (apple, bergamot, oakmoss / pineapple, patchouli, jasmine / musk, ambergris, birch) and Pakistan page (bergamot, cardamom / lavender, geranium / musk, sandalwood, amber) disagree.
+Louis Vuitton Ombre Nomade: Louis Vuitton's US page (oud, benzoin, raspberry) and EU page (oud, benzoin, incense) disagree.
+Maison Francis Kurkdjian Grand Soir: still skipped; Harrods 35ml (vanilla, amber base) and 200ml (tonka, vanilla, amber base) also disagree.
+Tom Ford Ombré Leather Parfum: Harrods (leather / violet leaf / jasmine) and Selfridges (cardamom / leather, jasmine / amber, moss, patchouli) disagree.
+Tom Ford Oud Fleur, Bois Marocain: flat note lists only.
+Parfums de Marly Percival: still skipped (the brand's pages give two versions, see G-skipped.txt).
+Le Labo Fleur d'Oranger 27, Labdanum 18, Baie 19, Ambrette 9: Le Labo gives prose and ingredient lists only, no pyramid.
+Afnan Turathi Blue: Afnan's product pages (bergamot, mandarin / amber, woody / musk, patchouli, spices) and its Saudi blog (bergamot, grapefruit / cedar, lavender / amber, musk) disagree.
+Afnan Turathi Brown: the product page tiers mostly accords (ozonic, woody, fresh spicy, aquatic) and the Pakistan page tiers them differently.
+Afnan Supremacy Noir: Afnan's US page (bergamot, oregano, pepper / amber, labdanum, opoponax / leather, sandalwood, patchouli, oud) and Austria page (pine, juniper, bergamot / leather, patchouli, labdanum / clary sage, amber) disagree.
+Afnan 9PM Night Out (Extrait): pyramid is consistent, but Afnan's pages do not say whether it is men's or unisex.
+Afnan Rare Tobacco, Inara Oud, Modest Une, Tribute Blue, Highness, Zimaya, Musk Abiyad, Ornament: no listing found.
+Afnan 9PM Elixir: afnan.com (nutmeg, elemi, cardamom / pimento, lavandin, leather / cistus, labdanum, patchouli, vanilla) and Afnan's Saudi blog (saffron, cardamom / leather, oud / amber, sandalwood) disagree.
+Afnan Historic Olmeda: consistent pyramid, but no page states its gender.
+Afnan Turathi Electric: pyramid found, but the concentration is not stated and only a Saudi listing gives the gender.
+Afnan Edict Ouddiction: consistent pyramid, but the pages disagree on the concentration (Eau de Parfum vs extrait).
+Afnan Supremacy in Oud: the heart lists a generic 'sweet' note.
+Louis Vuitton Imagination: Louis Vuitton's older pages (amber, black tea, bergamot) and newer pages (ambrox, black tea, neroli, cedar, bergamot, ginger, cinnamon) give different key notes.
+Louis Vuitton (all 15): Louis Vuitton publishes only key notes, never a pyramid; its product pages don't state the concentration; its regional pages give different key notes (L'Immensité, Afternoon Swim, Imagination, Ombre Nomade); and Harrods and Selfridges don't sell it. Nothing could be verified to ADDING.md's standard.
+Burberry Her (Eau de Parfum): Harrods' 100ml and 50ml pages give different pyramids (the 50ml adds cherry, strawberry, vanilla, patchouli, cashmeran, oakmoss).
+Hugo Boss Boss Bottled Tonic: Macy's gives only 'citrus and apple' top and 'woody notes' base.
+Hugo Boss The Collection Bold Incense: the base is olibanum plus a 'charcoal accord' only.
+Hugo Boss The Scent for Her: Macy's/Notino (peach, freesia / osmanthus / cocoa) and a Hugo Boss page (mandarin, pink pepper / orange blossom / cocoa) disagree.
+Hugo Boss HUGO Man: Hugo Boss's pages (green apple, grapefruit, basil; another page pine, lavender, apple) and Notino (lavender, mint top) disagree.
+Montblanc Legend (Eau de Parfum): Montblanc's US product page and its collection page give different notes.
+Montblanc Explorer Platinum, Starwalker: no listing found.
+Bvlgari Tygar, Splendida, Allegra: no listing found.
+Calvin Klein Obsession (women): Calvin Klein's page (mandarin, bergamot / lavender, myrrh, spices / musk, sandalwood, patchouli) and Macy's (adds vanillin, jasmine, orange blossom, oakmoss, amber) disagree.
+Kenzo Power: Kenzo's heart is only 'a floral heart'.
+Tom Ford Eau d'Ombré Leather: flat note list only.
+Mugler Alien Goddess Supra Florale: Mugler's pages disagree on the top (cactus flower vs bergamot).
+Mugler A*Men Pure Havane: flat note list only.
+Afnan Ornament Pour Femme: the heart includes a generic 'Floral', and the concentration is not stated.
+Hugo Boss The Scent Absolute For Her: the coffee, vanilla and vetiver are not clearly tiered.
+Hugo Boss The Scent Elixir Intense (women): Selfridges' product name and Hugo Boss's 'The Scent Elixir' for women may be the same product; naming unclear.
+Montblanc Legend Night: Montblanc's collection page and product page give different pyramids.
+Burberry London for Men, Brit for Him, Goddess Parfum: no listing found.
+Memo Paris Lalibela: the brand's pyramid (freesia, green notes, jasmine / orange blossom, ylang, rose, heliotrope / patchouli, vanilla, musk) omits incense, one of its own headline notes.
+Le Labo Fleur d'Oranger 27: flat note lists only (Harrods, Selfridges, Nordstrom).
+Le Labo Baie 19, Neroli 36, Vetiver 46: no pyramid found.
+Maison Francis Kurkdjian Aqua Celestia Forte, 724 Extrait, Oud Extrait: no listing found.
+Afnan Supremacy Incense: its pyramid is word-for-word the same as Supremacy Noir's US page (bergamot, oregano, pepper / ...), which looks like a copy-paste error.
+Maison Alhambra Philos Pura, Toscano Leather, Jean Lowe Fraîche, Salvo Elixir: only retailer listings, which disagree or give no heart notes.
+Parfums de Marly Galloway, Safanad, Darley: still skipped (the brand's pyramid contradicts its own copy, see G-skipped.txt); Akaster, Byerley, Sedbury: no listing found.
+Maison Francis Kurkdjian Lumière Noire, Féminin Pluriel, Masculin Pluriel: no listing found.
+Ralph Lauren Polo Blue (Eau de Parfum): Ralph Lauren's EDP page shows melon, cucumber, basil (the Eau de Toilette's notes), while Nordstrom shows bergamot / orris / vetiver; a likely mix-up.
+Ralph Lauren Polo 67: Ralph Lauren puts pineapple at the top, Nordstrom puts it in the heart, and Nordstrom's top is mandarin, bergamot, cardamom.
+Ralph Lauren Polo Black Parfum, Polo Supreme Oud: no listing found.
+Le Labo Ylang 49: the only pyramid is on Nordstrom's body lotion and perfume oil pages, not the Eau de Parfum. Tonka 25, Musc 25, Matcha 26, Jasmin 17: no pyramid, prose only.
+Tom Ford Oud Wood Parfum, Lost Cherry Parfum, Bitter Peach Parfum, Noir Extreme Parfum: no listing found with notes.
+Hugo Boss Boss Bottled Infinite: still skipped; Selfridges (apple, mandarin, cinnamon / patchouli, rosemary, lavender / olive wood, sandalwood) puts mandarin at the top, the brand's gift-set page puts it in the heart.
+Montblanc Explorer (new US listing): Montblanc's US product page and its collection page give different Explorer pyramids; the catalog already has Explorer.
+Montblanc Explorer Extreme: Montblanc's US page calls it a Parfum, its CZ/SE pages an Eau de Parfum.
+Montblanc Signature, Individuel: no listing found.
+Burberry Touch, Brit, Weekend: no listing found.
+Afnan Portrait Abstract: Afnan's US/Saudi pages (vetiver, rhubarb, incense / rose, tonka / sandalwood, leather, cedar, amber) and its Pakistan page (marine, bergamot / cedar, vetiver / driftwood, musk) disagree.
+Afnan Portrait Revival: consistent pyramid, but the concentration is unclear (Afnan files it under both Eau de Parfum and Extrait).
+Bvlgari Man Wood Neroli: flat note list only. Allegra Neroli Magnifying: no pyramid.
+Afnan Kingdom, Highness Black, Supremacy Bleu, Musk Blanc, Inara Musk, Souvenir line: no listing found.
+Afnan Supremacy Gold: pyramid found, but the concentration is not stated.
+Montblanc Legend (Eau de Parfum): Nordstrom (bergamot, violet / jasmine, geranium / oakmoss, woods) and Dillard's (violet, bergamot / woods, jasmine / leather, oakmoss) disagree; Montblanc's own pages also disagree.
+Hugo Boss Boss Bottled Elixir: Macy's calls it 'Parfum Intense', Hugo Boss calls it an eau de parfum (and also an eau de toilette on one US page).
+Burberry Her Parfum: Harrods' pyramid is accords only (ambery / cherry / amber accord).
+Burberry Her London Dream, Hero Elixir, Mr. Burberry Element: no listing found.
+Mugler Alien Man, A*Men Ultra Zest, Angel Eau Croisière: flat note lists or prose only; Aura Sensuelle: no listing found.
+Tom Ford Lavender Extreme, Oud Wood Intense, Neroli Portofino Forte: no listing found.
+Kenzo Homme (Eau de Toilette): Kenzo's Belgian/Dutch pages (sandalwood, labdanum base) and German page (sandalwood, oakmoss, vetiver base) disagree.
+Afnan Highness VI: the top includes a generic 'Fresh Spicy', and the product is sold out.
+Afnan Ornament Pour Homme, Inara Oud, Rare Tobacco, Turathi Gold, Highness III: no listing found.
+Hugo Boss HUGO Bold Citrus: no listing found.
+Parfums de Marly Valaya Exclusif: Parfums de Marly's international page and Harrods agree (ambroxan base), but its US page has a white-musk base (see G-skipped.txt).
+Hugo Boss Boss Bottled Pacific: Macy's (sandalwood, cashmere base) and Notino (patchouli, sandalwood, cashmeran base) disagree.
+Maison Alhambra Glacier Bella: only perfume.com, which does not state the concentration. Kismet: two different scents are sold under this name. Tobacco Touch: FragranceX and FragranceNet tier it differently. Bad Femme: no listing found.
+Le Labo Vetiver 46 (again): Nordstrom gives a flat list only; Labdanum 18, Ambrette 9, Baie 19, Neroli 36: prose only.
+Montblanc Explorer Platinum: Notino (violet leaf / sage / cedar) and Macy's (adds grapefruit, clary sage, amber) disagree.
+Hugo Boss Boss Bottled Absolute: Notino merges the heart and base into one list.
+Hugo Boss The Scent Absolute for Him, Bottled Unlimited, HUGO Just Different: no listing found. Montblanc Legend Night, Starwalker, Signature: no listing found.
+NOTE for the next session: Afnan's Pakistan pages (pk.afnan.com) are unreliable; for Lynked Forever and Rare Carbon they describe completely different scents. Supremacy Silver and Portrait Abstract were skipped partly because of a Pakistan page, and are worth re-checking for concentration.

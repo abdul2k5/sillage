@@ -1,0 +1,1260 @@
+[
+{
+"id": "ysl-babycat",
+"brand": "Yves Saint Laurent",
+"name": "Babycat",
+"concentration": "Eau de Parfum",
+"gender": "unisex",
+"family": "Leather",
+"accords": [
+"leather",
+"spicy",
+"vanilla",
+"smoky",
+"woody"
+],
+"top": [
+"pink pepper",
+"black pepper",
+"elemi"
+],
+"heart": [
+"olibanum",
+"saffron"
+],
+"base": [
+"vanilla",
+"cedar",
+"suede"
+],
+"seasons": [
+"autumn",
+"winter"
+],
+"occasions": [
+"evening",
+"special"
+],
+"priceTier": 4,
+"comparedTo": null,
+"source": "https://johnlewis.com/yves-saint-laurent-babycat-eau-de-parfum/p6321564"
+},
+{
+"id": "ysl-lhomme-le-parfum",
+"brand": "Yves Saint Laurent",
+"name": "L'Homme Le Parfum",
+"concentration": "Eau de Parfum",
+"gender": "masculine",
+"family": "Woody",
+"accords": [
+"woody",
+"aromatic",
+"spicy",
+"citrus"
+],
+"top": [
+"lemon"
+],
+"heart": [
+"cardamom",
+"basil",
+"geranium",
+"violet leaf"
+],
+"base": [
+"vetiver",
+"cedar",
+"ambroxan",
+"cashmeran"
+],
+"seasons": [
+"spring",
+"autumn",
+"winter"
+],
+"occasions": [
+"daily",
+"office",
+"evening"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.notino.ie/yves-saint-laurent/lhomme-le-parfum-eau-de-parfum-for-men/"
+},
+{
+"id": "ysl-libre-edt",
+"brand": "Yves Saint Laurent",
+"name": "Libre",
+"concentration": "Eau de Toilette",
+"gender": "feminine",
+"family": "Floral",
+"accords": [
+"floral",
+"aromatic",
+"citrus",
+"musky",
+"vanilla"
+],
+"top": [
+"tangerine",
+"bergamot",
+"lavender"
+],
+"heart": [
+"orange blossom",
+"jasmine",
+"jasmine tea"
+],
+"base": [
+"musk",
+"vanilla",
+"ambergris"
+],
+"seasons": [
+"spring",
+"summer"
+],
+"occasions": [
+"daily",
+"office"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://johnlewis.com/yves-saint-laurent-libre-eau-de-toilette/p5419852"
+},
+{
+"id": "ysl-libre-flowers-and-flames",
+"brand": "Yves Saint Laurent",
+"name": "Libre Flowers & Flames",
+"concentration": "Eau de Parfum",
+"gender": "feminine",
+"family": "Floral",
+"accords": [
+"floral",
+"sweet",
+"vanilla",
+"aromatic"
+],
+"top": [
+"bergamot"
+],
+"heart": [
+"desert lily",
+"palm flower",
+"orange blossom",
+"lavender"
+],
+"base": [
+"vanilla",
+"coconut",
+"monoi",
+"ylang ylang",
+"jasmine"
+],
+"seasons": [
+"spring",
+"summer"
+],
+"occasions": [
+"daily",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.lookfantastic.com/p/yves-saint-laurent-libre-flowers-and-flames-eau-de-parfum-spray-50ml/15373987/"
+},
+{
+"id": "ysl-libre-labsolu-platine",
+"brand": "Yves Saint Laurent",
+"name": "Libre L'Absolu Platine",
+"concentration": "Eau de Parfum",
+"gender": "feminine",
+"family": "Floral",
+"accords": [
+"aromatic",
+"floral",
+"vanilla",
+"citrus",
+"amber"
+],
+"top": [
+"bergamot",
+"mandarin",
+"aldehydes"
+],
+"heart": [
+"orange blossom",
+"white lavender",
+"lavender"
+],
+"base": [
+"vanilla",
+"ambergris"
+],
+"seasons": [
+"spring",
+"autumn",
+"winter"
+],
+"occasions": [
+"evening",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.theperfumeshop.com/yves-saint-laurent/libre-labsolu-platine/eau-de-parfum-spray/p/35330EDPJU"
+},
+{
+"id": "ysl-y-intense",
+"brand": "Yves Saint Laurent",
+"name": "Y Intense",
+"concentration": "Eau de Parfum",
+"gender": "masculine",
+"family": "Aromatic",
+"accords": [
+"aromatic",
+"woody",
+"fresh",
+"spicy",
+"earthy"
+],
+"top": [
+"bergamot",
+"juniper berry",
+"ginger",
+"aldehydes"
+],
+"heart": [
+"lavender",
+"clary sage",
+"geranium",
+"iris"
+],
+"base": [
+"cedar",
+"patchouli",
+"vetiver",
+"ambergris"
+],
+"seasons": [
+"spring",
+"autumn",
+"winter"
+],
+"occasions": [
+"evening",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.theperfumeshop.com/yves-saint-laurent/y-intense/eau-de-parfum-spray/p/77250EDPJU"
+},
+{
+"id": "ysl-mon-paris-intensement",
+"brand": "Yves Saint Laurent",
+"name": "Mon Paris Intensément",
+"concentration": "Eau de Parfum",
+"gender": "feminine",
+"family": "Fruity",
+"accords": [
+"fruity",
+"floral",
+"sweet",
+"musky",
+"vanilla"
+],
+"top": [
+"blackcurrant",
+"raspberry",
+"pear"
+],
+"heart": [
+"rose",
+"peony"
+],
+"base": [
+"patchouli",
+"vanilla",
+"white musk",
+"cashmeran"
+],
+"seasons": [
+"spring",
+"autumn"
+],
+"occasions": [
+"evening",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.fragrancex.com/products/yves-saint-laurent/mon-paris-intensement-perfume"
+},
+{
+"id": "ysl-black-opium-intense",
+"brand": "Yves Saint Laurent",
+"name": "Black Opium Intense",
+"concentration": "Eau de Parfum",
+"gender": "feminine",
+"family": "Gourmand",
+"accords": [
+"gourmand",
+"sweet",
+"vanilla",
+"aromatic",
+"floral"
+],
+"top": [
+"absinthe"
+],
+"heart": [
+"licorice",
+"jasmine sambac",
+"orange blossom"
+],
+"base": [
+"vanilla",
+"sandalwood",
+"coffee"
+],
+"seasons": [
+"autumn",
+"winter"
+],
+"occasions": [
+"evening",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.notino.ie/yves-saint-laurent/black-opium-intense"
+},
+{
+"id": "armani-acqua-di-gio-parfum",
+"brand": "Giorgio Armani",
+"name": "Acqua di Giò",
+"concentration": "Parfum",
+"gender": "masculine",
+"family": "Aromatic",
+"accords": [
+"aromatic",
+"aquatic",
+"citrus",
+"woody",
+"smoky"
+],
+"top": [
+"bergamot",
+"ginger",
+"marine notes"
+],
+"heart": [
+"geranium",
+"rosemary",
+"clary sage"
+],
+"base": [
+"woody notes",
+"patchouli",
+"incense"
+],
+"seasons": [
+"spring",
+"summer",
+"autumn"
+],
+"occasions": [
+"daily",
+"office",
+"evening"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.armani.com/en/giorgio-armani/parfum-acqua-di-gio-100-ml-cod-LE311500-NLP-100ML/"
+},
+{
+"id": "armani-acqua-di-gio-edp",
+"brand": "Giorgio Armani",
+"name": "Acqua di Giò",
+"concentration": "Eau de Parfum",
+"gender": "masculine",
+"family": "Fresh",
+"accords": [
+"aquatic",
+"fresh",
+"aromatic",
+"citrus",
+"earthy"
+],
+"top": [
+"marine notes",
+"green mandarin"
+],
+"heart": [
+"clary sage",
+"lavandin"
+],
+"base": [
+"vetiver",
+"patchouli"
+],
+"seasons": [
+"spring",
+"summer"
+],
+"occasions": [
+"daily",
+"office"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.armanibeauty.co.uk/perfume/mens-perfumes/acqua-di-gio/acqua-di-gio-eau-de-parfum/ww-00845-arm.html"
+},
+{
+"id": "armani-acqua-di-gio-elixir",
+"brand": "Giorgio Armani",
+"name": "Acqua di Giò",
+"concentration": "Elixir",
+"gender": "masculine",
+"family": "Aromatic",
+"accords": [
+"aquatic",
+"citrus",
+"leather",
+"earthy",
+"floral"
+],
+"top": [
+"bergamot",
+"green mandarin"
+],
+"heart": [
+"aquatic notes",
+"violet"
+],
+"base": [
+"patchouli",
+"leather"
+],
+"seasons": [
+"spring",
+"summer",
+"autumn"
+],
+"occasions": [
+"daily",
+"evening",
+"date"
+],
+"priceTier": 4,
+"comparedTo": null,
+"source": "https://www.theperfumeshop.com/armani/acqua-di-gio-elixir/parfum-spray/p/78050PRFJU"
+},
+{
+"id": "armani-acqua-di-gio-intense",
+"brand": "Giorgio Armani",
+"name": "Acqua di Giò Intense",
+"concentration": "Eau de Parfum",
+"gender": "masculine",
+"family": "Fresh",
+"accords": [
+"fresh",
+"aquatic",
+"citrus",
+"fruity",
+"amber"
+],
+"top": [
+"bergamot",
+"green apple"
+],
+"heart": [
+"clary sage",
+"marine notes"
+],
+"base": [
+"amber",
+"woody notes"
+],
+"seasons": [
+"spring",
+"summer"
+],
+"occasions": [
+"daily",
+"office"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.dillards.com/p/giorgio-armani-acqua-di-gio-eau-de-parfum-intense/521724454"
+},
+{
+"id": "armani-acqua-di-gio-profondo-parfum",
+"brand": "Giorgio Armani",
+"name": "Acqua di Giò Profondo",
+"concentration": "Parfum",
+"gender": "masculine",
+"family": "Aromatic",
+"accords": [
+"aquatic",
+"aromatic",
+"earthy",
+"woody",
+"citrus"
+],
+"top": [
+"marine notes",
+"bergamot"
+],
+"heart": [
+"immortelle",
+"violet leaf",
+"lavandin"
+],
+"base": [
+"cistus",
+"vetiver",
+"patchouli",
+"mineral notes"
+],
+"seasons": [
+"spring",
+"summer",
+"autumn"
+],
+"occasions": [
+"daily",
+"evening"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://dillards.com/p/giorgio-armani-acqua-di-gio-profondo-parfum/518939369"
+},
+{
+"id": "armani-code-edt",
+"brand": "Giorgio Armani",
+"name": "Armani Code",
+"concentration": "Eau de Toilette",
+"gender": "masculine",
+"family": "Woody",
+"accords": [
+"woody",
+"citrus",
+"spicy",
+"fresh"
+],
+"top": [
+"citron",
+"olive blossom"
+],
+"heart": [
+"star anise"
+],
+"base": [
+"guaiac wood"
+],
+"seasons": [
+"spring",
+"autumn"
+],
+"occasions": [
+"daily",
+"office",
+"evening"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.theperfumeshop.com/armani/code/eau-de-toilette-spray/p/73360EDTJU"
+},
+{
+"id": "armani-code-edp",
+"brand": "Giorgio Armani",
+"name": "Armani Code",
+"concentration": "Eau de Parfum",
+"gender": "masculine",
+"family": "Amber",
+"accords": [
+"aromatic",
+"sweet",
+"vanilla",
+"citrus",
+"woody"
+],
+"top": [
+"mandarin",
+"bergamot"
+],
+"heart": [
+"rosemary",
+"lavender"
+],
+"base": [
+"tonka bean",
+"cedar",
+"vanilla"
+],
+"seasons": [
+"autumn",
+"winter"
+],
+"occasions": [
+"evening",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.johnlewis.com/giorgio-armani-armani-code-pour-homme-eau-de-parfum/p5539861"
+},
+{
+"id": "armani-code-le-parfum",
+"brand": "Giorgio Armani",
+"name": "Armani Code Le Parfum",
+"concentration": "Parfum",
+"gender": "masculine",
+"family": "Woody",
+"accords": [
+"woody",
+"aromatic",
+"powdery",
+"sweet",
+"citrus"
+],
+"top": [
+"bergamot"
+],
+"heart": [
+"clary sage",
+"iris"
+],
+"base": [
+"tonka bean",
+"cedar"
+],
+"seasons": [
+"autumn",
+"winter",
+"spring"
+],
+"occasions": [
+"evening",
+"date",
+"office"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.johnlewis.com/giorgio-armani-code-le-parfum/p109299116"
+},
+{
+"id": "armani-si-edp",
+"brand": "Giorgio Armani",
+"name": "Sì",
+"concentration": "Eau de Parfum",
+"gender": "feminine",
+"family": "Fruity",
+"accords": [
+"fruity",
+"floral",
+"earthy",
+"sweet"
+],
+"top": [
+"blackcurrant"
+],
+"heart": [
+"rose",
+"freesia"
+],
+"base": [
+"patchouli",
+"oakmoss"
+],
+"seasons": [
+"autumn",
+"winter",
+"spring"
+],
+"occasions": [
+"evening",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.lookfantastic.com/p/armani-si-eau-de-parfum-100ml/11210490"
+},
+{
+"id": "armani-si-passione",
+"brand": "Giorgio Armani",
+"name": "Sì Passione",
+"concentration": "Eau de Parfum",
+"gender": "feminine",
+"family": "Fruity",
+"accords": [
+"fruity",
+"floral",
+"vanilla",
+"sweet",
+"spicy"
+],
+"top": [
+"blackcurrant",
+"pear",
+"pink pepper"
+],
+"heart": [
+"rose",
+"red rose",
+"jasmine",
+"heliotrope"
+],
+"base": [
+"patchouli",
+"vanilla",
+"cedar"
+],
+"seasons": [
+"autumn",
+"winter"
+],
+"occasions": [
+"evening",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://theperfumeshop.com/armani/si-passione/eau-de-parfum-spray/p/28390EDPJU"
+},
+{
+"id": "armani-si-passione-intense",
+"brand": "Giorgio Armani",
+"name": "Sì Passione Intense",
+"concentration": "Eau de Parfum",
+"gender": "feminine",
+"family": "Fruity",
+"accords": [
+"fruity",
+"floral",
+"vanilla",
+"woody"
+],
+"top": [
+"blackcurrant",
+"pear"
+],
+"heart": [
+"jasmine"
+],
+"base": [
+"vanilla",
+"moss"
+],
+"seasons": [
+"autumn",
+"winter"
+],
+"occasions": [
+"evening",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.sephora.co.uk/p/armani-si-passione-intense-eau-de-parfum-50ml"
+},
+{
+"id": "armani-my-way",
+"brand": "Giorgio Armani",
+"name": "My Way",
+"concentration": "Eau de Parfum",
+"gender": "feminine",
+"family": "Floral",
+"accords": [
+"floral",
+"citrus",
+"vanilla",
+"musky",
+"woody"
+],
+"top": [
+"bergamot",
+"orange blossom"
+],
+"heart": [
+"tuberose",
+"jasmine"
+],
+"base": [
+"vanilla",
+"cedar",
+"white musk"
+],
+"seasons": [
+"spring",
+"summer",
+"autumn"
+],
+"occasions": [
+"daily",
+"office",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.armani.com/en/giorgio-armani/eau-de-parfum-my-way-90-ml-cod-LB402700-NLP-90ML/"
+},
+{
+"id": "armani-my-way-intense",
+"brand": "Giorgio Armani",
+"name": "My Way Intense",
+"concentration": "Eau de Parfum",
+"gender": "feminine",
+"family": "Floral",
+"accords": [
+"floral",
+"woody",
+"sweet"
+],
+"top": [
+"orange blossom"
+],
+"heart": [
+"tuberose"
+],
+"base": [
+"sandalwood"
+],
+"seasons": [
+"autumn",
+"winter",
+"spring"
+],
+"occasions": [
+"evening",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.armani.com/en/giorgio-armani/eau-de-parfum-my-way-intense-90-ml-cod-LC647600-NLP-90ML/"
+},
+{
+"id": "armani-my-way-floral",
+"brand": "Giorgio Armani",
+"name": "My Way Floral",
+"concentration": "Eau de Parfum",
+"gender": "feminine",
+"family": "Floral",
+"accords": [
+"floral",
+"citrus",
+"vanilla",
+"musky"
+],
+"top": [
+"orange blossom",
+"green mandarin"
+],
+"heart": [
+"tuberose",
+"neroli"
+],
+"base": [
+"vanilla",
+"white musk"
+],
+"seasons": [
+"spring",
+"summer"
+],
+"occasions": [
+"daily",
+"office"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.johnlewis.com/giorgio-armani-my-way-floral-eau-de-parfum/p109073562"
+},
+{
+"id": "armani-acqua-di-gioia",
+"brand": "Giorgio Armani",
+"name": "Acqua di Gioia",
+"concentration": "Eau de Parfum",
+"gender": "feminine",
+"family": "Fresh",
+"accords": [
+"fresh",
+"citrus",
+"green",
+"aquatic",
+"floral"
+],
+"top": [
+"mint",
+"lemon",
+"green notes"
+],
+"heart": [
+"pink pepper",
+"jasmine sambac",
+"peony"
+],
+"base": [
+"cedar",
+"labdanum",
+"brown sugar"
+],
+"seasons": [
+"spring",
+"summer"
+],
+"occasions": [
+"daily",
+"office"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.harrods.com/en-gb/p/armani-acqua-di-gioia-eau-de-parfum-100ml-000000000002160996"
+},
+{
+"id": "armani-acqua-di-gioia-intense",
+"brand": "Giorgio Armani",
+"name": "Acqua di Gioia Intense",
+"concentration": "Eau de Parfum",
+"gender": "feminine",
+"family": "Floral",
+"accords": [
+"floral",
+"fruity",
+"citrus",
+"woody",
+"musky"
+],
+"top": [
+"bergamot",
+"raspberry",
+"red fruits"
+],
+"heart": [
+"rose",
+"jasmine"
+],
+"base": [
+"cedar",
+"moss",
+"musk"
+],
+"seasons": [
+"spring",
+"summer"
+],
+"occasions": [
+"daily",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.dillards.com/p/giorgio-armani-acqua-di-gioia-eau-de-parfum-intense/518398724"
+},
+{
+"id": "armani-prive-rouge-malachite",
+"brand": "Giorgio Armani",
+"name": "Armani Privé Rouge Malachite",
+"concentration": "Eau de Parfum",
+"gender": "unisex",
+"family": "Floral",
+"accords": [
+"floral",
+"amber",
+"spicy",
+"sweet"
+],
+"top": [
+"tuberose",
+"pink pepper",
+"clary sage"
+],
+"heart": [
+"tuberose",
+"jasmine sambac",
+"ylang ylang",
+"cashmeran",
+"orange blossom",
+"benzoin"
+],
+"base": [
+"amber",
+"tuberose"
+],
+"seasons": [
+"autumn",
+"winter"
+],
+"occasions": [
+"evening",
+"special"
+],
+"priceTier": 4,
+"comparedTo": null,
+"source": "https://www.spacenk.com/uk/fragrance/personal-fragrance/fragrance/rouge-malachite-eau-de-parfum-UK200063467.html"
+},
+{
+"id": "armani-stronger-with-you-edt",
+"brand": "Emporio Armani",
+"name": "Stronger With You",
+"concentration": "Eau de Toilette",
+"gender": "masculine",
+"family": "Amber",
+"accords": [
+"sweet",
+"spicy",
+"vanilla",
+"aromatic",
+"gourmand"
+],
+"top": [
+"cardamom",
+"pink pepper",
+"violet leaf"
+],
+"heart": [
+"sage"
+],
+"base": [
+"vanilla",
+"chestnut"
+],
+"seasons": [
+"autumn",
+"winter"
+],
+"occasions": [
+"daily",
+"evening",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.armani.com/en-ae/emporio-armani/eau-de-toilette-stronger-with-you-100-ml-cod-L5617100-NLP-100ML/"
+},
+{
+"id": "armani-stronger-with-you-parfum",
+"brand": "Emporio Armani",
+"name": "Stronger With You Parfum",
+"concentration": "Parfum",
+"gender": "masculine",
+"family": "Amber",
+"accords": [
+"sweet",
+"aromatic",
+"vanilla",
+"spicy",
+"gourmand"
+],
+"top": [
+"pink pepper",
+"mandarin"
+],
+"heart": [
+"lavender",
+"sage"
+],
+"base": [
+"chestnut",
+"vanilla"
+],
+"seasons": [
+"autumn",
+"winter"
+],
+"occasions": [
+"evening",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.dillards.com/p/giorgio-armani-emporio-armani-stronger-with-you-parfum/519856818"
+},
+{
+"id": "armani-stronger-with-you-powerfully",
+"brand": "Emporio Armani",
+"name": "Stronger With You Powerfully",
+"concentration": "Eau de Parfum",
+"gender": "masculine",
+"family": "Gourmand",
+"accords": [
+"sweet",
+"fruity",
+"gourmand",
+"vanilla",
+"aromatic"
+],
+"top": [
+"cherry"
+],
+"heart": [
+"lavender"
+],
+"base": [
+"chestnut",
+"vanilla"
+],
+"seasons": [
+"autumn",
+"winter"
+],
+"occasions": [
+"evening",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.theperfumeshop.com/armani/stronger-with-you-powerfully/eau-de-parfum-spray/p/74840EDPJU"
+},
+{
+"id": "armani-stronger-with-you-absolutely",
+"brand": "Emporio Armani",
+"name": "Stronger With You Absolutely",
+"concentration": "Parfum",
+"gender": "masculine",
+"family": "Amber",
+"accords": [
+"sweet",
+"woody",
+"aromatic",
+"vanilla",
+"smoky"
+],
+"top": [
+"rum",
+"bergamot",
+"elemi",
+"pink pepper"
+],
+"heart": [
+"lavender",
+"cinnamon"
+],
+"base": [
+"cedar",
+"vanilla",
+"chestnut"
+],
+"seasons": [
+"autumn",
+"winter"
+],
+"occasions": [
+"evening",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.armanibeauty.ae/en/perfume/mens-perfumes/emporio-armani/emporio-armani-stronger-with-you-absolutely/LC601900.html"
+},
+{
+"id": "armani-stronger-with-you-amber",
+"brand": "Emporio Armani",
+"name": "Stronger With You Amber",
+"concentration": "Eau de Parfum",
+"gender": "masculine",
+"family": "Amber",
+"accords": [
+"amber",
+"vanilla",
+"aromatic",
+"sweet"
+],
+"top": [
+"lavender"
+],
+"heart": [
+"amber"
+],
+"base": [
+"vanilla"
+],
+"seasons": [
+"autumn",
+"winter"
+],
+"occasions": [
+"evening",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.theperfumeshop.com/armani/stronger-with-you-amber/eau-de-parfum-spray/p/74340EDPJU"
+},
+{
+"id": "armani-because-its-you",
+"brand": "Emporio Armani",
+"name": "Because It's You",
+"concentration": "Eau de Parfum",
+"gender": "feminine",
+"family": "Floral",
+"accords": [
+"floral",
+"fruity",
+"citrus",
+"musky",
+"vanilla"
+],
+"top": [
+"lemon",
+"neroli",
+"apple"
+],
+"heart": [
+"rose"
+],
+"base": [
+"musk",
+"amberwood",
+"vanilla"
+],
+"seasons": [
+"spring",
+"summer",
+"autumn"
+],
+"occasions": [
+"daily",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.fragrancenet.com/fn/perfume/giorgio-armani/emporio-armani-because-its-you/eau-de-parfum"
+},
+{
+"id": "armani-in-love-with-you-freeze",
+"brand": "Emporio Armani",
+"name": "In Love With You Freeze",
+"concentration": "Eau de Parfum",
+"gender": "feminine",
+"family": "Fruity",
+"accords": [
+"fruity",
+"floral",
+"musky",
+"earthy"
+],
+"top": [
+"cherry"
+],
+"heart": [
+"peony"
+],
+"base": [
+"patchouli",
+"white musk"
+],
+"seasons": [
+"spring",
+"summer"
+],
+"occasions": [
+"daily",
+"date"
+],
+"priceTier": 3,
+"comparedTo": null,
+"source": "https://www.selfridges.com/US/en/cat/giorgio-armani-in-love-with-you-freeze-eau-de-parfum-50ml_R00121372/"
+}
+]

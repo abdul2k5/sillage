@@ -1,0 +1,84 @@
+{
+  "brand": "Sillage Assistant",
+  "networks": [
+    {
+      "name": "sillage_advisor",
+      "front_man": "sillage_advisor",
+      "hocon": "./sillage_advisor.network.json",
+      "description": "Ask me to search the Sillage catalog, find similar scents and cheaper alternatives, compare fragrances side by side and keep your shortlist.",
+      "tags": [
+        "agentified-website",
+        "fragrance",
+        "perfume",
+        "recommendations"
+      ],
+      "sample_queries": [
+        "What's a cheaper alternative to Creed Aventus?",
+        "I love vanilla and tobacco. What should I try for winter evenings?",
+        "Compare Dior Sauvage Elixir and Lattafa Asad.",
+        "Save Lattafa Khamrah to my shortlist.",
+        "Find me a fresh scent for the office in summer, under $100.",
+        "Can you order Baccarat Rouge 540 for me and tell me today's price?"
+      ]
+    }
+  ],
+  "llm_router": {
+    "base_url": "https://api.otari.ai/api/v1",
+    "mock": false,
+    "byok_router": "https://api.otari.ai/api/v1"
+  },
+  "allowed_peers": [],
+  "peer_policy": {
+    "mode": "closed",
+    "deny_origins": [],
+    "note": "Local agents and page-local actions only."
+  },
+  "agent_mcp": {
+    "protocol": "nsdeploy-agent-mcp/v1",
+    "network": "sillage_advisor",
+    "front_man": "sillage_advisor",
+    "available": false,
+    "reason": "This is a static bundle; a public MCP facade requires an application host."
+  },
+  "theme": {
+    "primary": "#6b2d5c"
+  },
+  "linking": {
+    "protocol": "nsdeploy-link/v1",
+    "exports": [
+      {
+        "network": "sillage_advisor",
+        "front_man": "sillage_advisor",
+        "aliases": [
+          "sillage_advisor"
+        ],
+        "url": "sillage_advisor"
+      }
+    ],
+    "imports": [],
+    "link_updates": {
+      "mode": "browser-local"
+    }
+  },
+  "deployment": {
+    "mode": "static",
+    "self_contained_runtime": true,
+    "browser_mock": false,
+    "direct_byok": true,
+    "direct_mcp_requires_cors": true,
+    "public_mcp_facade": false
+  },
+  "actions": {
+    "version": 1,
+    "module": "./site-actions.js",
+    "bridge": "./bridge/action-bridge.html",
+    "agentTools": [
+      "get_finder_state",
+      "search_fragrances",
+      "get_fragrance",
+      "find_similar",
+      "compare_fragrances",
+      "update_shortlist"
+    ]
+  }
+}

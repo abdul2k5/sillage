@@ -1,0 +1,16 @@
+Status: batch stopped early after 6 Tom Ford entries. WebFetch hit its usage limit ("5-hour limit, resets 1:20am Asia/Singapore", 2026-12-11), so no further listings could be read. Everything below was not verified yet, not judged unverifiable.
+Tom Ford Noir de Noir: Harrods 100ml and 50ml pages show no note pyramid; needs another retailer.
+Tom Ford Rose Prick: Harrods 50ml page shows no note pyramid; needs another retailer or the 100ml/30ml page.
+Tom Ford Black Orchid, Noir Extreme, Oud Minerale, Ebene Fume, Tobacco Oud: Harrods pages found, not read (fetch limit).
+Remaining targets not started: Tom Ford (24 more), Le Labo 12, Byredo 12, Maison Margiela 15, Kilian Paris 15, Diptyque 10, Jo Malone 15.
+
+--- H2 run (2026-12-11) ---
+Tom Ford Black Orchid, Noir Extreme, Oud Minerale, Ebene Fume, Noir de Noir, Rose Prick, Tobacco Oud: now verified and added in H2.
+Tom Ford Cafe Rose: Harrods 50ml and 100ml pages carry Myrrhe Mystere's notes (mix-up); FragranceX prose inconsistent with its own FAQ.
+Tom Ford Beau de Jour: perfume.com calls it an eau de toilette while selling the EDP; Harrods pages failed to load.
+Tom Ford Tubereuse Nue: only pyramid found (perfume.com) looks generic and unconfirmed; Harrods pages failed to load.
+Tom Ford Soleil Neige: FragranceX gives two different note lists; Harrods page failed to load.
+Tom Ford Ombre Leather Parfum / Oud Fleur / Bois Marocain / Black Lacquer: no notes page found (Harrods pages lacked notes or were brand listings).
+Le Labo Vetiver 46: Nordstrom notes (sandalwood, clove, incense...) conflict with the brand's description (gaiac, labdanum, cedar).
+Le Labo Gaiac 10: city exclusive, not widely sold.
+Le Labo (4 more), Byredo 12, Maison Margiela 15, Kilian Paris 15, Diptyque 10, Jo Malone 15: not started. The shared WebSearch budget for this turn (200 calls across all agents) ran out, and WebFetch may only open URLs found by search.

@@ -1,0 +1,1490 @@
+[
+ {
+  "id": "lattafa-ishq-al-shuyukh-gold",
+  "brand": "Lattafa",
+  "name": "Ishq Al Shuyukh Gold",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Leather",
+  "accords": [
+   "leather",
+   "sweet",
+   "amber",
+   "vanilla",
+   "spicy"
+  ],
+  "top": [
+   "caramel",
+   "saffron"
+  ],
+  "heart": [
+   "suede",
+   "leather",
+   "tonka bean"
+  ],
+  "base": [
+   "vanilla",
+   "amber",
+   "musk"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/ishq-al-shuyukh-gold"
+ },
+ {
+  "id": "lattafa-ishq-al-shuyukh-silver",
+  "brand": "Lattafa",
+  "name": "Ishq Al Shuyukh Silver",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "fruity",
+   "woody",
+   "spicy",
+   "vanilla"
+  ],
+  "top": [
+   "lemon",
+   "bergamot"
+  ],
+  "heart": [
+   "pineapple",
+   "black pepper"
+  ],
+  "base": [
+   "vanilla",
+   "cedar",
+   "amberwood",
+   "patchouli"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/ishq-al-shuyukh-silver"
+ },
+ {
+  "id": "lattafa-al-noble-ameer",
+  "brand": "Lattafa",
+  "name": "Al Noble Ameer",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Oud",
+  "accords": [
+   "oud",
+   "woody",
+   "spicy",
+   "aromatic",
+   "earthy"
+  ],
+  "top": [
+   "pink pepper",
+   "apple",
+   "rosemary"
+  ],
+  "heart": [
+   "cloves",
+   "floral notes"
+  ],
+  "base": [
+   "oud",
+   "labdanum",
+   "patchouli",
+   "cypress",
+   "vetiver"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/al-noble-ameer"
+ },
+ {
+  "id": "lattafa-al-noble-safeer",
+  "brand": "Lattafa",
+  "name": "Al Noble Safeer",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Amber",
+  "accords": [
+   "spicy",
+   "sweet",
+   "citrus",
+   "musky",
+   "woody"
+  ],
+  "top": [
+   "ginger",
+   "black pepper",
+   "bergamot",
+   "grapefruit"
+  ],
+  "heart": [
+   "heliotrope",
+   "jasmine",
+   "caramel"
+  ],
+  "base": [
+   "musk",
+   "cypriol",
+   "cashmere",
+   "ambergris",
+   "vanilla",
+   "guaiac wood"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/al-noble-safeer"
+ },
+ {
+  "id": "lattafa-velvet-oud",
+  "brand": "Lattafa",
+  "name": "Velvet Oud",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Amber",
+  "accords": [
+   "spicy",
+   "amber",
+   "floral",
+   "musky",
+   "woody"
+  ],
+  "top": [
+   "cinnamon",
+   "spicy notes"
+  ],
+  "heart": [
+   "floral notes"
+  ],
+  "base": [
+   "amber",
+   "musk",
+   "woody notes"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.perfume.com/lattafa/lattafa-velvet-oud/women-perfume"
+ },
+ {
+  "id": "lattafa-musamam-white-intense",
+  "brand": "Lattafa",
+  "name": "Musamam White Intense",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Oud",
+  "accords": [
+   "oud",
+   "spicy",
+   "floral",
+   "amber",
+   "smoky"
+  ],
+  "top": [
+   "saffron",
+   "cardamom"
+  ],
+  "heart": [
+   "oud",
+   "rose",
+   "incense"
+  ],
+  "base": [
+   "amber",
+   "sandalwood",
+   "white musk"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.perfume.com/lattafa/lattafa-musamam-white-intense/men-cologne"
+ },
+ {
+  "id": "lattafa-asad-bourbon",
+  "brand": "Lattafa",
+  "name": "Asad Bourbon",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Amber",
+  "accords": [
+   "sweet",
+   "spicy",
+   "fruity",
+   "amber",
+   "vanilla"
+  ],
+  "top": [
+   "pink pepper",
+   "lavender",
+   "mirabelle plum"
+  ],
+  "heart": [
+   "cacao",
+   "davana",
+   "nutmeg"
+  ],
+  "base": [
+   "vetiver",
+   "bourbon vanilla",
+   "amber"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://lattafa.com/product/asad-bourbon/"
+ },
+ {
+  "id": "lattafa-yara-candy",
+  "brand": "Lattafa",
+  "name": "Yara Candy",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "sweet",
+   "floral",
+   "vanilla",
+   "musky"
+  ],
+  "top": [
+   "black currant",
+   "green tangerine"
+  ],
+  "heart": [
+   "strawberry candy",
+   "gardenia"
+  ],
+  "base": [
+   "vanilla",
+   "musk",
+   "amber",
+   "sandalwood"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://lattafa-usa.com/products/yara-candy"
+ },
+ {
+  "id": "lattafa-ameer-al-oudh-intense-oud",
+  "brand": "Lattafa",
+  "name": "Ameer Al Oudh Intense Oud",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Oud",
+  "accords": [
+   "oud",
+   "sweet",
+   "woody",
+   "vanilla",
+   "aromatic"
+  ],
+  "top": [
+   "woody notes",
+   "oud"
+  ],
+  "heart": [
+   "sugar",
+   "vanilla"
+  ],
+  "base": [
+   "oud",
+   "sandalwood",
+   "herbal notes"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://lattafa-usa.com/products/ameer-al-oud-intense"
+ },
+ {
+  "id": "lattafa-hayaati-florence",
+  "brand": "Lattafa",
+  "name": "Hayaati Florence",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "floral",
+   "sweet",
+   "musky"
+  ],
+  "top": [
+   "sweet notes",
+   "pink grapefruit"
+  ],
+  "heart": [
+   "floral notes",
+   "citrus notes"
+  ],
+  "base": [
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.perfume.com/lattafa/lattafa-hayaati-florence/men-cologne"
+ },
+ {
+  "id": "lattafa-mayar-natural-intense",
+  "brand": "Lattafa",
+  "name": "Mayar Natural Intense",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fresh",
+  "accords": [
+   "fresh",
+   "fruity",
+   "aquatic",
+   "floral",
+   "musky"
+  ],
+  "top": [
+   "fig",
+   "green tangerine",
+   "melon",
+   "coconut water"
+  ],
+  "heart": [
+   "lotus",
+   "water lily",
+   "jasmine"
+  ],
+  "base": [
+   "ambroxan",
+   "musk",
+   "sandalwood",
+   "vanilla"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/mayar-natural-intense"
+ },
+ {
+  "id": "lattafa-raghba-wood-intense",
+  "brand": "Lattafa",
+  "name": "Raghba Wood Intense",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "sweet",
+   "oud",
+   "amber",
+   "vanilla"
+  ],
+  "top": [
+   "caramel",
+   "licorice",
+   "guaiac wood",
+   "cedar"
+  ],
+  "heart": [
+   "oud",
+   "sugar",
+   "sandalwood",
+   "cashmere wood"
+  ],
+  "base": [
+   "incense",
+   "vanilla",
+   "amber",
+   "oakmoss",
+   "musk"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/raghba-wood-intense"
+ },
+ {
+  "id": "lattafa-liam-grey",
+  "brand": "Lattafa",
+  "name": "Liam Grey",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "spicy",
+   "powdery",
+   "woody",
+   "vanilla"
+  ],
+  "top": [
+   "cardamom",
+   "fig",
+   "black tea"
+  ],
+  "heart": [
+   "iris",
+   "vetiver",
+   "labdanum"
+  ],
+  "base": [
+   "vanilla",
+   "sandalwood",
+   "tonka bean",
+   "patchouli"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.perfume.com/lattafa/lattafa-liam-grey/men-cologne"
+ },
+ {
+  "id": "lattafa-his-confession",
+  "brand": "Lattafa",
+  "name": "His Confession",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Amber",
+  "accords": [
+   "amber",
+   "spicy",
+   "vanilla",
+   "aromatic",
+   "powdery"
+  ],
+  "top": [
+   "cinnamon",
+   "lavender",
+   "mandarin"
+  ],
+  "heart": [
+   "iris",
+   "benzoin",
+   "cypress",
+   "mahonial"
+  ],
+  "base": [
+   "vanilla",
+   "tonka bean",
+   "amber",
+   "cedar",
+   "incense",
+   "patchouli"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/his-confession"
+ },
+ {
+  "id": "lattafa-her-confession",
+  "brand": "Lattafa",
+  "name": "Her Confession",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "vanilla",
+   "spicy",
+   "sweet",
+   "musky"
+  ],
+  "top": [
+   "mystikal",
+   "cinnamon"
+  ],
+  "heart": [
+   "tuberose",
+   "jasmine",
+   "incense",
+   "mahonial"
+  ],
+  "base": [
+   "vanilla",
+   "tonka bean",
+   "musk"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/her-confession"
+ },
+ {
+  "id": "lattafa-sakeena",
+  "brand": "Lattafa",
+  "name": "Sakeena",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "sweet",
+   "gourmand",
+   "aquatic",
+   "floral"
+  ],
+  "top": [
+   "passionfruit",
+   "ozonic notes",
+   "mandarin"
+  ],
+  "heart": [
+   "raspberry",
+   "rose",
+   "sea salt",
+   "orange blossom"
+  ],
+  "base": [
+   "toffee",
+   "praline",
+   "vanilla",
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/sakeena"
+ },
+ {
+  "id": "lattafa-the-kingdom",
+  "brand": "Lattafa",
+  "name": "The Kingdom",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "sweet",
+   "tobacco",
+   "vanilla",
+   "amber"
+  ],
+  "top": [
+   "lavender",
+   "mint",
+   "sage"
+  ],
+  "heart": [
+   "vanilla",
+   "tobacco",
+   "orange blossom"
+  ],
+  "base": [
+   "tonka bean",
+   "benzoin",
+   "labdanum"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/the-kingdom"
+ },
+ {
+  "id": "lattafa-emeer",
+  "brand": "Lattafa",
+  "name": "Emeer",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "citrus",
+   "aromatic",
+   "spicy",
+   "fresh"
+  ],
+  "top": [
+   "bergamot",
+   "lemon",
+   "clary sage",
+   "juniper berries"
+  ],
+  "heart": [
+   "cardamom",
+   "white tea",
+   "sandalwood",
+   "incense"
+  ],
+  "base": [
+   "cedar",
+   "patchouli",
+   "cashmeran",
+   "ambergris"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.perfume.com/lattafa/lattafa-emeer/men-cologne"
+ },
+ {
+  "id": "lattafa-ana-abiyedh-leather",
+  "brand": "Lattafa",
+  "name": "Ana Abiyedh Leather",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Leather",
+  "accords": [
+   "leather",
+   "spicy",
+   "fruity",
+   "powdery",
+   "musky"
+  ],
+  "top": [
+   "juniper berries",
+   "cardamom",
+   "pink pepper",
+   "raspberry"
+  ],
+  "heart": [
+   "iris",
+   "ginger",
+   "rose"
+  ],
+  "base": [
+   "leather",
+   "white musk",
+   "amber"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/ana-abiyedh-leather"
+ },
+ {
+  "id": "lattafa-qaed-al-fursan-unlimited",
+  "brand": "Lattafa",
+  "name": "Qaed Al Fursan Unlimited",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "floral",
+   "sweet",
+   "citrus",
+   "vanilla"
+  ],
+  "top": [
+   "coconut",
+   "citrus",
+   "pineapple"
+  ],
+  "heart": [
+   "ylang-ylang",
+   "frangipani",
+   "jasmine"
+  ],
+  "base": [
+   "vanilla",
+   "sandalwood",
+   "white musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://lattafa-usa.com/products/qaed-al-fursan-unlimited-1"
+ },
+ {
+  "id": "lattafa-fakhar-women",
+  "brand": "Lattafa",
+  "name": "Fakhar Women",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "powdery",
+   "musky",
+   "vanilla"
+  ],
+  "top": [
+   "fruits",
+   "lily",
+   "pomegranate",
+   "aldehydes"
+  ],
+  "heart": [
+   "tuberose",
+   "jasmine",
+   "gardenia",
+   "ylang-ylang",
+   "honeysuckle",
+   "rose",
+   "peony"
+  ],
+  "base": [
+   "vanilla",
+   "white musk",
+   "sandalwood",
+   "ambroxan"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://lattafa-usa.com/products/fakhar"
+ },
+ {
+  "id": "lattafa-shaheen-gold",
+  "brand": "Lattafa",
+  "name": "Shaheen Gold",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "sweet",
+   "aromatic",
+   "vanilla",
+   "citrus"
+  ],
+  "top": [
+   "pineapple",
+   "grapefruit"
+  ],
+  "heart": [
+   "fig",
+   "lavender"
+  ],
+  "base": [
+   "vanilla",
+   "tonka bean",
+   "patchouli"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/shaheen-gold"
+ },
+ {
+  "id": "lattafa-afeef",
+  "brand": "Lattafa",
+  "name": "Afeef",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "sweet",
+   "amber",
+   "woody"
+  ],
+  "top": [
+   "peach",
+   "pink pepper",
+   "bergamot"
+  ],
+  "heart": [
+   "tuberose",
+   "jasmine",
+   "orange blossom"
+  ],
+  "base": [
+   "sandalwood",
+   "amber",
+   "praline",
+   "patchouli"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://lattafa-usa.com/products/afeef"
+ },
+ {
+  "id": "lattafa-maahir-legacy",
+  "brand": "Lattafa",
+  "name": "Maahir Legacy",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "citrus",
+   "fresh",
+   "fruity",
+   "woody"
+  ],
+  "top": [
+   "lime",
+   "mint",
+   "grapefruit",
+   "lavender",
+   "pineapple"
+  ],
+  "heart": [
+   "black pepper",
+   "juniper berry",
+   "rosemary",
+   "geranium",
+   "incense"
+  ],
+  "base": [
+   "ambroxan",
+   "vetiver",
+   "oakmoss",
+   "tonka bean",
+   "cashmeran"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/maahir-legacy"
+ },
+ {
+  "id": "lattafa-art-of-arabia-i",
+  "brand": "Lattafa",
+  "name": "Art of Arabia I",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "spicy",
+   "fresh",
+   "woody",
+   "citrus"
+  ],
+  "top": [
+   "bergamot",
+   "mint"
+  ],
+  "heart": [
+   "black tea",
+   "ginger",
+   "lavender"
+  ],
+  "base": [
+   "ambroxan",
+   "olibanum",
+   "cinnamon"
+  ],
+  "seasons": [
+   "spring",
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://lattafa-usa.com/products/lattafa-pride-art-of-arabia-i-eau-de-parfum-for-everyone"
+ },
+ {
+  "id": "armaf-club-de-nuit-sillage",
+  "brand": "Armaf",
+  "name": "Club de Nuit Sillage",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Fresh",
+  "accords": [
+   "fresh",
+   "fruity",
+   "citrus",
+   "musky",
+   "woody"
+  ],
+  "top": [
+   "lemon",
+   "pineapple",
+   "black currant",
+   "apple"
+  ],
+  "heart": [
+   "jasmine",
+   "rose",
+   "birch"
+  ],
+  "base": [
+   "ambergris",
+   "musk",
+   "patchouli",
+   "vanilla"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": "creed-silver-mountain-water",
+  "source": "https://www.perfume.com/armaf/club-de-nuit-sillage/men-cologne"
+ },
+ {
+  "id": "armaf-club-de-nuit-milestone",
+  "brand": "Armaf",
+  "name": "Club de Nuit Milestone",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Fresh",
+  "accords": [
+   "fresh",
+   "aquatic",
+   "fruity",
+   "woody",
+   "musky"
+  ],
+  "top": [
+   "bergamot",
+   "red fruits",
+   "marine"
+  ],
+  "heart": [
+   "violet",
+   "sandalwood",
+   "white wood"
+  ],
+  "base": [
+   "vetiver",
+   "musk",
+   "ambroxan"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://armaf.com/products/club-de-nuit-milestone"
+ },
+ {
+  "id": "armaf-club-de-nuit-iconic",
+  "brand": "Armaf",
+  "name": "Club de Nuit Iconic",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "citrus",
+   "fresh",
+   "spicy",
+   "amber"
+  ],
+  "top": [
+   "grapefruit",
+   "mint",
+   "lemon",
+   "coriander",
+   "pink pepper"
+  ],
+  "heart": [
+   "ginger",
+   "nutmeg",
+   "jasmine",
+   "melon"
+  ],
+  "base": [
+   "sandalwood",
+   "amber",
+   "incense",
+   "woody notes",
+   "cedar",
+   "patchouli",
+   "labdanum"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "evening"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.perfume.com/armaf/club-de-nuit-iconic/men-cologne"
+ },
+ {
+  "id": "armaf-club-de-nuit-urban-man-elixir",
+  "brand": "Armaf",
+  "name": "Club de Nuit Urban Man Elixir",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "fresh",
+   "spicy",
+   "amber",
+   "woody"
+  ],
+  "top": [
+   "bergamot",
+   "pink pepper",
+   "jasmine",
+   "orange blossom"
+  ],
+  "heart": [
+   "lavender",
+   "geranium",
+   "elemi",
+   "saffron",
+   "vetiver",
+   "tagetes"
+  ],
+  "base": [
+   "ambroxan",
+   "amber",
+   "patchouli",
+   "cedar",
+   "labdanum"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.perfume.com/armaf/club-de-nuit-urban-man-elixir/men-cologne"
+ },
+ {
+  "id": "armaf-club-de-nuit-precieux-i",
+  "brand": "Armaf",
+  "name": "Club de Nuit Precieux I",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "citrus",
+   "fresh",
+   "spicy",
+   "amber"
+  ],
+  "top": [
+   "bergamot",
+   "pepper",
+   "lemon"
+  ],
+  "heart": [
+   "cedar",
+   "vetiver",
+   "geranium"
+  ],
+  "base": [
+   "ambroxan",
+   "musk",
+   "tonka bean",
+   "amber"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "evening",
+   "special"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.perfume.com/armaf/club-de-nuit-precieux-i/men-cologne"
+ },
+ {
+  "id": "armaf-odyssey-mandarin-sky",
+  "brand": "Armaf",
+  "name": "Odyssey Mandarin Sky",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "sweet",
+   "spicy",
+   "woody",
+   "amber"
+  ],
+  "top": [
+   "mandarin",
+   "sweet orange",
+   "ginger"
+  ],
+  "heart": [
+   "violet leaf",
+   "geranium"
+  ],
+  "base": [
+   "cedar",
+   "musk",
+   "amber"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.perfume.com/armaf/armaf-odyssey-mandarin-sky/men-cologne"
+ },
+ {
+  "id": "armaf-odyssey-homme",
+  "brand": "Armaf",
+  "name": "Odyssey Homme",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "spicy",
+   "fruity",
+   "citrus",
+   "musky"
+  ],
+  "top": [
+   "apple",
+   "bergamot",
+   "lemon"
+  ],
+  "heart": [
+   "cinnamon",
+   "cardamom",
+   "jasmine"
+  ],
+  "base": [
+   "sandalwood",
+   "vetiver",
+   "patchouli",
+   "musk"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.perfume.com/armaf/armaf-odyssey-homme/men-cologne"
+ },
+ {
+  "id": "armaf-odyssey-toffee-coffee",
+  "brand": "Armaf",
+  "name": "Odyssey Toffee Coffee",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Gourmand",
+  "accords": [
+   "gourmand",
+   "sweet",
+   "vanilla",
+   "amber",
+   "spicy"
+  ],
+  "top": [
+   "coffee",
+   "sweet notes"
+  ],
+  "heart": [
+   "toffee",
+   "caramel",
+   "spicy notes"
+  ],
+  "base": [
+   "vanilla",
+   "amber",
+   "woody notes",
+   "musk"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.perfume.com/armaf/armaf-odyssey-toffee-coffee/women-perfume"
+ },
+ {
+  "id": "armaf-club-de-nuit-intense-woman",
+  "brand": "Armaf",
+  "name": "Club de Nuit Intense Woman",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Oud",
+  "accords": [
+   "floral",
+   "spicy",
+   "oud",
+   "amber",
+   "vanilla"
+  ],
+  "top": [
+   "rose",
+   "saffron",
+   "geranium"
+  ],
+  "heart": [
+   "nutmeg",
+   "pepper",
+   "violet",
+   "cumin"
+  ],
+  "base": [
+   "patchouli",
+   "vanilla",
+   "oud",
+   "amber"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.notino.co.uk/armaf/club-de-nuit-intense-woman-eau-de-parfum-for-women/p-16080973"
+ },
+ {
+  "id": "armaf-ventana",
+  "brand": "Armaf",
+  "name": "Ventana",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "citrus",
+   "fresh",
+   "woody",
+   "amber"
+  ],
+  "top": [
+   "lemon",
+   "grapefruit",
+   "mandarin"
+  ],
+  "heart": [
+   "lavender",
+   "geranium",
+   "patchouli"
+  ],
+  "base": [
+   "cedar",
+   "amber",
+   "vetiver"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.fragrancex.com/products/armaf/armaf-ventana-cologne"
+ }
+]

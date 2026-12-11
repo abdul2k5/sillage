@@ -1,0 +1,433 @@
+[
+ {
+  "id": "al-haramain-laventure",
+  "brand": "Al Haramain",
+  "name": "L'Aventure",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Woody",
+  "accords": [
+   "citrus",
+   "woody",
+   "floral",
+   "musky",
+   "amber"
+  ],
+  "top": [
+   "elemi",
+   "lemon",
+   "bergamot"
+  ],
+  "heart": [
+   "jasmine",
+   "lily of the valley",
+   "woody notes"
+  ],
+  "base": [
+   "patchouli",
+   "amber",
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "evening"
+  ],
+  "priceTier": 2,
+  "comparedTo": "creed-aventus",
+  "source": "https://us.alharamainperfumes.com/en/al-haramain-l-aventure-spray-100ml.html"
+ },
+ {
+  "id": "al-haramain-laventure-knight",
+  "brand": "Al Haramain",
+  "name": "L'Aventure Knight",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "fresh",
+   "powdery",
+   "woody",
+   "musky"
+  ],
+  "top": [
+   "lemon verbena",
+   "bergamot",
+   "tea"
+  ],
+  "heart": [
+   "iris",
+   "violet leaf"
+  ],
+  "base": [
+   "musk",
+   "sandalwood",
+   "ambergris"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.alharamainperfumes.com/en/laventure-knight.html"
+ },
+ {
+  "id": "al-haramain-amber-oud",
+  "brand": "Al Haramain",
+  "name": "Amber Oud",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "aromatic",
+   "citrus",
+   "spicy",
+   "amber"
+  ],
+  "top": [
+   "rosemary",
+   "cedar leaves",
+   "lemon",
+   "bergamot"
+  ],
+  "heart": [
+   "cedar",
+   "spicy notes",
+   "guaiac wood"
+  ],
+  "base": [
+   "amber",
+   "musk",
+   "balsam"
+  ],
+  "seasons": [
+   "spring",
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "evening"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.alharamainperfumes.com/en/amber-oud.html"
+ },
+ {
+  "id": "al-haramain-amber-oud-bleu",
+  "brand": "Al Haramain",
+  "name": "Amber Oud Bleu Edition",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Fresh",
+  "accords": [
+   "citrus",
+   "fresh",
+   "aromatic",
+   "woody",
+   "spicy"
+  ],
+  "top": [
+   "lemon",
+   "grapefruit",
+   "pink pepper",
+   "peppermint"
+  ],
+  "heart": [
+   "ginger",
+   "jasmine",
+   "vetiver"
+  ],
+  "base": [
+   "patchouli",
+   "incense",
+   "sandalwood",
+   "cedar"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.alharamainperfumes.com/en/amber-oud-blue-edition-100ml.html"
+ },
+ {
+  "id": "al-haramain-amber-oud-white",
+  "brand": "Al Haramain",
+  "name": "Amber Oud White Edition",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "citrus",
+   "musky",
+   "vanilla",
+   "earthy"
+  ],
+  "top": [
+   "bergamot",
+   "orange"
+  ],
+  "heart": [
+   "jasmine",
+   "rose",
+   "freesia",
+   "cyclamen"
+  ],
+  "base": [
+   "musk",
+   "vanilla",
+   "patchouli",
+   "vetiver"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.alharamainperfumes.com/en/amber-oud-white-edition-100ml.html"
+ },
+ {
+  "id": "al-haramain-amber-oud-carbon",
+  "brand": "Al Haramain",
+  "name": "Amber Oud Carbon Edition",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "fresh",
+   "aquatic",
+   "woody",
+   "citrus"
+  ],
+  "top": [
+   "bergamot",
+   "lavender",
+   "rosemary"
+  ],
+  "heart": [
+   "geranium",
+   "sage",
+   "marine notes"
+  ],
+  "base": [
+   "moss",
+   "cedar",
+   "vetiver",
+   "amber"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.alharamainperfumes.com/en/amber-oud-carbon-edition-100ml.html"
+ },
+ {
+  "id": "al-haramain-amber-oud-ruby",
+  "brand": "Al Haramain",
+  "name": "Amber Oud Ruby Edition",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Amber",
+  "accords": [
+   "amber",
+   "woody",
+   "sweet",
+   "floral",
+   "musky"
+  ],
+  "top": [
+   "bitter almond",
+   "saffron"
+  ],
+  "heart": [
+   "jasmine",
+   "cedar"
+  ],
+  "base": [
+   "ambergris",
+   "woody notes",
+   "musk"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "evening",
+   "date",
+   "special"
+  ],
+  "priceTier": 2,
+  "comparedTo": "mfk-baccarat-rouge-540",
+  "source": "https://us.alharamainperfumes.com/en/haramain-amber-oud-ruby-edition-100-ml.html"
+ },
+ {
+  "id": "al-haramain-amber-oud-tobacco",
+  "brand": "Al Haramain",
+  "name": "Amber Oud Tobacco Edition",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Amber",
+  "accords": [
+   "tobacco",
+   "spicy",
+   "sweet",
+   "gourmand",
+   "woody"
+  ],
+  "top": [
+   "ginger",
+   "black pepper",
+   "cinnamon",
+   "tobacco leaf"
+  ],
+  "heart": [
+   "tonka bean",
+   "clove",
+   "star anise",
+   "vanilla",
+   "cacao",
+   "incense"
+  ],
+  "base": [
+   "dried fruits",
+   "woody notes",
+   "tobacco"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://us.alharamainperfumes.com/en/haramain-amber-oud-150ml-spray-tobacco-edition.html"
+ },
+ {
+  "id": "al-haramain-amber-oud-aqua-dubai",
+  "brand": "Al Haramain",
+  "name": "Amber Oud Aqua Dubai",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "green",
+   "citrus",
+   "sweet",
+   "musky"
+  ],
+  "top": [
+   "bergamot",
+   "green notes",
+   "mandarin"
+  ],
+  "heart": [
+   "melon",
+   "pineapple",
+   "amber",
+   "black currant"
+  ],
+  "base": [
+   "musk",
+   "vanilla",
+   "galbanum",
+   "petitgrain"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://us.alharamainperfumes.com/en/haramain-amber-oud-gold-aqua-dubai-75ml-extrait-de-parfum.html"
+ },
+ {
+  "id": "al-haramain-amber-oud-gold-extreme",
+  "brand": "Al Haramain",
+  "name": "Amber Oud Gold Edition Extreme",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "sweet",
+   "amber",
+   "vanilla",
+   "woody"
+  ],
+  "top": [
+   "bergamot",
+   "green notes"
+  ],
+  "heart": [
+   "melon",
+   "sweet notes",
+   "pineapple",
+   "amber",
+   "cedar"
+  ],
+  "base": [
+   "musk",
+   "vanilla",
+   "woody notes",
+   "resins",
+   "myrrh"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://us.alharamainperfumes.com/en/haramain-amber-oud-gold-edition-extreme-100ml.html"
+ }
+]

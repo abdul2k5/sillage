@@ -1,0 +1,1361 @@
+[
+ {
+  "id": "al-haramain-laventure-rose",
+  "brand": "Al Haramain",
+  "name": "L'Aventure Rose",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "citrus",
+   "musky",
+   "amber"
+  ],
+  "top": [
+   "rose",
+   "citrus",
+   "berry"
+  ],
+  "heart": [
+   "rose",
+   "jasmine"
+  ],
+  "base": [
+   "amber",
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://us.alharamainperfumes.com/en/al-haramain-laventure-rose.html"
+ },
+ {
+  "id": "al-haramain-laventure-gold",
+  "brand": "Al Haramain",
+  "name": "L'Aventure Gold",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "green",
+   "musky",
+   "vanilla"
+  ],
+  "top": [
+   "bergamot",
+   "black currant",
+   "green leaves"
+  ],
+  "heart": [
+   "jasmine",
+   "rose",
+   "lily of the valley",
+   "plum",
+   "orchid"
+  ],
+  "base": [
+   "musk",
+   "vanilla",
+   "sandalwood"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.alharamainperfumes.com/en/haramain-l-aventure-gold.html"
+ },
+ {
+  "id": "al-haramain-laventure-femme",
+  "brand": "Al Haramain",
+  "name": "L'Aventure Femme",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "floral",
+   "citrus",
+   "woody",
+   "musky"
+  ],
+  "top": [
+   "bergamot",
+   "black currant",
+   "pink berries",
+   "pineapple"
+  ],
+  "heart": [
+   "rose",
+   "freesia",
+   "cedar"
+  ],
+  "base": [
+   "sandalwood",
+   "patchouli",
+   "musk",
+   "amber"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://shop.alharamainperfumes.com/default/haramain-l-aventure-femme-100ml-eau-de-parfum.html"
+ },
+ {
+  "id": "al-haramain-laventure-fraiche",
+  "brand": "Al Haramain",
+  "name": "L'Aventure Fraiche",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "fresh",
+   "spicy",
+   "woody",
+   "musky"
+  ],
+  "top": [
+   "lemon",
+   "bergamot",
+   "ginger"
+  ],
+  "heart": [
+   "cardamom",
+   "tea",
+   "violet leaves"
+  ],
+  "base": [
+   "woody notes",
+   "musk",
+   "sandalwood"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.alharamainperfumes.com/en/haramain-l-aventure-fraiche-spray.html"
+ },
+ {
+  "id": "al-haramain-portfolio-imperial-oud",
+  "brand": "Al Haramain",
+  "name": "Portfolio Imperial Oud",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Oud",
+  "accords": [
+   "oud",
+   "amber",
+   "smoky",
+   "earthy",
+   "musky"
+  ],
+  "top": [
+   "animalic notes",
+   "amber"
+  ],
+  "heart": [
+   "myrrh",
+   "incense",
+   "ambrarome"
+  ],
+  "base": [
+   "patchouli",
+   "oud",
+   "musk"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.alharamainperfumes.com/en/imperial-oud.html"
+ },
+ {
+  "id": "al-haramain-portfolio-neroli-canvas",
+  "brand": "Al Haramain",
+  "name": "Portfolio Neroli Canvas",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "floral",
+   "fresh",
+   "woody",
+   "musky"
+  ],
+  "top": [
+   "bergamot",
+   "lemon",
+   "petitgrain"
+  ],
+  "heart": [
+   "neroli",
+   "orange blossom"
+  ],
+  "base": [
+   "amber",
+   "cedar",
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.alharamainperfumes.com/en/neroli-canvas.html"
+ },
+ {
+  "id": "al-haramain-portfolio-royale-stallion",
+  "brand": "Al Haramain",
+  "name": "Portfolio Royale Stallion",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Amber",
+  "accords": [
+   "amber",
+   "sweet",
+   "powdery",
+   "spicy",
+   "vanilla"
+  ],
+  "top": [
+   "bergamot",
+   "heliotrope",
+   "cumin"
+  ],
+  "heart": [
+   "jasmine",
+   "bitter almond",
+   "lavender"
+  ],
+  "base": [
+   "amber",
+   "vanilla",
+   "sandalwood"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.alharamainperfumes.com/en/royale-stallion.html"
+ },
+ {
+  "id": "al-haramain-junoon",
+  "brand": "Al Haramain",
+  "name": "Junoon",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Floral",
+  "accords": [
+   "powdery",
+   "floral",
+   "sweet",
+   "vanilla",
+   "musky"
+  ],
+  "top": [
+   "powdery notes",
+   "rose",
+   "jasmine",
+   "ylang-ylang"
+  ],
+  "heart": [
+   "iris",
+   "tonka bean",
+   "rose",
+   "jasmine"
+  ],
+  "base": [
+   "heliotrope",
+   "vanilla",
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://us.alharamainperfumes.com/en/haramain-junoon.html"
+ },
+ {
+  "id": "al-haramain-junoon-rose",
+  "brand": "Al Haramain",
+  "name": "Junoon Rose",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "powdery",
+   "sweet",
+   "leather",
+   "amber"
+  ],
+  "top": [
+   "cherry blossom",
+   "bergamot",
+   "ylang-ylang"
+  ],
+  "heart": [
+   "powdery notes",
+   "amaretto",
+   "heliotrope",
+   "rose"
+  ],
+  "base": [
+   "suede",
+   "amber",
+   "tonka bean"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "evening",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.alharamainperfumes.com/en/junoon-rose.html"
+ },
+ {
+  "id": "al-haramain-amber-oud-ultra-violet",
+  "brand": "Al Haramain",
+  "name": "Amber Oud Ultra Violet",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "citrus",
+   "spicy",
+   "musky",
+   "woody"
+  ],
+  "top": [
+   "rose",
+   "bergamot",
+   "ginger"
+  ],
+  "heart": [
+   "jasmine",
+   "white flowers",
+   "tuberose"
+  ],
+  "base": [
+   "musk",
+   "patchouli",
+   "oak"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://us.alharamainperfumes.com/en/haramain-amber-oud-ultra-violet-60ml.html"
+ },
+ {
+  "id": "maison-alhambra-salvo",
+  "brand": "Maison Alhambra",
+  "name": "Salvo",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "spicy",
+   "fresh",
+   "amber",
+   "vanilla"
+  ],
+  "top": [
+   "bergamot"
+  ],
+  "heart": [
+   "lavender",
+   "nutmeg",
+   "star anise",
+   "sichuan pepper"
+  ],
+  "base": [
+   "vanilla",
+   "ambroxan"
+  ],
+  "seasons": [
+   "spring",
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.fragrancenet.com/cologne/maison-alhambra/maison-alhambra-salvo/eau-de-parfum"
+ },
+ {
+  "id": "maison-alhambra-kismet",
+  "brand": "Maison Alhambra",
+  "name": "Kismet",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Gourmand",
+  "accords": [
+   "gourmand",
+   "woody",
+   "sweet",
+   "vanilla",
+   "spicy"
+  ],
+  "top": [
+   "woody notes",
+   "nutmeg"
+  ],
+  "heart": [
+   "patchouli",
+   "sandalwood",
+   "cacao",
+   "coffee"
+  ],
+  "base": [
+   "vanilla",
+   "vetiver"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/kismet-cologne"
+ },
+ {
+  "id": "maison-alhambra-kismet-for-women",
+  "brand": "Maison Alhambra",
+  "name": "Kismet for Women",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "amber",
+   "woody"
+  ],
+  "top": [
+   "apricot",
+   "jasmine",
+   "rose"
+  ],
+  "heart": [
+   "tuberose",
+   "narcissus"
+  ],
+  "base": [
+   "amber",
+   "cedar"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "evening",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/kismet-eau-de-parfum"
+ },
+ {
+  "id": "maison-alhambra-delilah-pour-femme",
+  "brand": "Maison Alhambra",
+  "name": "Delilah Pour Femme",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "musky",
+   "vanilla",
+   "powdery"
+  ],
+  "top": [
+   "lychee",
+   "bergamot",
+   "rhubarb"
+  ],
+  "heart": [
+   "lily",
+   "peony",
+   "turkish rose"
+  ],
+  "base": [
+   "vanilla",
+   "cashmeran",
+   "white musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": "pdm-delina",
+  "source": "https://www.fragrancenet.com/perfume/maison-alhambra/maison-alhambra-delilah-pour-femme/eau-de-parfum?mv_pc=LS#432538"
+ },
+ {
+  "id": "maison-alhambra-la-rouge-baroque",
+  "brand": "Maison Alhambra",
+  "name": "La Rouge Baroque",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Amber",
+  "accords": [
+   "amber",
+   "woody",
+   "sweet",
+   "floral",
+   "spicy"
+  ],
+  "top": [
+   "saffron",
+   "jasmine"
+  ],
+  "heart": [
+   "amberwood",
+   "ambergris"
+  ],
+  "base": [
+   "fir resin",
+   "cedar"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "evening",
+   "date",
+   "special"
+  ],
+  "priceTier": 1,
+  "comparedTo": "mfk-baccarat-rouge-540",
+  "source": "https://perfumania.com/products/la-rouge-baroque-eau-de-parfum"
+ },
+ {
+  "id": "maison-alhambra-jean-lowe-immortel",
+  "brand": "Maison Alhambra",
+  "name": "Jean Lowe Immortel",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Fresh",
+  "accords": [
+   "fresh",
+   "citrus",
+   "aquatic",
+   "aromatic",
+   "amber"
+  ],
+  "top": [
+   "ginger",
+   "grapefruit",
+   "bergamot"
+  ],
+  "heart": [
+   "rosemary",
+   "water notes",
+   "sage",
+   "geranium"
+  ],
+  "base": [
+   "ambroxan",
+   "amber",
+   "labdanum"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/jean-lowe-immortel-cologne"
+ },
+ {
+  "id": "maison-alhambra-jean-lowe-noir",
+  "brand": "Maison Alhambra",
+  "name": "Jean Lowe Noir",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Oud",
+  "accords": [
+   "oud",
+   "smoky",
+   "fruity",
+   "floral",
+   "amber"
+  ],
+  "top": [
+   "oud",
+   "incense"
+  ],
+  "heart": [
+   "rose",
+   "raspberry",
+   "saffron",
+   "birch"
+  ],
+  "base": [
+   "amber",
+   "benzoin",
+   "geranium"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/jean-lowe-noir-cologne"
+ },
+ {
+  "id": "maison-alhambra-jean-lowe-maitre",
+  "brand": "Maison Alhambra",
+  "name": "Jean Lowe Maitre",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "oud",
+   "smoky",
+   "earthy"
+  ],
+  "top": [
+   "jasmine",
+   "narcissus"
+  ],
+  "heart": [
+   "rose",
+   "cyclamen"
+  ],
+  "base": [
+   "oud",
+   "patchouli",
+   "incense"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/jean-lowe-maitre-cologne"
+ },
+ {
+  "id": "maison-alhambra-jean-lowe-azure",
+  "brand": "Maison Alhambra",
+  "name": "Jean Lowe Azure",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "fresh",
+   "spicy",
+   "amber"
+  ],
+  "top": [
+   "mandarin",
+   "bergamot"
+  ],
+  "heart": [
+   "orange"
+  ],
+  "base": [
+   "ginger",
+   "ambergris"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/jean-lowe-azure-unisex-fragrance"
+ },
+ {
+  "id": "maison-alhambra-philos-centro",
+  "brand": "Maison Alhambra",
+  "name": "Philos Centro",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "powdery",
+   "musky",
+   "vanilla"
+  ],
+  "top": [
+   "hyacinth",
+   "pineapple"
+  ],
+  "heart": [
+   "iris",
+   "pink pepper",
+   "jasmine"
+  ],
+  "base": [
+   "musk",
+   "amber",
+   "vetiver",
+   "vanilla",
+   "patchouli"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/philos-centro-unisex-fragrance"
+ },
+ {
+  "id": "maison-alhambra-philos-rosso",
+  "brand": "Maison Alhambra",
+  "name": "Philos Rosso",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "floral",
+   "citrus",
+   "vanilla",
+   "amber"
+  ],
+  "top": [
+   "raspberry",
+   "lemon"
+  ],
+  "heart": [
+   "jasmine",
+   "rose"
+  ],
+  "base": [
+   "amber",
+   "vanilla",
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/philos-rosso-perfume"
+ },
+ {
+  "id": "maison-alhambra-victorioso-nero",
+  "brand": "Maison Alhambra",
+  "name": "Victorioso Nero",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "citrus",
+   "spicy",
+   "amber",
+   "smoky"
+  ],
+  "top": [
+   "lemon",
+   "pink pepper"
+  ],
+  "heart": [
+   "olibanum",
+   "lavender"
+  ],
+  "base": [
+   "tonka bean",
+   "amber"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/victorioso-nero-cologne"
+ },
+ {
+  "id": "maison-alhambra-exclusif-saffron",
+  "brand": "Maison Alhambra",
+  "name": "Exclusif Saffron",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Leather",
+  "accords": [
+   "leather",
+   "spicy",
+   "floral",
+   "vanilla",
+   "fruity"
+  ],
+  "top": [
+   "black currant",
+   "tonka bean",
+   "saffron"
+  ],
+  "heart": [
+   "rose",
+   "iris"
+  ],
+  "base": [
+   "vanilla",
+   "guaiac wood",
+   "leather"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/exclusif-saffron-unisex-fragrance"
+ },
+ {
+  "id": "maison-alhambra-lovely-cherie",
+  "brand": "Maison Alhambra",
+  "name": "Lovely Cherie",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Gourmand",
+  "accords": [
+   "fruity",
+   "gourmand",
+   "sweet",
+   "amber"
+  ],
+  "top": [
+   "bitter almond",
+   "rose"
+  ],
+  "heart": [
+   "cherry",
+   "black cherry",
+   "amber"
+  ],
+  "base": [
+   "tonka bean",
+   "toffee",
+   "peru balsam"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": "tom-ford-lost-cherry",
+  "source": "https://perfumania.com/products/lovely-cherie-cologne"
+ },
+ {
+  "id": "maison-alhambra-jubilant-noir",
+  "brand": "Maison Alhambra",
+  "name": "Jubilant Noir",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "spicy",
+   "sweet",
+   "amber",
+   "musky"
+  ],
+  "top": [
+   "pepper",
+   "cardamom",
+   "ginger"
+  ],
+  "heart": [
+   "coconut",
+   "gardenia",
+   "orange blossom",
+   "peony"
+  ],
+  "base": [
+   "amber",
+   "sandalwood",
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/jubilant-noir-eau-de-parfum"
+ },
+ {
+  "id": "maison-alhambra-glacier-ultra",
+  "brand": "Maison Alhambra",
+  "name": "Glacier Ultra",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "spicy",
+   "citrus",
+   "vanilla",
+   "woody"
+  ],
+  "top": [
+   "cinnamon",
+   "pepper",
+   "lemon"
+  ],
+  "heart": [
+   "lavender",
+   "clary sage",
+   "patchouli"
+  ],
+  "base": [
+   "vanilla",
+   "amber",
+   "cedar"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/glacier-ultra-cologne"
+ },
+ {
+  "id": "maison-alhambra-your-touch",
+  "brand": "Maison Alhambra",
+  "name": "Your Touch",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "citrus",
+   "floral",
+   "vanilla",
+   "musky"
+  ],
+  "top": [
+   "raspberry",
+   "lemon",
+   "orange"
+  ],
+  "heart": [
+   "rose"
+  ],
+  "base": [
+   "vanilla",
+   "amberwood",
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/your-touch-perfume"
+ },
+ {
+  "id": "maison-alhambra-black-edition",
+  "brand": "Maison Alhambra",
+  "name": "Black Edition",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "earthy",
+   "spicy",
+   "smoky",
+   "tobacco"
+  ],
+  "top": [
+   "violet",
+   "orange",
+   "pink pepper",
+   "nutmeg"
+  ],
+  "heart": [
+   "earthy notes",
+   "sweet notes",
+   "papyrus",
+   "jasmine",
+   "patchouli"
+  ],
+  "base": [
+   "musk",
+   "cedar",
+   "incense",
+   "tonka bean",
+   "tobacco"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/black-edition-cologne"
+ },
+ {
+  "id": "maison-alhambra-sceptre-oceana",
+  "brand": "Maison Alhambra",
+  "name": "Sceptre Oceana",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Oud",
+  "accords": [
+   "oud",
+   "vanilla",
+   "amber",
+   "sweet"
+  ],
+  "top": [
+   "bourbon vanilla"
+  ],
+  "heart": [
+   "siam benzoin"
+  ],
+  "base": [
+   "oud"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/sceptre-oceana-cologne"
+ },
+ {
+  "id": "maison-alhambra-fusion-intense",
+  "brand": "Maison Alhambra",
+  "name": "Fusion Intense",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Leather",
+  "accords": [
+   "leather",
+   "aromatic",
+   "powdery",
+   "sweet",
+   "amber"
+  ],
+  "top": [
+   "clary sage",
+   "lavender"
+  ],
+  "heart": [
+   "bitter almond",
+   "leather",
+   "iris",
+   "vanilla"
+  ],
+  "base": [
+   "leather",
+   "white woods",
+   "tonka bean",
+   "cashmeran",
+   "amber"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/fusion-intense-cologne"
+ },
+ {
+  "id": "maison-alhambra-anarch",
+  "brand": "Maison Alhambra",
+  "name": "Anarch",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "sweet",
+   "vanilla",
+   "woody"
+  ],
+  "top": [
+   "bergamot",
+   "grass",
+   "ylang-ylang",
+   "jasmine"
+  ],
+  "heart": [
+   "peach",
+   "lily",
+   "pear blossom",
+   "heliotrope",
+   "violet leaves",
+   "damask rose"
+  ],
+  "base": [
+   "cashmere wood",
+   "ebony wood",
+   "vanilla",
+   "amber",
+   "sugar",
+   "tonka bean",
+   "coconut"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/anarch-perfume"
+ },
+ {
+  "id": "maison-alhambra-la-rouge-baroque-extreme",
+  "brand": "Maison Alhambra",
+  "name": "La Rouge Baroque Extreme",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Amber",
+  "accords": [
+   "amber",
+   "woody",
+   "sweet",
+   "floral",
+   "musky"
+  ],
+  "top": [
+   "almond",
+   "saffron"
+  ],
+  "heart": [
+   "cedar",
+   "jasmine",
+   "woody notes"
+  ],
+  "base": [
+   "ambergris",
+   "musk",
+   "woody notes"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "evening",
+   "date",
+   "special"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://perfumania.com/products/la-rouge-baroque-extreme-unisex-fragrance"
+ },
+ {
+  "id": "maison-alhambra-aromatic-rouge",
+  "brand": "Maison Alhambra",
+  "name": "Aromatic Rouge",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "citrus",
+   "spicy",
+   "woody",
+   "earthy"
+  ],
+  "top": [
+   "mandarin",
+   "ginger",
+   "cardamom"
+  ],
+  "heart": [
+   "rose",
+   "jasmine"
+  ],
+  "base": [
+   "moss",
+   "woody notes"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.fragrancenet.com/perfume/maison-alhambra/maison-alhambra-aromatic-rouge/eau-de-parfum"
+ }
+]

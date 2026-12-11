@@ -1,0 +1,1801 @@
+[
+ {
+  "id": "creed-green-irish-tweed",
+  "brand": "Creed",
+  "name": "Green Irish Tweed",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Aromatic",
+  "accords": [
+   "green",
+   "fresh",
+   "aromatic",
+   "powdery",
+   "woody"
+  ],
+  "top": [
+   "lemon",
+   "verbena",
+   "peppermint"
+  ],
+  "heart": [
+   "violet leaf"
+  ],
+  "base": [
+   "iris",
+   "sandalwood",
+   "ambergris"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.nordstrom.com/s/creed-green-irish-tweed-fragrance/3658287"
+ },
+ {
+  "id": "creed-viking",
+  "brand": "Creed",
+  "name": "Viking",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Aromatic",
+  "accords": [
+   "spicy",
+   "aromatic",
+   "fresh",
+   "citrus",
+   "woody"
+  ],
+  "top": [
+   "bergamot",
+   "lemon",
+   "orange",
+   "peppermint",
+   "pink pepper",
+   "absinthe"
+  ],
+  "heart": [
+   "allspice",
+   "clove",
+   "jasmine",
+   "lavender",
+   "orris",
+   "rose"
+  ],
+  "base": [
+   "cedar",
+   "tonka bean",
+   "vetiver",
+   "white musk"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://creedboutique.com/products/viking"
+ },
+ {
+  "id": "creed-millesime-imperial",
+  "brand": "Creed",
+  "name": "Millésime Impérial",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "fresh",
+   "powdery",
+   "musky",
+   "woody"
+  ],
+  "top": [
+   "bergamot",
+   "green mandarin",
+   "lemon"
+  ],
+  "heart": [
+   "iris"
+  ],
+  "base": [
+   "sandalwood",
+   "amber",
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.nordstrom.com/s/creed-millesime-imperial-fragrance/3658293"
+ },
+ {
+  "id": "creed-himalaya",
+  "brand": "Creed",
+  "name": "Himalaya",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "citrus",
+   "aromatic",
+   "smoky",
+   "spicy"
+  ],
+  "top": [
+   "lemon",
+   "mandarin",
+   "bergamot"
+  ],
+  "heart": [
+   "gunpowder",
+   "juniper berry",
+   "nutmeg",
+   "lavender",
+   "jasmine"
+  ],
+  "base": [
+   "sandalwood",
+   "vetiver",
+   "cedar"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://creedboutique.com/products/himalaya"
+ },
+ {
+  "id": "creed-royal-water",
+  "brand": "Creed",
+  "name": "Royal Water",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "aromatic",
+   "spicy",
+   "fresh",
+   "musky"
+  ],
+  "top": [
+   "verbena",
+   "mandarin",
+   "bergamot"
+  ],
+  "heart": [
+   "pepper",
+   "basil",
+   "cumin"
+  ],
+  "base": [
+   "cedar",
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://creedboutique.com/products/royal-water"
+ },
+ {
+  "id": "creed-wind-flowers",
+  "brand": "Creed",
+  "name": "Wind Flowers",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "sweet",
+   "musky",
+   "powdery"
+  ],
+  "top": [
+   "jasmine",
+   "orange blossom",
+   "peach"
+  ],
+  "heart": [
+   "jasmine sambac",
+   "tuberose",
+   "rose de mai"
+  ],
+  "base": [
+   "iris",
+   "orange blossom",
+   "musk",
+   "sandalwood",
+   "praline"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "date",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.creedfragrance.com/p/wind-flowers/14942229/"
+ },
+ {
+  "id": "creed-absolu-aventus",
+  "brand": "Creed",
+  "name": "Absolu Aventus",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "citrus",
+   "spicy",
+   "amber",
+   "smoky"
+  ],
+  "top": [
+   "bergamot",
+   "ginger",
+   "grapefruit"
+  ],
+  "heart": [
+   "cardamom",
+   "cinnamon",
+   "pineapple"
+  ],
+  "base": [
+   "labdanum",
+   "vetiver",
+   "patchouli"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "evening",
+   "date",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://creedboutique.com/products/customizable-sampler-set"
+ },
+ {
+  "id": "creed-aventus-cologne",
+  "brand": "Creed",
+  "name": "Aventus Cologne",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "fruity",
+   "aquatic",
+   "spicy",
+   "musky"
+  ],
+  "top": [
+   "bergamot",
+   "mandarin",
+   "marine notes"
+  ],
+  "heart": [
+   "ginger",
+   "pineapple",
+   "pink pepper"
+  ],
+  "base": [
+   "musk",
+   "patchouli",
+   "birch"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://creedboutique.com/products/aventus-cologne"
+ },
+ {
+  "id": "creed-love-in-white",
+  "brand": "Creed",
+  "name": "Love in White",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "powdery",
+   "fruity",
+   "fresh",
+   "musky"
+  ],
+  "top": [
+   "orange zest",
+   "apple",
+   "apricot"
+  ],
+  "heart": [
+   "narcissus",
+   "iris",
+   "jasmine",
+   "magnolia",
+   "rice",
+   "rose"
+  ],
+  "base": [
+   "musk",
+   "cedar"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.creedfragrance.com/p/love-in-white/12870039/"
+ },
+ {
+  "id": "creed-original-vetiver",
+  "brand": "Creed",
+  "name": "Original Vetiver",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Woody",
+  "accords": [
+   "earthy",
+   "green",
+   "citrus",
+   "woody",
+   "fresh"
+  ],
+  "top": [
+   "lemon",
+   "green notes"
+  ],
+  "heart": [
+   "ginger",
+   "cypress"
+  ],
+  "base": [
+   "vetiver",
+   "white musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://creedboutique.com/products/customizable-sampler-set"
+ },
+ {
+  "id": "creed-bois-du-portugal",
+  "brand": "Creed",
+  "name": "Bois du Portugal",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "aromatic",
+   "citrus",
+   "spicy",
+   "earthy"
+  ],
+  "top": [
+   "bergamot",
+   "lemon",
+   "lime",
+   "mandarin",
+   "basil"
+  ],
+  "heart": [
+   "lavender",
+   "spicy notes"
+  ],
+  "base": [
+   "sandalwood",
+   "patchouli",
+   "vetiver",
+   "cedar"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "office",
+   "evening"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://creedboutique.com/products/bois-du-portugal/1000"
+ },
+ {
+  "id": "creed-carmina",
+  "brand": "Creed",
+  "name": "Carmina",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "spicy",
+   "amber",
+   "smoky"
+  ],
+  "top": [
+   "black cherry",
+   "saffron",
+   "pink pepper"
+  ],
+  "heart": [
+   "rose de mai",
+   "violet",
+   "cashmere wood",
+   "peony"
+  ],
+  "base": [
+   "incense",
+   "myrrh",
+   "amber",
+   "musk"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://creedboutique.com/products/customizable-sampler-set"
+ },
+ {
+  "id": "creed-royal-mayfair",
+  "brand": "Creed",
+  "name": "Royal Mayfair",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Aromatic",
+  "accords": [
+   "fresh",
+   "aromatic",
+   "citrus",
+   "floral",
+   "woody"
+  ],
+  "top": [
+   "eucalyptus",
+   "bergamot",
+   "orange"
+  ],
+  "heart": [
+   "tuberose",
+   "jasmine",
+   "rose"
+  ],
+  "base": [
+   "cedar",
+   "ambroxan",
+   "musk",
+   "vetiver"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://creedboutique.com/products/royal-mayfair"
+ },
+ {
+  "id": "creed-fleurissimo",
+  "brand": "Creed",
+  "name": "Fleurissimo",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "powdery",
+   "green",
+   "woody"
+  ],
+  "top": [
+   "mandarin",
+   "violet leaf",
+   "bergamot"
+  ],
+  "heart": [
+   "tuberose",
+   "jasmine",
+   "rose",
+   "ylang-ylang",
+   "neroli"
+  ],
+  "base": [
+   "orris",
+   "sandalwood",
+   "cedar"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "special",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://creedboutique.com/products/fleurissimo"
+ },
+ {
+  "id": "creed-queen-of-silk",
+  "brand": "Creed",
+  "name": "Queen of Silk",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "vanilla",
+   "smoky",
+   "oud"
+  ],
+  "top": [
+   "osmanthus",
+   "magnolia",
+   "saffron"
+  ],
+  "heart": [
+   "tuberose",
+   "passion fruit",
+   "oud",
+   "patchouli"
+  ],
+  "base": [
+   "vanilla",
+   "incense",
+   "myrrh",
+   "ambroxan",
+   "cedar",
+   "musk"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://creedboutique.com/products/customizable-sampler-set"
+ },
+ {
+  "id": "creed-spring-flower",
+  "brand": "Creed",
+  "name": "Spring Flower",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "floral",
+   "citrus",
+   "fresh",
+   "musky"
+  ],
+  "top": [
+   "bergamot",
+   "grapefruit",
+   "green notes",
+   "lemon"
+  ],
+  "heart": [
+   "apricot",
+   "jasmine",
+   "peach",
+   "white flowers"
+  ],
+  "base": [
+   "ambroxan",
+   "cedar",
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://creedboutique.com/products/spring-flower"
+ },
+ {
+  "id": "creed-jardin-d-amalfi",
+  "brand": "Creed",
+  "name": "Jardin d'Amalfi",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "fruity",
+   "floral",
+   "fresh"
+  ],
+  "top": [
+   "pink berries",
+   "tangerine",
+   "lemon",
+   "bergamot",
+   "green notes"
+  ],
+  "heart": [
+   "rose",
+   "jasmine",
+   "apple"
+  ],
+  "base": [
+   "cedar",
+   "white musk",
+   "vetiver"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://creedboutique.com/products/jardin-d-amalfi"
+ },
+ {
+  "id": "pdm-herod",
+  "brand": "Parfums de Marly",
+  "name": "Herod",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Amber",
+  "accords": [
+   "tobacco",
+   "spicy",
+   "vanilla",
+   "smoky",
+   "amber"
+  ],
+  "top": [
+   "cinnamon",
+   "pepper"
+  ],
+  "heart": [
+   "tobacco leaf",
+   "incense",
+   "cistus",
+   "osmanthus"
+  ],
+  "base": [
+   "vanilla",
+   "musk",
+   "cedar"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://us.parfums-de-marly.com/products/herod"
+ },
+ {
+  "id": "pdm-pegasus",
+  "brand": "Parfums de Marly",
+  "name": "Pegasus",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Amber",
+  "accords": [
+   "sweet",
+   "powdery",
+   "aromatic",
+   "vanilla",
+   "woody"
+  ],
+  "top": [
+   "anise",
+   "bergamot",
+   "almond"
+  ],
+  "heart": [
+   "cypress",
+   "violet leaf",
+   "orange blossom"
+  ],
+  "base": [
+   "ambroxan",
+   "vanilla",
+   "sandalwood"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://us.parfums-de-marly.com/products/pegasus"
+ },
+ {
+  "id": "pdm-delina",
+  "brand": "Parfums de Marly",
+  "name": "Delina",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "musky",
+   "fresh"
+  ],
+  "top": [
+   "bergamot",
+   "lychee",
+   "rhubarb"
+  ],
+  "heart": [
+   "damask rose",
+   "nutmeg"
+  ],
+  "base": [
+   "cashmeran",
+   "musk",
+   "vetiver"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "date",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://us.parfums-de-marly.com/products/delina"
+ },
+ {
+  "id": "pdm-sedley",
+  "brand": "Parfums de Marly",
+  "name": "Sedley",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Fresh",
+  "accords": [
+   "fresh",
+   "aromatic",
+   "citrus",
+   "green",
+   "woody"
+  ],
+  "top": [
+   "bergamot",
+   "spearmint",
+   "orange"
+  ],
+  "heart": [
+   "geranium",
+   "lavandin",
+   "pine"
+  ],
+  "base": [
+   "sandalwood",
+   "ambroxan",
+   "white musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://us.parfums-de-marly.com/products/sedley"
+ },
+ {
+  "id": "pdm-greenley",
+  "brand": "Parfums de Marly",
+  "name": "Greenley",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Fresh",
+  "accords": [
+   "green",
+   "fruity",
+   "citrus",
+   "fresh",
+   "woody"
+  ],
+  "top": [
+   "bergamot",
+   "mandarin",
+   "green apple"
+  ],
+  "heart": [
+   "petitgrain"
+  ],
+  "base": [
+   "ambroxan",
+   "amberwood",
+   "cedar"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://us.parfums-de-marly.com/products/greenley"
+ },
+ {
+  "id": "pdm-valaya",
+  "brand": "Parfums de Marly",
+  "name": "Valaya",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "musky",
+   "floral",
+   "fruity",
+   "woody",
+   "powdery"
+  ],
+  "top": [
+   "bergamot",
+   "mandarin",
+   "white peach"
+  ],
+  "heart": [
+   "orange blossom",
+   "white flowers"
+  ],
+  "base": [
+   "white musk",
+   "akigalawood",
+   "vanilla",
+   "vetiver"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://us.parfums-de-marly.com/products/valaya-30ml"
+ },
+ {
+  "id": "pdm-haltane",
+  "brand": "Parfums de Marly",
+  "name": "Haltane",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Oud",
+  "accords": [
+   "oud",
+   "leather",
+   "aromatic",
+   "sweet",
+   "spicy"
+  ],
+  "top": [
+   "bergamot",
+   "pink pepper"
+  ],
+  "heart": [
+   "saffron",
+   "praline",
+   "lavender",
+   "clary sage"
+  ],
+  "base": [
+   "oud",
+   "patchouli",
+   "vetiver",
+   "leather"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://us.parfums-de-marly.com/products/haltane"
+ },
+ {
+  "id": "pdm-althair",
+  "brand": "Parfums de Marly",
+  "name": "Althaïr",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Gourmand",
+  "accords": [
+   "vanilla",
+   "sweet",
+   "spicy",
+   "amber",
+   "woody"
+  ],
+  "top": [
+   "bergamot",
+   "mandarin",
+   "elemi"
+  ],
+  "heart": [
+   "orange blossom",
+   "cinnamon",
+   "cardamom"
+  ],
+  "base": [
+   "vanilla",
+   "guaiac wood",
+   "praline"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://us.parfums-de-marly.com/products/althair"
+ },
+ {
+  "id": "pdm-carlisle",
+  "brand": "Parfums de Marly",
+  "name": "Carlisle",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Amber",
+  "accords": [
+   "sweet",
+   "fruity",
+   "spicy",
+   "vanilla",
+   "amber"
+  ],
+  "top": [
+   "green apple",
+   "nutmeg",
+   "saffron"
+  ],
+  "heart": [
+   "tonka bean",
+   "rose",
+   "osmanthus",
+   "davana"
+  ],
+  "base": [
+   "vanilla",
+   "patchouli",
+   "opopanax"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://us.parfums-de-marly.com/products/carlisle"
+ },
+ {
+  "id": "pdm-kalan",
+  "brand": "Parfums de Marly",
+  "name": "Kalan",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "citrus",
+   "spicy",
+   "woody",
+   "sweet"
+  ],
+  "top": [
+   "blood orange",
+   "black pepper"
+  ],
+  "heart": [
+   "lavender",
+   "wormwood",
+   "orange blossom"
+  ],
+  "base": [
+   "tonka bean",
+   "cedar",
+   "moss"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://us.parfums-de-marly.com/products/kalan"
+ },
+ {
+  "id": "pdm-oriana",
+  "brand": "Parfums de Marly",
+  "name": "Oriana",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Gourmand",
+  "accords": [
+   "gourmand",
+   "sweet",
+   "citrus",
+   "floral",
+   "musky"
+  ],
+  "top": [
+   "mandarin",
+   "lemon",
+   "grapefruit"
+  ],
+  "heart": [
+   "orange blossom",
+   "jasmine",
+   "chantilly cream"
+  ],
+  "base": [
+   "marshmallow",
+   "ambroxan",
+   "praline",
+   "white musk"
+  ],
+  "seasons": [
+   "spring",
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://us.parfums-de-marly.com/products/oriana"
+ },
+ {
+  "id": "pdm-godolphin",
+  "brand": "Parfums de Marly",
+  "name": "Godolphin",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Leather",
+  "accords": [
+   "leather",
+   "floral",
+   "spicy",
+   "amber",
+   "fruity"
+  ],
+  "top": [
+   "thyme",
+   "saffron",
+   "raspberry"
+  ],
+  "heart": [
+   "rose",
+   "iris",
+   "jasmine"
+  ],
+  "base": [
+   "leather",
+   "ambroxan",
+   "blond woods"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://us.parfums-de-marly.com/products/godolphin"
+ },
+ {
+  "id": "pdm-althair-exclusif",
+  "brand": "Parfums de Marly",
+  "name": "Althaïr Exclusif",
+  "concentration": "Parfum",
+  "gender": "masculine",
+  "family": "Gourmand",
+  "accords": [
+   "vanilla",
+   "sweet",
+   "spicy",
+   "amber",
+   "woody"
+  ],
+  "top": [
+   "bergamot",
+   "amaretto",
+   "saffron"
+  ],
+  "heart": [
+   "cinnamon",
+   "orange blossom",
+   "cardamom",
+   "praline"
+  ],
+  "base": [
+   "vanilla",
+   "guaiac wood",
+   "ambroxan"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://us.parfums-de-marly.com/products/althair-exclusif"
+ },
+ {
+  "id": "pdm-meliora",
+  "brand": "Parfums de Marly",
+  "name": "Meliora",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "floral",
+   "sweet",
+   "vanilla"
+  ],
+  "top": [
+   "blackcurrant",
+   "raspberry",
+   "lemon"
+  ],
+  "heart": [
+   "rose",
+   "ylang-ylang",
+   "jasmine tea"
+  ],
+  "base": [
+   "vanilla",
+   "musk",
+   "praline"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://parfums-de-marly.com/products/meliora"
+ },
+ {
+  "id": "pdm-palatine",
+  "brand": "Parfums de Marly",
+  "name": "Palatine",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "powdery",
+   "fruity",
+   "sweet",
+   "woody"
+  ],
+  "top": [
+   "mandarin",
+   "bergamot",
+   "pear"
+  ],
+  "heart": [
+   "violet",
+   "lavandin",
+   "jasmine"
+  ],
+  "base": [
+   "sandalwood",
+   "patchouli",
+   "musk",
+   "praline"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://ksa.parfums-de-marly.com/products/palatine"
+ },
+ {
+  "id": "pdm-cassili",
+  "brand": "Parfums de Marly",
+  "name": "Cassili",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "floral",
+   "sweet",
+   "vanilla",
+   "woody"
+  ],
+  "top": [
+   "currant",
+   "plum",
+   "peach"
+  ],
+  "heart": [
+   "rose",
+   "mimosa",
+   "white flowers"
+  ],
+  "base": [
+   "sandalwood",
+   "tonka bean",
+   "vanilla"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://us.parfums-de-marly.com/products/cassili"
+ },
+ {
+  "id": "mfk-gentle-fluidity-gold",
+  "brand": "Maison Francis Kurkdjian",
+  "name": "Gentle Fluidity Gold",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Amber",
+  "accords": [
+   "musky",
+   "amber",
+   "vanilla",
+   "aromatic",
+   "spicy"
+  ],
+  "top": [
+   "juniper berry",
+   "nutmeg"
+  ],
+  "heart": [
+   "coriander"
+  ],
+  "base": [
+   "musk",
+   "ambery woods",
+   "vanilla"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.nordstrom.com/s/maison-francis-kurkdjian-paris-gentle-fluidity-gold-eau-de-parfum/7890729"
+ },
+ {
+  "id": "mfk-gentle-fluidity-silver",
+  "brand": "Maison Francis Kurkdjian",
+  "name": "Gentle Fluidity Silver",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "aromatic",
+   "spicy",
+   "musky",
+   "fresh"
+  ],
+  "top": [
+   "juniper berry",
+   "nutmeg"
+  ],
+  "heart": [
+   "coriander"
+  ],
+  "base": [
+   "musk",
+   "ambery woods",
+   "vanilla"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.nordstrom.com/s/gentle-fluidity-silver-eau-de-parfum/5495595"
+ },
+ {
+  "id": "mfk-aqua-universalis",
+  "brand": "Maison Francis Kurkdjian",
+  "name": "Aqua Universalis",
+  "concentration": "Eau de Toilette",
+  "gender": "unisex",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "fresh",
+   "floral",
+   "musky"
+  ],
+  "top": [
+   "lemon",
+   "bergamot"
+  ],
+  "heart": [
+   "white flowers"
+  ],
+  "base": [
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.nordstrom.com/s/maison-francis-kurkdjian-paris-aqua-universalis-eau-de-toilette/7054839"
+ },
+ {
+  "id": "mfk-amyris-homme",
+  "brand": "Maison Francis Kurkdjian",
+  "name": "Amyris Homme",
+  "concentration": "Eau de Toilette",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "aromatic",
+   "powdery",
+   "citrus",
+   "sweet"
+  ],
+  "top": [
+   "mandarin",
+   "rosemary"
+  ],
+  "heart": [
+   "saffron",
+   "iris"
+  ],
+  "base": [
+   "amyris",
+   "cedar",
+   "tonka bean"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.neimanmarcus.com/p/maison-francis-kurkdjian-amyris-homme-eau-de-toilette-1-1-oz-prod246650082"
+ },
+ {
+  "id": "mfk-amyris-homme-extrait",
+  "brand": "Maison Francis Kurkdjian",
+  "name": "Amyris Homme",
+  "concentration": "Extrait de Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "spicy",
+   "vanilla",
+   "powdery",
+   "sweet"
+  ],
+  "top": [
+   "mandarin",
+   "cinnamon"
+  ],
+  "heart": [
+   "saffron",
+   "iris"
+  ],
+  "base": [
+   "amyris",
+   "vanilla",
+   "tonka bean"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/maison-francis-kurkdjian-amyris-homme-extrait-de-parfum-70ml-000000000006498728"
+ },
+ {
+  "id": "mfk-l-homme-a-la-rose",
+  "brand": "Maison Francis Kurkdjian",
+  "name": "L'Homme À la rose",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "citrus",
+   "woody",
+   "amber",
+   "fresh"
+  ],
+  "top": [
+   "grapefruit",
+   "damask rose"
+  ],
+  "heart": [
+   "clary sage",
+   "ambery woods"
+  ],
+  "base": [
+   "centifolia rose",
+   "cistus"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.nordstrom.com/s/maison-francis-kurkdjian-paris-lhomme-la-rose-eau-de-parfum/5719401"
+ },
+ {
+  "id": "mfk-724",
+  "brand": "Maison Francis Kurkdjian",
+  "name": "724",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Floral",
+  "accords": [
+   "musky",
+   "floral",
+   "fresh",
+   "citrus"
+  ],
+  "top": [
+   "aldehydes",
+   "bergamot"
+  ],
+  "heart": [
+   "jasmine",
+   "sweet pea",
+   "mock orange"
+  ],
+  "base": [
+   "sandalwood",
+   "white musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.saksfifthavenue.com/product/maison-francis-kurkdjian-724-eau-de-parfum-0400017362897.html"
+ },
+ {
+  "id": "mfk-petit-matin",
+  "brand": "Maison Francis Kurkdjian",
+  "name": "Petit Matin",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "fresh",
+   "aromatic",
+   "floral",
+   "musky"
+  ],
+  "top": [
+   "litsea cubeba",
+   "lemon",
+   "lavandin",
+   "orange blossom"
+  ],
+  "heart": [
+   "hawthorn"
+  ],
+  "base": [
+   "musk",
+   "ambroxan"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/GB/en/product/maison-francis-kurkdjian-petit-matin-eau-de-parfum-35ml_R04319721/"
+ },
+ {
+  "id": "mfk-apom",
+  "brand": "Maison Francis Kurkdjian",
+  "name": "APOM",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "aromatic",
+   "amber",
+   "vanilla",
+   "sweet"
+  ],
+  "top": [
+   "orange blossom",
+   "lavender"
+  ],
+  "heart": [
+   "ylang-ylang",
+   "vanilla"
+  ],
+  "base": [
+   "ambery woods"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/US/en/product/maison-francis-kurkdjian-apom-eau-de-parfum-70ml_R04375153/"
+ },
+ {
+  "id": "mfk-aqua-celestia",
+  "brand": "Maison Francis Kurkdjian",
+  "name": "Aqua Celestia",
+  "concentration": "Eau de Toilette",
+  "gender": "unisex",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "fresh",
+   "fruity",
+   "floral",
+   "musky"
+  ],
+  "top": [
+   "lime",
+   "mint"
+  ],
+  "heart": [
+   "blackcurrant bud",
+   "mimosa"
+  ],
+  "base": [
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.neimanmarcus.com/p/Maison-Francis-Kurkdjian-Aqua-Celestia-Eau-de-Toilette-6-7-oz-198-mL-prod197730085"
+ },
+ {
+  "id": "mfk-amyris-femme-extrait",
+  "brand": "Maison Francis Kurkdjian",
+  "name": "Amyris Femme",
+  "concentration": "Extrait de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "woody",
+   "powdery",
+   "amber"
+  ],
+  "top": [
+   "mandarin blossom",
+   "pear"
+  ],
+  "heart": [
+   "jasmine",
+   "iris"
+  ],
+  "base": [
+   "amyris",
+   "ambery woods"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.johnlewis.com/maison-francis-kurkdjian-amyris-femme-extrait-de-parfum-70ml/p4315649"
+ }
+]

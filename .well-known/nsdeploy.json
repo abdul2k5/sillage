@@ -1,0 +1,17 @@
+{
+  "protocol": "nsdeploy-link/v1",
+  "exports": [
+    {
+      "network": "sillage_advisor",
+      "front_man": "sillage_advisor",
+      "aliases": [
+        "sillage_advisor"
+      ],
+      "url": "sillage_advisor"
+    }
+  ],
+  "imports": [],
+  "link_updates": {
+    "mode": "browser-local"
+  }
+}

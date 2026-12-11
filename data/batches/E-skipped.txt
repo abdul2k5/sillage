@@ -1,0 +1,7 @@
+Versace Versense: verified (notino.co.uk) but left out because Versace reached its target of 15.
+Dolce & Gabbana The One for Men Eau de Parfum: retailer pyramids (John Lewis, Harrods) do not contain the brand's key notes (blood orange, clary sage, sandalwood); added the EDT instead.
+Dolce & Gabbana The One Mysterious Night: only source found (FragranceX) shows it sold out; looks discontinued.
+Dolce & Gabbana Q Intense: Sephora lists key notes only, no pyramid.
+Gucci Guilty Essence Pour Homme: Dillard's listing has a garbled base (repeats top/heart notes).
+Gucci Guilty Pour Homme Elixir: The Perfume Shop's notes table contradicts its own description and the product name on the page.
+Gucci (7 more to reach 18: e.g. Flora Gorgeous Jasmine/Magnolia/Orchid, Bloom Ambrosia di Fiori, Rush), Burberry (12), Bvlgari (15), Montblanc (8), Hugo Boss (10): not verified. The session's shared WebSearch budget (200 per turn) ran out, and WebFetch may only use URLs from search results.

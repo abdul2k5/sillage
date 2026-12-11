@@ -1,0 +1,11 @@
+{
+  "networks": [
+    {
+      "name": "sillage_advisor"
+    }
+  ],
+  "actions": {
+    "version": 1,
+    "module": "./bridge-actions.js"
+  }
+}

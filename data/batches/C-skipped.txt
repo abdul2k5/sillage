@@ -1,0 +1,9 @@
+Guerlain La Petite Robe Noire (Eau de Parfum): brand page gives only key notes, no pyramid; retailer pyramid not yet read (WebFetch quota hit before it could be checked).
+Dior Sauvage (Eau de Parfum): FragranceNet and FragranceX pyramids omit the brand's key note vanilla (they look like the EDT pyramid), Notino lists only two notes, Harrods page would not load; no matching full pyramid found yet.
+UNFINISHED: work stopped at 8 entries because WebFetch hit its usage limit (resets 1:20am Asia/Singapore); remaining Dior, Chanel, Guerlain, Hermès and Louis Vuitton targets not yet researched.
+--- C2 run ---
+Dior Sauvage Parfum: Dillard's lists only a flat key-note list; no pyramid source could be read before the shared search budget ran out.
+Dior Sauvage (Eau de Parfum): still unverified (Harrods pages blocked; FragranceNet/FragranceX pyramids omit the key note vanilla).
+Dior Homme Eau: only source found (Nordstrom) shows it sold out; looks discontinued, skipped.
+Hermès Un Jardin sur la Lagune: added with a flat note list in heart (FragranceNet gives no pyramid).
+NOT STARTED: Chanel (22), Louis Vuitton (15) and the remaining ~19 Dior were not researched: the turn's shared WebSearch budget (200 calls) was used up.

@@ -1,0 +1,11 @@
+Frédéric Malle French Lover: retailer pyramids found (Harrods via Scento, perfume.com) did not contain the brand's key notes (patchouli, galbanum/angelica); not verified.
+Frédéric Malle Une Rose: now sold as Rose Tonnerre; skipped to avoid a wrong name.
+Memo Paris Lalibela: WebFetch usage limit reached before a listing could be read; not verified.
+Memo Paris Odéon: WebFetch usage limit reached before a listing could be read; not verified.
+Ex Nihilo (6), Montale (12), Mancera (12), Kayali (10), Juliette Has a Gun (5), Escentric Molecules (3), Sol de Janeiro (6), Ariana Grande (8), Billie Eilish (4), Maison Crivelli (5), Tiziana Terenzi (6), BDK Parfums (6), Vilhelm Parfumerie (5), Goldfield & Banks (4): not started; WebFetch hit its usage limit (resets 1:20am Asia/Singapore, 11 Dec 2026), so no listings could be read and nothing was verified.
+--- Run 2 (I2-niche-and-celebrity.json) ---
+Memo Paris Lalibela: notino, perfume.com and Dillard's give three different pyramids and the brand page lists none; not verified.
+Montale Amandes Orientales: the brand URL now redirects to Amber & Spices; skipped to avoid a wrong name.
+Mancera Aoud Lemon Mint: the only pyramid found (notino) has no mint or lemon-mint character and was not confirmed elsewhere; not verified.
+Mancera Kumkat Wood: the only pyramid found (notino) does not contain kumquat; not verified.
+Kayali (10), Juliette Has a Gun (5), Escentric Molecules (3), Sol de Janeiro (6), Ariana Grande (8), Billie Eilish (4), Maison Crivelli (5), Tiziana Terenzi (6), BDK Parfums (6), Vilhelm Parfumerie (5), Goldfield & Banks (4): not started; the WebSearch budget for this turn (200 calls, shared) ran out, so no listings could be found or verified.

@@ -1,0 +1,1125 @@
+[
+ {
+  "id": "tom-ford-black-orchid",
+  "brand": "Tom Ford",
+  "name": "Black Orchid",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Amber",
+  "accords": [
+   "amber",
+   "floral",
+   "earthy",
+   "sweet",
+   "spicy"
+  ],
+  "top": [
+   "ylang ylang",
+   "bergamot",
+   "lemon",
+   "mandarin",
+   "blackcurrant",
+   "truffle"
+  ],
+  "heart": [
+   "spicy notes",
+   "fruits",
+   "orchid",
+   "lotus",
+   "gardenia",
+   "jasmine"
+  ],
+  "base": [
+   "patchouli",
+   "sandalwood",
+   "dark chocolate",
+   "incense",
+   "amber",
+   "vetiver",
+   "vanilla",
+   "musk"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/tom-ford-black-orchid-eau-de-parfum-100ml-000000000001307804"
+ },
+ {
+  "id": "tom-ford-noir-extreme",
+  "brand": "Tom Ford",
+  "name": "Noir Extreme",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Amber",
+  "accords": [
+   "amber",
+   "spicy",
+   "sweet",
+   "vanilla",
+   "woody"
+  ],
+  "top": [
+   "mandarin",
+   "neroli",
+   "saffron",
+   "cardamom",
+   "nutmeg"
+  ],
+  "heart": [
+   "kulfi",
+   "orange blossom",
+   "jasmine",
+   "rose",
+   "mastic"
+  ],
+  "base": [
+   "vanilla",
+   "sandalwood",
+   "amber",
+   "wood"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/tom-ford-noir-extreme-eau-de-parfum-100-ml-000000000004799854"
+ },
+ {
+  "id": "tom-ford-oud-minerale",
+  "brand": "Tom Ford",
+  "name": "Oud Minérale",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Oud",
+  "accords": [
+   "aquatic",
+   "oud",
+   "amber",
+   "woody"
+  ],
+  "top": [
+   "marine notes"
+  ],
+  "heart": [
+   "oud"
+  ],
+  "base": [
+   "ambergris"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/tom-ford-oud-minerale-eau-de-parfum-50ml-000000000007558070"
+ },
+ {
+  "id": "tom-ford-ebene-fume",
+  "brand": "Tom Ford",
+  "name": "Ébène Fumé",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "smoky",
+   "spicy"
+  ],
+  "top": [
+   "palo santo"
+  ],
+  "heart": [
+   "ebony"
+  ],
+  "base": [
+   "black pepper"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-gb/p/tom-ford-ebene-fume-eau-de-parfum-30ml-000000000007894789"
+ },
+ {
+  "id": "tom-ford-costa-azzurra",
+  "brand": "Tom Ford",
+  "name": "Costa Azzurra",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "woody",
+   "citrus",
+   "fresh"
+  ],
+  "top": [
+   "juniper berry",
+   "myrtle"
+  ],
+  "heart": [
+   "lemon",
+   "cypress"
+  ],
+  "base": [
+   "cistus",
+   "oak"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/tom-ford-costa-azzurra-eau-de-parfum-100ml-000000000007148684"
+ },
+ {
+  "id": "tom-ford-vanille-fatale",
+  "brand": "Tom Ford",
+  "name": "Vanille Fatale",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Gourmand",
+  "accords": [
+   "vanilla",
+   "gourmand",
+   "spicy",
+   "leather",
+   "tobacco"
+  ],
+  "top": [
+   "coriander",
+   "saffron"
+  ],
+  "heart": [
+   "coffee",
+   "frangipani",
+   "barley",
+   "narcissus"
+  ],
+  "base": [
+   "vanilla",
+   "suede",
+   "tobacco",
+   "mahogany"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/tom-ford-vanille-fatale-eau-de-parfum-30ml-000000000007894796"
+ },
+ {
+  "id": "tom-ford-grey-vetiver",
+  "brand": "Tom Ford",
+  "name": "Grey Vetiver",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "citrus",
+   "aromatic",
+   "spicy",
+   "earthy"
+  ],
+  "top": [
+   "grapefruit",
+   "orange blossom",
+   "sage"
+  ],
+  "heart": [
+   "nutmeg",
+   "orris root",
+   "pimento"
+  ],
+  "base": [
+   "vetiver",
+   "woody notes",
+   "amber",
+   "oakmoss"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/tom-ford-grey-vetiver-eau-de-parfum-100ml-000000000002281199"
+ },
+ {
+  "id": "tom-ford-velvet-orchid",
+  "brand": "Tom Ford",
+  "name": "Velvet Orchid",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "sweet",
+   "amber",
+   "leather"
+  ],
+  "top": [
+   "bergamot",
+   "mandarin",
+   "honey"
+  ],
+  "heart": [
+   "jasmine",
+   "rose",
+   "black orchid",
+   "orange blossom",
+   "magnolia",
+   "hyacinth",
+   "narcissus",
+   "heliotrope"
+  ],
+  "base": [
+   "suede",
+   "myrrh",
+   "sandalwood",
+   "labdanum",
+   "peru balsam"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/tom-ford-velvet-orchid-eau-de-parfum-100ml-000000000004489349"
+ },
+ {
+  "id": "tom-ford-jasmin-rouge",
+  "brand": "Tom Ford",
+  "name": "Jasmin Rouge",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "spicy",
+   "amber",
+   "leather",
+   "vanilla"
+  ],
+  "top": [
+   "bergamot",
+   "mandarin",
+   "cinnamon",
+   "ginger",
+   "cardamom",
+   "black pepper",
+   "white pepper"
+  ],
+  "heart": [
+   "jasmine sambac",
+   "broom",
+   "neroli",
+   "ylang ylang",
+   "clary sage"
+  ],
+  "base": [
+   "vanilla",
+   "labdanum",
+   "leather",
+   "wood",
+   "amber"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/tom-ford-jasmin-rouge-eau-de-parfum-50ml-000000000002600501"
+ },
+ {
+  "id": "tom-ford-mandarino-di-amalfi",
+  "brand": "Tom Ford",
+  "name": "Mandarino di Amalfi",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "aromatic",
+   "green",
+   "fresh"
+  ],
+  "top": [
+   "tarragon",
+   "mint",
+   "blackcurrant",
+   "grapefruit",
+   "lemon",
+   "basil"
+  ],
+  "heart": [
+   "black pepper",
+   "coriander",
+   "orange blossom",
+   "clary sage",
+   "shiso",
+   "jasmine"
+  ],
+  "base": [
+   "vetiver",
+   "amber",
+   "labdanum",
+   "musk",
+   "civet"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/tom-ford-mandarino-di-amalfi-eau-de-parfum-50ml-000000000004178683"
+ },
+ {
+  "id": "tom-ford-electric-cherry",
+  "brand": "Tom Ford",
+  "name": "Electric Cherry",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "floral",
+   "musky",
+   "spicy"
+  ],
+  "top": [
+   "cherry",
+   "ginger"
+  ],
+  "heart": [
+   "jasmine sambac"
+  ],
+  "base": [
+   "pink pepper",
+   "ambrettolide",
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/tom-ford-electric-cherry-eau-de-parfum-30ml-000000000007894801"
+ },
+ {
+  "id": "tom-ford-cherry-smoke",
+  "brand": "Tom Ford",
+  "name": "Cherry Smoke",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "smoky",
+   "woody",
+   "floral"
+  ],
+  "top": [
+   "dark cherry"
+  ],
+  "heart": [
+   "osmanthus"
+  ],
+  "base": [
+   "smoked wood"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/tom-ford-cherry-smoke-eau-de-parfum-50ml-000000000007383811"
+ },
+ {
+  "id": "tom-ford-noir",
+  "brand": "Tom Ford",
+  "name": "Noir",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Amber",
+  "accords": [
+   "amber",
+   "spicy",
+   "powdery",
+   "leather",
+   "aromatic"
+  ],
+  "top": [
+   "bergamot",
+   "verbena",
+   "caraway",
+   "pink pepper",
+   "violet"
+  ],
+  "heart": [
+   "black pepper",
+   "nutmeg",
+   "iris",
+   "geranium",
+   "bulgarian rose",
+   "clary sage"
+  ],
+  "base": [
+   "opoponax",
+   "amber",
+   "patchouli",
+   "vetiver",
+   "civet",
+   "vanilla",
+   "styrax",
+   "leather",
+   "benzoin"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/tom-ford-noir-eau-de-parfum-100ml-000000000002945609"
+ },
+ {
+  "id": "tom-ford-santal-blush",
+  "brand": "Tom Ford",
+  "name": "Santal Blush",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "spicy",
+   "floral"
+  ],
+  "top": [
+   "sandalwood"
+  ],
+  "heart": [
+   "cinnamon"
+  ],
+  "base": [
+   "ylang ylang"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-gb/p/tom-ford-santal-blush-eau-de-parfum-50ml-000000000007256208"
+ },
+ {
+  "id": "tom-ford-vanilla-sex",
+  "brand": "Tom Ford",
+  "name": "Vanilla Sex",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Gourmand",
+  "accords": [
+   "vanilla",
+   "sweet",
+   "woody",
+   "gourmand"
+  ],
+  "top": [
+   "vanilla tincture"
+  ],
+  "heart": [
+   "vanilla"
+  ],
+  "base": [
+   "sandalwood"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/tom-ford-vanilla-sex-eau-de-parfum-50ml-000000000007554922"
+ },
+ {
+  "id": "tom-ford-fleur-de-portofino",
+  "brand": "Tom Ford",
+  "name": "Fleur de Portofino",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "citrus",
+   "sweet",
+   "fresh"
+  ],
+  "top": [
+   "bergamot",
+   "lemon",
+   "tangerine",
+   "bitter orange leaf",
+   "violet leaf",
+   "lilac"
+  ],
+  "heart": [
+   "acacia",
+   "magnolia",
+   "orange blossom",
+   "moroccan rose",
+   "jasmine"
+  ],
+  "base": [
+   "honey",
+   "cistus",
+   "vanilla",
+   "tolu balsam",
+   "civet",
+   "ambrette"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-gt/p/tom-ford-fleur-de-portofino-eau-de-parfum-50ml-000000000004842015"
+ },
+ {
+  "id": "tom-ford-myrrhe-mystere",
+  "brand": "Tom Ford",
+  "name": "Myrrhe Mystère",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Amber",
+  "accords": [
+   "amber",
+   "vanilla",
+   "woody",
+   "smoky"
+  ],
+  "top": [
+   "myrrh"
+  ],
+  "heart": [
+   "sandalwood"
+  ],
+  "base": [
+   "vanilla"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/tom-ford-myrrhe-mystere-eau-de-parfum-50ml-000000000007482922"
+ },
+ {
+  "id": "tom-ford-noir-de-noir",
+  "brand": "Tom Ford",
+  "name": "Noir de Noir",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "earthy",
+   "oud",
+   "vanilla",
+   "spicy"
+  ],
+  "top": [
+   "saffron"
+  ],
+  "heart": [
+   "black rose",
+   "truffle"
+  ],
+  "base": [
+   "vanilla",
+   "patchouli",
+   "oud"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.perfume.com/tom-ford/tom-ford-noir-de-noir/women-perfume"
+ },
+ {
+  "id": "tom-ford-rose-prick",
+  "brand": "Tom Ford",
+  "name": "Rose Prick",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "spicy",
+   "earthy",
+   "sweet"
+  ],
+  "top": [
+   "sichuan pepper",
+   "turmeric"
+  ],
+  "heart": [
+   "bulgarian rose",
+   "turkish rose",
+   "rose de mai"
+  ],
+  "base": [
+   "patchouli",
+   "tonka bean"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.fragrancex.com/products/tom-ford/tom-ford-rose-prick-perfume"
+ },
+ {
+  "id": "tom-ford-tobacco-oud",
+  "brand": "Tom Ford",
+  "name": "Tobacco Oud",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Oud",
+  "accords": [
+   "tobacco",
+   "oud",
+   "spicy",
+   "woody",
+   "smoky"
+  ],
+  "top": [
+   "whiskey"
+  ],
+  "heart": [
+   "cinnamon",
+   "spicy notes",
+   "coriander"
+  ],
+  "base": [
+   "tobacco",
+   "oud",
+   "sandalwood",
+   "patchouli",
+   "benzoin",
+   "incense",
+   "vanilla",
+   "cedar"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.fragrancex.com/products/tom-ford/tom-ford-tobacco-oud-perfume"
+ },
+ {
+  "id": "le-labo-another-13",
+  "brand": "Le Labo",
+  "name": "Another 13",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Woody",
+  "accords": [
+   "musky",
+   "woody",
+   "fruity",
+   "amber"
+  ],
+  "top": [
+   "pear",
+   "apple",
+   "citrus"
+  ],
+  "heart": [
+   "ambrette",
+   "moss",
+   "jasmine"
+  ],
+  "base": [
+   "iso e super",
+   "ambroxan",
+   "helvetolide",
+   "ambrettolide"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/US/en/product/le-labo-another-13-eau-de-parfum-15ml_R04334162/"
+ },
+ {
+  "id": "le-labo-the-noir-29",
+  "brand": "Le Labo",
+  "name": "Thé Noir 29",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "aromatic",
+   "fruity",
+   "tobacco",
+   "musky"
+  ],
+  "top": [
+   "fig",
+   "bay leaf",
+   "bergamot"
+  ],
+  "heart": [
+   "cedar",
+   "vetiver",
+   "musk"
+  ],
+  "base": [
+   "tobacco",
+   "hay"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/US/en/product/le-labo-th-noir-29-eau-de-parfum-15ml_R04334166/"
+ },
+ {
+  "id": "le-labo-bergamote-22",
+  "brand": "Le Labo",
+  "name": "Bergamote 22",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "fresh",
+   "musky",
+   "woody"
+  ],
+  "top": [],
+  "heart": [
+   "bergamot",
+   "vetiver",
+   "grapefruit",
+   "orange blossom",
+   "petitgrain",
+   "musk",
+   "cedar",
+   "vanilla",
+   "amber"
+  ],
+  "base": [],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/GB/en/product/le-labo-bergamote-22-eau-de-parfum-15ml_R04334163/"
+ },
+ {
+  "id": "le-labo-lys-41",
+  "brand": "Le Labo",
+  "name": "Lys 41",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "sweet",
+   "musky",
+   "woody"
+  ],
+  "top": [],
+  "heart": [
+   "jasmine",
+   "tuberose",
+   "lily",
+   "woods",
+   "vanilla",
+   "musk"
+  ],
+  "base": [],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/US/en/product/le-labo-lys-41-eau-de-parfum-15ml_1067-3005554-J1R4010000/"
+ },
+ {
+  "id": "le-labo-oud-27",
+  "brand": "Le Labo",
+  "name": "Oud 27",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Oud",
+  "accords": [
+   "oud",
+   "woody",
+   "smoky",
+   "spicy",
+   "earthy"
+  ],
+  "top": [],
+  "heart": [
+   "oud",
+   "cedar",
+   "incense",
+   "patchouli",
+   "black pepper",
+   "saffron",
+   "guaiac wood"
+  ],
+  "base": [],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/US/en/product/le-labo-oud-27-eau-de-parfum_1067-3005660-050PO27100/"
+ },
+ {
+  "id": "le-labo-rose-31",
+  "brand": "Le Labo",
+  "name": "Rose 31",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "spicy",
+   "woody",
+   "smoky"
+  ],
+  "top": [],
+  "heart": [
+   "rose",
+   "cumin",
+   "incense",
+   "cedar",
+   "guaiac wood",
+   "cistus"
+  ],
+  "base": [],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/US/en/product/le-labo-rose-31-eau-de-parfum-15ml_1067-3005660-015PR31100/"
+ },
+ {
+  "id": "le-labo-the-matcha-26",
+  "brand": "Le Labo",
+  "name": "Thé Matcha 26",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Woody",
+  "accords": [
+   "green",
+   "woody",
+   "fruity",
+   "citrus"
+  ],
+  "top": [],
+  "heart": [
+   "matcha tea",
+   "fig",
+   "vetiver",
+   "cedar",
+   "bitter orange"
+  ],
+  "base": [],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/US/en/product/le-labo-th-matcha-26-eau-de-parfum-50ml_R03838539/"
+ },
+ {
+  "id": "le-labo-patchouli-24",
+  "brand": "Le Labo",
+  "name": "Patchouli 24",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Leather",
+  "accords": [
+   "leather",
+   "smoky",
+   "earthy",
+   "vanilla"
+  ],
+  "top": [],
+  "heart": [
+   "leather",
+   "patchouli",
+   "birch",
+   "tar",
+   "vanilla"
+  ],
+  "base": [],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.nordstrom.com/s/le-labo-patchouli-24-eau-de-parfum/4335776"
+ }
+]

@@ -1,0 +1,13 @@
+Lattafa Raghba: brand page (lattafa-usa.com) gives only a flat note list (sugar, oud, incense, vanilla, sandalwood, musk); the FragranceX pyramid does not contain sugar, so it could not be confirmed against the brand's key notes.
+Lattafa Ana Abiyedh Rouge, Velvet Oud, Pride Ishq Al Shuyukh Gold, Musamam White Intense, Al Noble Ameer: sources found by search but not read; the session hit its usage limit before the pages could be fetched. Not verified.
+Remaining targets not started (usage limit): Lattafa 25 more, Armaf 25, Afnan 20, Rasasi 15.
+--- Second pass (A2) ---
+Lattafa Ana Abiyedh Rouge: lattafa-usa.com page's note list contradicts its own description (different top/heart notes).
+Lattafa Al Noble Wazeer: lattafa.com page's pyramid contradicts its own product description.
+Lattafa Pride Vintage Radio: FragranceX page gives two different pyramids (FAQ vs description).
+Lattafa Raghba: still unverified (see above).
+Armaf Club de Nuit Maleka: perfume.com lists only vague notes ("Citrus, Spice / Floral, Rose / Woody, Spicy") with copy errors; FragranceX page would not load.
+Armaf Club de Nuit Precieux IV: armaf.com lists it as Eau de Toilette for women, Notino as unisex perfume extract; concentration/gender conflict.
+Armaf Odyssey Mandarin Sky Elixir: FragranceNet gives no tiered pyramid (lavender, black pepper, cardamom unplaced).
+Armaf Club de Nuit Blue Iconic: FragranceX page would not load.
+Not started: Armaf 15 more, Afnan 20, Rasasi 15 -- the shared 200-search-per-turn web search budget ran out.

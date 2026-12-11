@@ -1,0 +1,12 @@
+Al Haramain L'Aventure Intense: brand page lists the identical pyramid to L'Aventure (likely pasted from the original); not confident, left out.
+Al Haramain Amber Oud Rouge Edition: brand page shows no notes; retailer check not completed.
+Al Haramain L'Aventure Rose, L'Aventure Gold, L'Aventure Femme, Detour Noir, Portfolio Imperial Oud: brand pages found but could not be read (WebFetch usage limit hit); not yet verified.
+Maison Alhambra, French Avenue / Fragrance World, Swiss Arabian, Ard Al Zaafaran, Al Rehab, Paris Corner: not started; WebFetch usage limit reached (resets 1:20am Asia/Singapore), so no pyramids could be verified.
+Al Haramain Detour Noir: brand notes table puts vanilla/patchouli in the heart and cardamom/bergamot-type notes in the base, and the page's own description lists different notes; inconsistent, left out.
+Maison Alhambra Salvo Intense: FragranceNet and Perfumania both print the exact Salvo pyramid; likely copied, left out.
+Maison Alhambra Salvo Elixir, Kismet Moscow: retailer pages list only top notes.
+Maison Alhambra Kismet Magic: FragranceNet (men, bergamot/lemon) and Perfumania (women, cognac/cinnamon) disagree.
+Maison Alhambra Tobacco Touch: Perfumania lists no base notes.
+Maison Alhambra Chateau Ottoman, Olivia: FragranceX pages give two conflicting note lists.
+Maison Alhambra Jean Lowe Matiere/Fraiche, Glacier Le Noir, Philos Pura, Toscano Leather, Baroque Rouge Extrait: retailer pages failed to load.
+French Avenue / Fragrance World, Swiss Arabian, Ard Al Zaafaran, Al Rehab, Paris Corner: not started; the shared WebSearch budget (200 per turn) ran out, so no listing URLs could be found.

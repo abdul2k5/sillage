@@ -1,0 +1,12 @@
+Valentino Donna (Eau de Parfum, 2015): Valentino's pyramid (grapefruit, bergamot / peach, praline / iris, patchouli) leaves out its own key note Turkish rose; Selfridges, Nordstrom and Notino give three different pyramids.
+Valentino Uomo (Eau de Toilette, 2014): Notino (bergamot / coffee, hazelnut, chocolate / leather, cedar) and Nordstrom (bergamot, myrtle / gianduia, iris / vanilla, vetiver, cedar) disagree; Selfridges gives only a flat list.
+Valentino Voce Viva Intensa: prose description only, no pyramid.
+Valentino Born in Roma Uomo The Gold: already skipped in wave 1 (discontinued, brand page garbled).
+Prada Luna Rossa Extreme: flat note list only (Nordstrom, Notino).
+Prada Candy Sugar Pop: Macy's pyramid has a caramel base; Prada's own list (peach, vanilla, bergamot, mahonia) has no caramel.
+Prada Infusion de Tubéreuse, Candy Night: no listing found.
+Chanel Bleu de Chanel Parfum: Selfridges describes only a fresh opening and a sandalwood base.
+Chanel Coco Noir: still skipped; retailers disagree on the top and base (see W1-skipped.txt).
+Chanel Chance Eau Fraîche: no pyramid; Harrods and Selfridges name citron, jasmine, teak wood without tiers.
+Dior Miss Dior (Eau de Parfum): Harrods' pages for different sizes give different heart and base notes (rose / vanilla, benzoin, tonka, sandalwood vs. musk only vs. tender wood).
+STOPPED wave 1 after a short retry, as REMAINING.md suggests: Chanel still needs 13, Dior 7, Valentino 3, Prada 2. Their remaining fragrances mostly have no brand pyramid, or their sources conflict.

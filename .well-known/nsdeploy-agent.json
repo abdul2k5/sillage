@@ -1,0 +1,7 @@
+{
+  "protocol": "nsdeploy-agent-mcp/v1",
+  "network": "sillage_advisor",
+  "front_man": "sillage_advisor",
+  "available": false,
+  "reason": "This is a static bundle; a public MCP facade requires an application host."
+}

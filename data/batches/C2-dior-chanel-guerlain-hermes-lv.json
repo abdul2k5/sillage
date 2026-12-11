@@ -1,0 +1,1226 @@
+[
+ {
+  "id": "guerlain-la-petite-robe-noire-edp",
+  "brand": "Guerlain",
+  "name": "La Petite Robe Noire",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "sweet",
+   "floral",
+   "gourmand",
+   "vanilla"
+  ],
+  "top": [
+   "black cherry",
+   "almond",
+   "berries",
+   "bergamot"
+  ],
+  "heart": [
+   "rose"
+  ],
+  "base": [
+   "tonka bean",
+   "almond",
+   "black tea"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-gb/p/guerlain-la-petite-robe-noire-eau-de-parfum-100ml-000000000002948006"
+ },
+ {
+  "id": "guerlain-samsara-edp",
+  "brand": "Guerlain",
+  "name": "Samsara",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "floral",
+   "vanilla",
+   "powdery",
+   "sweet"
+  ],
+  "top": [
+   "honeysuckle"
+  ],
+  "heart": [
+   "jasmine",
+   "ylang ylang"
+  ],
+  "base": [
+   "sandalwood",
+   "iris",
+   "tonka bean",
+   "vanilla"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-gb/p/guerlain-les-legendaires-samsara-eau-de-parfum-75ml-000000000006861778"
+ },
+ {
+  "id": "guerlain-idylle-edp",
+  "brand": "Guerlain",
+  "name": "Idylle",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fresh",
+   "musky",
+   "earthy"
+  ],
+  "top": [
+   "lily of the valley",
+   "peony",
+   "freesia",
+   "white lilac"
+  ],
+  "heart": [
+   "jasmine",
+   "bulgarian rose"
+  ],
+  "base": [
+   "patchouli",
+   "white musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.guerlain.com/us/en-us/p/les-legendaires-idylle---eau-de-parfum-P013274.html"
+ },
+ {
+  "id": "guerlain-spiritueuse-double-vanille",
+  "brand": "Guerlain",
+  "name": "Spiritueuse Double Vanille",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Gourmand",
+  "accords": [
+   "vanilla",
+   "sweet",
+   "amber",
+   "spicy",
+   "woody"
+  ],
+  "top": [
+   "pink pepper",
+   "bergamot",
+   "incense"
+  ],
+  "heart": [
+   "bulgarian rose",
+   "jasmine",
+   "ylang-ylang"
+  ],
+  "base": [
+   "vanilla",
+   "benzoin",
+   "rum",
+   "cedar"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/CN/en/cat/guerlain-lart-la-matire-spiritueuse-double-vanille-eau-de-parfum_R03866389/"
+ },
+ {
+  "id": "guerlain-tobacco-honey",
+  "brand": "Guerlain",
+  "name": "Tobacco Honey",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Amber",
+  "accords": [
+   "tobacco",
+   "sweet",
+   "spicy",
+   "amber",
+   "woody"
+  ],
+  "top": [
+   "sesame",
+   "anise",
+   "cloves"
+  ],
+  "heart": [
+   "honey",
+   "oud",
+   "vanilla"
+  ],
+  "base": [
+   "tobacco",
+   "tonka bean",
+   "sandalwood"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://harrods.com/en-gb/p/guerlain-tobacco-honey-eau-de-parfum-200ml-000000000007484795"
+ },
+ {
+  "id": "guerlain-heritage-edp",
+  "brand": "Guerlain",
+  "name": "Héritage",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "citrus",
+   "spicy",
+   "woody",
+   "vanilla"
+  ],
+  "top": [
+   "lemon",
+   "bergamot",
+   "lavender"
+  ],
+  "heart": [
+   "coriander",
+   "pink pepper"
+  ],
+  "base": [
+   "patchouli",
+   "cedar",
+   "vanilla",
+   "tonka bean"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "office",
+   "evening"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-gb/p/guerlain-heritage-eau-de-parfum-000000000007185257"
+ },
+ {
+  "id": "guerlain-neroli-outrenoir",
+  "brand": "Guerlain",
+  "name": "Néroli Outrenoir",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "floral",
+   "smoky",
+   "earthy",
+   "amber"
+  ],
+  "top": [
+   "petitgrain",
+   "bergamot"
+  ],
+  "heart": [
+   "orange blossom",
+   "neroli",
+   "smoked tea"
+  ],
+  "base": [
+   "amber seeds",
+   "moss",
+   "myrrh"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "evening"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://harrods.com/en-gb/p/guerlain-neroli-outrenoir-eau-de-parfum-100ml-000000000006916801"
+ },
+ {
+  "id": "guerlain-aqua-allegoria-nerolia-vetiver",
+  "brand": "Guerlain",
+  "name": "Aqua Allegoria Nerolia Vetiver",
+  "concentration": "Eau de Toilette",
+  "gender": "feminine",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "green",
+   "floral",
+   "woody",
+   "fresh"
+  ],
+  "top": [
+   "basil",
+   "bergamot",
+   "petitgrain lemon"
+  ],
+  "heart": [
+   "fig",
+   "orange blossom",
+   "rose"
+  ],
+  "base": [
+   "neroli",
+   "vetiver",
+   "white musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-gb/p/guerlain-aqua-allegoria-nerolia-vetiver-eau-de-toilette-125ml-000000000007159330"
+ },
+ {
+  "id": "guerlain-angelique-noire",
+  "brand": "Guerlain",
+  "name": "Angélique Noire",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Amber",
+  "accords": [
+   "sweet",
+   "vanilla",
+   "spicy",
+   "floral",
+   "woody"
+  ],
+  "top": [
+   "angelica seeds",
+   "pink pepper",
+   "pear"
+  ],
+  "heart": [
+   "jasmine sambac",
+   "caraway"
+  ],
+  "base": [
+   "angelica root",
+   "vanilla",
+   "cedar"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://harrods.com/en-gb/p/guerlain-angelique-noire-eau-de-parfum-100ml-000000000006916795"
+ },
+ {
+  "id": "hermes-terre-dhermes-parfum",
+  "brand": "Hermès",
+  "name": "Terre d'Hermès",
+  "concentration": "Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "citrus",
+   "earthy",
+   "amber"
+  ],
+  "top": [
+   "grapefruit",
+   "orange"
+  ],
+  "heart": [
+   "flint"
+  ],
+  "base": [
+   "woody notes",
+   "oakmoss",
+   "benzoin"
+  ],
+  "seasons": [
+   "spring",
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "office",
+   "evening"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/hermes-terre-dhermes-parfum-75ml-000000000001930018"
+ },
+ {
+  "id": "hermes-terre-dhermes-eau-givree",
+  "brand": "Hermès",
+  "name": "Terre d'Hermès Eau Givrée",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "fresh",
+   "spicy",
+   "woody",
+   "aromatic"
+  ],
+  "top": [
+   "citron"
+  ],
+  "heart": [
+   "juniper berries",
+   "timur"
+  ],
+  "base": [
+   "mineral",
+   "woods"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-pt/p/hermes-terre-dhermes-eau-givree-eau-de-parfum-100ml-000000000007185268"
+ },
+ {
+  "id": "hermes-h24-edt",
+  "brand": "Hermès",
+  "name": "H24",
+  "concentration": "Eau de Toilette",
+  "gender": "masculine",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "green",
+   "fresh",
+   "floral",
+   "woody"
+  ],
+  "top": [
+   "clary sage"
+  ],
+  "heart": [
+   "narcissus"
+  ],
+  "base": [
+   "rosewood"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-gb/p/hermes-h24-eau-de-toilette-100ml-000000000006793746"
+ },
+ {
+  "id": "hermes-h24-edp",
+  "brand": "Hermès",
+  "name": "H24",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "green",
+   "earthy",
+   "fresh"
+  ],
+  "top": [
+   "clary sage"
+  ],
+  "heart": [
+   "oakmoss"
+  ],
+  "base": [
+   "sclarene"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-ca/p/hermes-h24-eau-de-parfum-100ml-000000000007249863"
+ },
+ {
+  "id": "hermes-un-jardin-sur-le-nil",
+  "brand": "Hermès",
+  "name": "Un Jardin sur le Nil",
+  "concentration": "Eau de Toilette",
+  "gender": "unisex",
+  "family": "Fresh",
+  "accords": [
+   "green",
+   "fruity",
+   "fresh",
+   "floral",
+   "woody"
+  ],
+  "top": [
+   "green mango"
+  ],
+  "heart": [
+   "lotus"
+  ],
+  "base": [
+   "sycamore"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-ua/p/hermes-jardin-sur-le-nil-eau-de-toilette-100ml-000000000000879225"
+ },
+ {
+  "id": "hermes-twilly-dhermes",
+  "brand": "Hermès",
+  "name": "Twilly d'Hermès",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "spicy",
+   "citrus",
+   "woody",
+   "vanilla"
+  ],
+  "top": [
+   "ginger",
+   "bitter orange",
+   "bergamot"
+  ],
+  "heart": [
+   "orange blossom",
+   "tuberose",
+   "jasmine"
+  ],
+  "base": [
+   "sandalwood",
+   "vanilla"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.fragrancenet.com/perfume/hermes/twilly-dhermes/eau-de-parfum"
+ },
+ {
+  "id": "hermes-eau-des-merveilles",
+  "brand": "Hermès",
+  "name": "Eau des Merveilles",
+  "concentration": "Eau de Toilette",
+  "gender": "feminine",
+  "family": "Amber",
+  "accords": [
+   "amber",
+   "woody",
+   "citrus",
+   "earthy"
+  ],
+  "top": [
+   "lemon"
+  ],
+  "heart": [
+   "ambergris",
+   "amber"
+  ],
+  "base": [
+   "cedar",
+   "vetiver"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.fragrancenet.com/perfume/hermes/eau-des-merveilles/edt"
+ },
+ {
+  "id": "hermes-voyage-dhermes-edt",
+  "brand": "Hermès",
+  "name": "Voyage d'Hermès",
+  "concentration": "Eau de Toilette",
+  "gender": "unisex",
+  "family": "Aromatic",
+  "accords": [
+   "citrus",
+   "spicy",
+   "fresh",
+   "green",
+   "musky"
+  ],
+  "top": [
+   "cardamom",
+   "lemon",
+   "spicy notes"
+  ],
+  "heart": [
+   "tea",
+   "flowers",
+   "green notes"
+  ],
+  "base": [
+   "musk",
+   "woody notes"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.fragrancenet.com/fragrances/hermes/voyage-dhermes/edt"
+ },
+ {
+  "id": "hermes-bel-ami",
+  "brand": "Hermès",
+  "name": "Bel Ami",
+  "concentration": "Eau de Toilette",
+  "gender": "masculine",
+  "family": "Leather",
+  "accords": [
+   "leather",
+   "spicy",
+   "citrus",
+   "woody",
+   "earthy"
+  ],
+  "top": [
+   "sicilian mandarin",
+   "cardamom",
+   "lemon",
+   "bergamot"
+  ],
+  "heart": [
+   "carnation",
+   "cinnamon",
+   "jasmine",
+   "basil"
+  ],
+  "base": [
+   "leather",
+   "patchouli",
+   "cedar",
+   "moss",
+   "labdanum"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.perfume.com/hermes/bel-ami/men-cologne"
+ },
+ {
+  "id": "hermes-eau-dorange-verte",
+  "brand": "Hermès",
+  "name": "Eau d'Orange Verte",
+  "concentration": "Eau de Cologne",
+  "gender": "unisex",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "fresh",
+   "green",
+   "aromatic",
+   "fruity"
+  ],
+  "top": [
+   "mandarin",
+   "bitter orange",
+   "sweet orange",
+   "orange leaves",
+   "peppermint"
+  ],
+  "heart": [
+   "lily of the valley",
+   "neroli",
+   "honeysuckle",
+   "mango",
+   "pineapple"
+  ],
+  "base": [
+   "patchouli",
+   "oakmoss"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.fragrancex.com/products/hermes/eau-d-orange-verte-cologne"
+ },
+ {
+  "id": "hermes-barenia-edp",
+  "brand": "Hermès",
+  "name": "Barénia",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "woody",
+   "earthy"
+  ],
+  "top": [
+   "butterfly lily"
+  ],
+  "heart": [
+   "miracle berry"
+  ],
+  "base": [
+   "oak",
+   "patchouli"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-gb/p/hermes-barenia-eau-de-parfum-100ml-000000000007854623"
+ },
+ {
+  "id": "hermes-un-jardin-sur-la-lagune",
+  "brand": "Hermès",
+  "name": "Un Jardin sur la Lagune",
+  "concentration": "Eau de Toilette",
+  "gender": "unisex",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fresh",
+   "woody",
+   "aquatic"
+  ],
+  "top": [],
+  "heart": [
+   "lily",
+   "magnolia",
+   "woody notes",
+   "sea notes",
+   "pittosporum"
+  ],
+  "base": [],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.fragrancenet.com/fragrances/hermes/un-jardin-sur-la-lagune/edt"
+ },
+ {
+  "id": "hermes-terre-dhermes-eau-intense-vetiver",
+  "brand": "Hermès",
+  "name": "Terre d'Hermès Eau Intense Vétiver",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "earthy",
+   "citrus",
+   "spicy"
+  ],
+  "top": [
+   "citrus"
+  ],
+  "heart": [
+   "sichuan pepper",
+   "green bergamot"
+  ],
+  "base": [
+   "vetiver",
+   "wood"
+  ],
+  "seasons": [
+   "spring",
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "evening"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/hermes-terre-dhermes-eau-intense-vetiver-eau-de-parfum-100ml-000000000006172272"
+ },
+ {
+  "id": "hermes-24-faubourg-edp",
+  "brand": "Hermès",
+  "name": "24 Faubourg",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "amber",
+   "vanilla",
+   "powdery"
+  ],
+  "top": [
+   "orange",
+   "peach",
+   "hyacinth",
+   "ylang-ylang",
+   "bergamot"
+  ],
+  "heart": [
+   "black elder",
+   "iris",
+   "jasmine",
+   "gardenia",
+   "orange blossom"
+  ],
+  "base": [
+   "vanilla",
+   "patchouli",
+   "amber",
+   "sandalwood"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/hermes-24,-faubourg-eau-de-parfum-100ml-000000000000224859"
+ },
+ {
+  "id": "hermes-eau-de-rhubarbe-ecarlate",
+  "brand": "Hermès",
+  "name": "Eau de Rhubarbe Écarlate",
+  "concentration": "Eau de Cologne",
+  "gender": "unisex",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "fresh",
+   "green",
+   "musky"
+  ],
+  "top": [
+   "rhubarb"
+  ],
+  "heart": [
+   "lantana"
+  ],
+  "base": [
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-gb/p/hermes-eau-de-rhubarbe-ecarlate-eau-de-cologne-100ml-000000000005574858"
+ },
+ {
+  "id": "guerlain-lheure-bleue-edp",
+  "brand": "Guerlain",
+  "name": "L'Heure Bleue",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "powdery",
+   "floral",
+   "vanilla",
+   "fresh",
+   "musky"
+  ],
+  "top": [
+   "ozonic notes",
+   "pear",
+   "neroli"
+  ],
+  "heart": [
+   "iris",
+   "jasmine"
+  ],
+  "base": [
+   "vanilla",
+   "ambroxan",
+   "musk"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.guerlain.com/sg/en-sg/p/l%E2%80%99heure-bleue-eau-de-parfum-G062450.html"
+ },
+ {
+  "id": "dior-homme-edt",
+  "brand": "Dior",
+  "name": "Dior Homme",
+  "concentration": "Eau de Toilette",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "earthy",
+   "green"
+  ],
+  "top": [
+   "atlas cedar"
+  ],
+  "heart": [
+   "patchouli"
+  ],
+  "base": [
+   "vetiver"
+  ],
+  "seasons": [
+   "spring",
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.nordstrom.com/s/dior-homme-eau-de-toilette/5509627"
+ },
+ {
+  "id": "dior-homme-sport",
+  "brand": "Dior",
+  "name": "Dior Homme Sport",
+  "concentration": "Eau de Toilette",
+  "gender": "masculine",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "fresh",
+   "spicy",
+   "woody"
+  ],
+  "top": [
+   "bergamot"
+  ],
+  "heart": [
+   "elemi",
+   "pink pepper"
+  ],
+  "base": [
+   "incense",
+   "woody notes"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.nordstrom.com/s/the-dior-homme-sport-eau-de-toilette/6695259"
+ },
+ {
+  "id": "dior-fahrenheit-edt",
+  "brand": "Dior",
+  "name": "Fahrenheit",
+  "concentration": "Eau de Toilette",
+  "gender": "masculine",
+  "family": "Leather",
+  "accords": [
+   "leather",
+   "woody",
+   "floral",
+   "aromatic",
+   "spicy"
+  ],
+  "top": [
+   "lavender",
+   "mandarin",
+   "hawthorn",
+   "nutmeg flower",
+   "cedar",
+   "bergamot",
+   "chamomile",
+   "lemon"
+  ],
+  "heart": [
+   "nutmeg",
+   "honeysuckle",
+   "carnation",
+   "sandalwood",
+   "violet leaf",
+   "jasmine",
+   "lily of the valley",
+   "cedar"
+  ],
+  "base": [
+   "leather",
+   "tonka bean",
+   "amber",
+   "patchouli",
+   "musk",
+   "vetiver"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "evening",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/dior-fahrenheit-eau-de-toilette-100ml-000000000006763992"
+ },
+ {
+  "id": "dior-eau-sauvage-edt",
+  "brand": "Dior",
+  "name": "Eau Sauvage",
+  "concentration": "Eau de Toilette",
+  "gender": "masculine",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "aromatic",
+   "fresh",
+   "floral",
+   "earthy"
+  ],
+  "top": [
+   "lemon",
+   "petitgrain",
+   "rosemary"
+  ],
+  "heart": [
+   "jasmine",
+   "lavender",
+   "basil",
+   "hedione"
+  ],
+  "base": [
+   "vetiver",
+   "oakmoss"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.fragrancex.com/products/christian-dior/eau-sauvage-cologne"
+ },
+ {
+  "id": "dior-sauvage-extrait",
+  "brand": "Dior",
+  "name": "Sauvage",
+  "concentration": "Extrait de Parfum",
+  "gender": "masculine",
+  "family": "Oud",
+  "accords": [
+   "woody",
+   "oud",
+   "aromatic",
+   "earthy"
+  ],
+  "top": [
+   "lavender",
+   "bergamot"
+  ],
+  "heart": [
+   "oud"
+  ],
+  "base": [
+   "patchouli",
+   "vetiver",
+   "cedar"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/dior-sauvage-extrait-de-parfum-50ml-000000000000329104"
+ },
+ {
+  "id": "dior-eau-sauvage-parfum",
+  "brand": "Dior",
+  "name": "Eau Sauvage Parfum",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "aromatic",
+   "earthy",
+   "woody"
+  ],
+  "top": [
+   "bergamot",
+   "citron",
+   "lavender"
+  ],
+  "heart": [
+   "vetiver"
+  ],
+  "base": [
+   "elemi"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.notino.co.uk/dior/eau-sauvage-parfum2012-eau-de-parfum-for-men/"
+ }
+]

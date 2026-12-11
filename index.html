@@ -1,0 +1,121 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Sillage: a fragrance finder with an AI assistant. Search popular fragrances, find similar scents and cheaper alternatives, compare them and keep a shortlist.">
+    <title>Sillage · Fragrance finder</title>
+    <link rel="icon" href="favicon.svg" type="image/svg+xml">
+    <link rel="stylesheet" href="styles.css">
+    <script type="module" src="js/app.js"></script>
+    <script type="module" src="site.js"></script>
+  </head>
+  <body>
+    <a class="skip-link" href="#finder">Skip to the finder</a>
+    <header class="site-header">
+      <a class="brand" href="#">Sillage</a>
+      <nav aria-label="Main navigation">
+        <a href="#finder">Browse</a>
+        <a href="#shortlist">Shortlist</a>
+        <a href="#about">About the data</a>
+        <a href="#assistant">Ask Sillage</a>
+      </nav>
+    </header>
+    <main>
+      <section class="intro" aria-labelledby="intro-heading">
+        <p class="eyebrow">Fragrance finder</p>
+        <h1 id="intro-heading">Find your next scent.</h1>
+        <p class="lede">Search by mood, season or note. Find what smells like the one you love, or a cheaper alternative. Compare up to three side by side.</p>
+      </section>
+
+      <section id="finder" class="finder" aria-labelledby="finder-heading">
+        <h2 id="finder-heading">Browse the catalog</h2>
+        <form id="filters" class="filters" role="search">
+          <div class="field field-wide">
+            <label for="q">Name, brand or note</label>
+            <input id="q" name="q" type="search" placeholder="e.g. vanilla, Lattafa, BR540, sauvage elixir" maxlength="80" autocomplete="off">
+          </div>
+          <div class="field">
+            <label for="family">Family</label>
+            <select id="family" name="family"></select>
+          </div>
+          <div class="field">
+            <label for="season">Season</label>
+            <select id="season" name="season"></select>
+          </div>
+          <div class="field">
+            <label for="occasion">Occasion</label>
+            <select id="occasion" name="occasion"></select>
+          </div>
+          <div class="field">
+            <label for="gender">Marketed as</label>
+            <select id="gender" name="gender"></select>
+          </div>
+          <div class="field">
+            <label for="max-price">Price</label>
+            <select id="max-price" name="maxPrice"></select>
+          </div>
+          <div class="filter-buttons">
+            <button id="search-button" type="submit">Search</button>
+            <button id="reset-button" type="button" class="secondary">Reset</button>
+          </div>
+        </form>
+        <p id="results-count" class="results-count" role="status"></p>
+        <div id="results" class="results"></div>
+        <noscript>Please enable JavaScript to browse the catalog.</noscript>
+      </section>
+
+      <section id="detail" class="panel" aria-labelledby="detail-heading" hidden>
+        <h2 id="detail-heading" tabindex="-1">Fragrance details</h2>
+        <div id="detail-body"></div>
+      </section>
+
+      <section id="similar" class="panel" aria-labelledby="similar-heading" hidden>
+        <h2 id="similar-heading" tabindex="-1">Similar fragrances</h2>
+        <p id="similar-note" class="note"></p>
+        <ol id="similar-list" class="match-list"></ol>
+      </section>
+
+      <section id="shortlist" class="panel shortlist" aria-labelledby="shortlist-heading">
+        <h2 id="shortlist-heading">Your shortlist <span id="shortlist-count" class="count"></span></h2>
+        <p id="shortlist-empty" class="note">Nothing saved yet. Press Save on any fragrance.</p>
+        <ul id="shortlist-items" class="shortlist-items"></ul>
+        <p id="compare-hint" class="note"></p>
+        <button id="compare-shortlist" type="button" disabled>Compare side by side</button>
+      </section>
+
+      <section id="compare" class="panel" aria-labelledby="compare-heading" hidden>
+        <h2 id="compare-heading" tabindex="-1">Side by side</h2>
+        <div id="compare-body"></div>
+      </section>
+
+      <section id="about" class="panel about" aria-labelledby="about-heading">
+        <h2 id="about-heading">About the data</h2>
+        <ul id="facts" class="facts"></ul>
+      </section>
+
+      <section id="assistant" class="assistant" aria-labelledby="assistant-heading">
+        <h2 id="assistant-heading">Ask Sillage</h2>
+        <p>Describe what you like and the assistant searches the catalog for you: similar scents, cheaper alternatives, side-by-side comparisons, and your shortlist. Other agent websites can ask it too.</p>
+        <p class="assistant-note">Your messages and this page's data go to the LLM provider you choose in the settings below. Nothing here buys, orders or sends anything: the assistant can only search the catalog and change your shortlist.</p>
+        <p id="assistant-status" role="status">Connecting the assistant… If this message stays, the assistant could not load. You can still use the page directly.</p>
+        <div id="agent-app">
+          <div data-ns-slot="header"></div>
+          <div class="assistant-tools">
+            <div data-ns-slot="agents"></div>
+            <details class="assistant-settings">
+              <summary>⚙ AI model settings</summary>
+              <div data-ns-slot="settings"></div>
+            </details>
+          </div>
+          <div data-ns-slot="chat"></div>
+        </div>
+      </section>
+    </main>
+    <p id="page-status" class="visually-hidden" role="status"></p>
+    <footer class="site-footer">
+      <p>Sillage · An open agentic website for the Open Agentic Web Challenge</p>
+      <p id="trademark-note"></p>
+    </footer>
+  </body>
+</html>

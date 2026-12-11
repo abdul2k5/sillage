@@ -1,0 +1,2643 @@
+[
+ {
+  "id": "burberry-hero-edp",
+  "brand": "Burberry",
+  "name": "Hero",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "amber",
+   "aromatic",
+   "fresh"
+  ],
+  "top": [
+   "pine needles"
+  ],
+  "heart": [
+   "benzoin"
+  ],
+  "base": [
+   "cedar"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "evening"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/burberry-burberry-hero-eau-de-parfum-100ml-000000000007250585"
+ },
+ {
+  "id": "burberry-goddess",
+  "brand": "Burberry",
+  "name": "Goddess",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Gourmand",
+  "accords": [
+   "vanilla",
+   "sweet",
+   "aromatic",
+   "woody"
+  ],
+  "top": [
+   "vanilla",
+   "lavender"
+  ],
+  "heart": [
+   "vanilla caviar"
+  ],
+  "base": [
+   "vanilla"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "daily",
+   "evening",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.lookfantastic.com/burberry-goddess-eau-de-parfum-for-women-100ml/14872058.html"
+ },
+ {
+  "id": "bvlgari-aqva-pour-homme",
+  "brand": "Bvlgari",
+  "name": "Aqva Pour Homme",
+  "concentration": "Eau de Toilette",
+  "gender": "masculine",
+  "family": "Fresh",
+  "accords": [
+   "aquatic",
+   "citrus",
+   "fresh",
+   "aromatic",
+   "amber"
+  ],
+  "top": [
+   "mandarin",
+   "petitgrain"
+  ],
+  "heart": [
+   "santolina",
+   "posidonia"
+  ],
+  "base": [
+   "amber",
+   "clary sage"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.bulgari.com/en-gb/91122.html"
+ },
+ {
+  "id": "bvlgari-omnia-crystalline",
+  "brand": "Bvlgari",
+  "name": "Omnia Crystalline",
+  "concentration": "Eau de Toilette",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "fresh",
+   "floral",
+   "fruity",
+   "musky",
+   "woody"
+  ],
+  "top": [
+   "pear",
+   "bamboo"
+  ],
+  "heart": [
+   "lotus",
+   "peony"
+  ],
+  "base": [
+   "balsa wood",
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.bulgari.com/en-in/fragrances/omnia/42056.html"
+ },
+ {
+  "id": "bvlgari-omnia-crystalline-edp",
+  "brand": "Bvlgari",
+  "name": "Omnia Crystalline",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fresh",
+   "fruity",
+   "musky",
+   "woody"
+  ],
+  "top": [
+   "pear",
+   "mandarin"
+  ],
+  "heart": [
+   "green tea",
+   "lotus",
+   "jasmine"
+  ],
+  "base": [
+   "musk",
+   "sandalwood"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.bulgari.com/en-sg/fragrances/womens/omnia-crystalline-eau-de-parfum-42336"
+ },
+ {
+  "id": "bvlgari-omnia-coral",
+  "brand": "Bvlgari",
+  "name": "Omnia Coral",
+  "concentration": "Eau de Toilette",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "floral",
+   "citrus",
+   "woody",
+   "fresh"
+  ],
+  "top": [
+   "goji berry",
+   "bergamot"
+  ],
+  "heart": [
+   "hibiscus",
+   "water lily"
+  ],
+  "base": [
+   "pomegranate",
+   "cedar"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.bulgari.com/en-in/fragrances/omnia/42067.html"
+ },
+ {
+  "id": "bvlgari-man-glacial-essence",
+  "brand": "Bvlgari",
+  "name": "Man Glacial Essence",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "fresh",
+   "aromatic",
+   "spicy",
+   "musky"
+  ],
+  "top": [
+   "juniper berry",
+   "ginger",
+   "geranium"
+  ],
+  "heart": [
+   "sandalwood",
+   "orris",
+   "artemisia"
+  ],
+  "base": [
+   "cedar",
+   "clearwood",
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.bulgari.com/en-hk/collection/bvlgari-man-glacial-essence-fragrance.html"
+ },
+ {
+  "id": "bvlgari-aqva-pour-homme-marine",
+  "brand": "Bvlgari",
+  "name": "Aqva Pour Homme Marine",
+  "concentration": "Eau de Toilette",
+  "gender": "masculine",
+  "family": "Fresh",
+  "accords": [
+   "aquatic",
+   "citrus",
+   "fresh",
+   "aromatic",
+   "woody"
+  ],
+  "top": [
+   "neroli",
+   "grapefruit"
+  ],
+  "heart": [
+   "posidonia",
+   "sap"
+  ],
+  "base": [
+   "rosemary",
+   "cedar"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.bulgari.com/en-us/91352.html"
+ },
+ {
+  "id": "bvlgari-omnia-amethyste",
+  "brand": "Bvlgari",
+  "name": "Omnia Amethyste",
+  "concentration": "Eau de Toilette",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "powdery",
+   "citrus",
+   "fresh",
+   "woody"
+  ],
+  "top": [
+   "pink grapefruit",
+   "sap"
+  ],
+  "heart": [
+   "iris",
+   "rose"
+  ],
+  "base": [
+   "heliotrope",
+   "woody notes"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.bulgari.com/en-gb/product/42548"
+ },
+ {
+  "id": "bvlgari-rose-goldea-blossom-delight",
+  "brand": "Bvlgari",
+  "name": "Rose Goldea Blossom Delight",
+  "concentration": "Eau de Toilette",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fresh",
+   "citrus",
+   "musky",
+   "woody"
+  ],
+  "top": [
+   "lily of the valley",
+   "grapefruit"
+  ],
+  "heart": [
+   "peony",
+   "rose"
+  ],
+  "base": [
+   "white musk",
+   "cedar"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.bulgari.com/en-us/fragrances/womens/goldea/rose-goldea-blossom-delight-eau-de-toilette-41702"
+ },
+ {
+  "id": "montblanc-explorer-ultra-blue",
+  "brand": "Montblanc",
+  "name": "Explorer Ultra Blue",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Fresh",
+  "accords": [
+   "aquatic",
+   "fresh",
+   "citrus",
+   "woody",
+   "amber"
+  ],
+  "top": [
+   "bergamot",
+   "pink pepper"
+  ],
+  "heart": [
+   "marine notes",
+   "ambergris"
+  ],
+  "base": [
+   "patchouli",
+   "woody notes"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.montblanc.com/en-us/fragrances/collection/explorer"
+ },
+ {
+  "id": "montblanc-legend-red",
+  "brand": "Montblanc",
+  "name": "Legend Red",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "citrus",
+   "spicy",
+   "aromatic",
+   "sweet"
+  ],
+  "top": [
+   "blood orange",
+   "grapefruit",
+   "cardamom"
+  ],
+  "heart": [
+   "cedar",
+   "clary sage",
+   "juniper berry"
+  ],
+  "base": [
+   "atlas cedar",
+   "mahogany",
+   "tonka bean"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "evening",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.montblanc.com/en-us/fragrances/collection/legend"
+ },
+ {
+  "id": "burberry-mr-burberry",
+  "brand": "Burberry",
+  "name": "Mr. Burberry",
+  "concentration": "Eau de Toilette",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "aromatic",
+   "citrus",
+   "spicy",
+   "earthy"
+  ],
+  "top": [
+   "grapefruit",
+   "cardamom",
+   "tarragon",
+   "mint"
+  ],
+  "heart": [
+   "birch leaf",
+   "nutmeg",
+   "cedar",
+   "lavender"
+  ],
+  "base": [
+   "sandalwood",
+   "guaiac wood",
+   "vetiver",
+   "amberwood",
+   "benzoin",
+   "oakmoss"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/burberry-mr-burberry-eau-de-toilette-100ml-000000000005233610"
+ },
+ {
+  "id": "burberry-mr-burberry-indigo",
+  "brand": "Burberry",
+  "name": "Mr. Burberry Indigo",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "citrus",
+   "fresh",
+   "aquatic",
+   "green"
+  ],
+  "top": [
+   "lemon",
+   "bergamot",
+   "grapefruit",
+   "rosemary"
+  ],
+  "heart": [
+   "violet",
+   "mint",
+   "water notes",
+   "hedione",
+   "tea",
+   "sage"
+  ],
+  "base": [
+   "amber",
+   "oakmoss",
+   "iso e super"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/burberry-mr-burberry-indigo-eau-de-parfum-50ml-000000000005544754"
+ },
+ {
+  "id": "mugler-alien-goddess",
+  "brand": "Mugler",
+  "name": "Alien Goddess",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Amber",
+  "accords": [
+   "vanilla",
+   "floral",
+   "sweet",
+   "woody",
+   "citrus"
+  ],
+  "top": [
+   "bergamot"
+  ],
+  "heart": [
+   "jasmine",
+   "heliotrope"
+  ],
+  "base": [
+   "vanilla",
+   "cashmeran"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "evening",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.mugler.com/alien-goddess/alien-goddess.html"
+ },
+ {
+  "id": "davidoff-cool-water-woman",
+  "brand": "Davidoff",
+  "name": "Cool Water Woman",
+  "concentration": "Eau de Toilette",
+  "gender": "feminine",
+  "family": "Fresh",
+  "accords": [
+   "fresh",
+   "fruity",
+   "aquatic",
+   "floral",
+   "woody"
+  ],
+  "top": [
+   "watermelon",
+   "pineapple"
+  ],
+  "heart": [
+   "lily of the valley"
+  ],
+  "base": [
+   "blackcurrant",
+   "woody notes"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.zinodavidoff.com/fragrances/cool-water-woman-eau-de-toilette-100-ml"
+ },
+ {
+  "id": "afnan-supremacy-collectors-edition",
+  "brand": "Afnan",
+  "name": "Supremacy Collector's Edition",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "citrus",
+   "woody",
+   "smoky",
+   "musky"
+  ],
+  "top": [
+   "pineapple",
+   "bergamot",
+   "apple",
+   "white flowers"
+  ],
+  "heart": [
+   "orange blossom",
+   "birch",
+   "amber"
+  ],
+  "base": [
+   "oakmoss",
+   "musk",
+   "ambergris"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "evening"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://afnan.com/products/supremacy-collectors-edition"
+ },
+ {
+  "id": "afnan-9am-dive",
+  "brand": "Afnan",
+  "name": "9AM Dive",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Fresh",
+  "accords": [
+   "fresh",
+   "citrus",
+   "aromatic",
+   "woody",
+   "fruity"
+  ],
+  "top": [
+   "lemon",
+   "pink pepper",
+   "mint",
+   "blackcurrant"
+  ],
+  "heart": [
+   "apple",
+   "incense",
+   "cedar"
+  ],
+  "base": [
+   "patchouli",
+   "jasmine",
+   "ginger",
+   "sandalwood"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.afnan.com/products/9-am-dive-150ml"
+ },
+ {
+  "id": "afnan-9am",
+  "brand": "Afnan",
+  "name": "9AM",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "citrus",
+   "spicy",
+   "fresh",
+   "woody"
+  ],
+  "top": [
+   "mandarin",
+   "citron",
+   "cardamom",
+   "pink pepper"
+  ],
+  "heart": [
+   "lavender",
+   "orange blossom",
+   "rose",
+   "green apple"
+  ],
+  "base": [
+   "cedar",
+   "moss",
+   "patchouli",
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.afnan.com/products/9-am"
+ },
+ {
+  "id": "afnan-supremacy-pink",
+  "brand": "Afnan",
+  "name": "Supremacy Pink",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "powdery",
+   "musky",
+   "spicy",
+   "amber"
+  ],
+  "top": [
+   "pink pepper",
+   "violet"
+  ],
+  "heart": [
+   "rose",
+   "peony",
+   "lily of the valley"
+  ],
+  "base": [
+   "musk",
+   "amber"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.afnan.com/products/supremacy-pink"
+ },
+ {
+  "id": "afnan-9pm-rebel",
+  "brand": "Afnan",
+  "name": "9PM Rebel",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Gourmand",
+  "accords": [
+   "sweet",
+   "fruity",
+   "woody",
+   "vanilla",
+   "amber"
+  ],
+  "top": [
+   "mandarin",
+   "pineapple",
+   "green apple"
+  ],
+  "heart": [
+   "cedar",
+   "oakmoss",
+   "vanilla"
+  ],
+  "base": [
+   "caramel",
+   "dry woods",
+   "ambergris",
+   "musk"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "evening",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.afnan.com/products/gift-set-9pm-rebel"
+ },
+ {
+  "id": "afnan-9pm-pour-femme",
+  "brand": "Afnan",
+  "name": "9PM Pour Femme",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "powdery",
+   "woody",
+   "amber"
+  ],
+  "top": [
+   "raspberry",
+   "apple",
+   "violet",
+   "orange"
+  ],
+  "heart": [
+   "rose",
+   "peony",
+   "iris",
+   "jasmine"
+  ],
+  "base": [
+   "cedar",
+   "cypress",
+   "pine",
+   "amber"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://jordan.afnan.com/products/9-pm-pour-femme"
+ },
+ {
+  "id": "afnan-rare-carbon",
+  "brand": "Afnan",
+  "name": "Rare Carbon",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Leather",
+  "accords": [
+   "leather",
+   "spicy",
+   "woody",
+   "floral",
+   "oud"
+  ],
+  "top": [
+   "leather",
+   "violet leaf",
+   "cinnamon",
+   "nutmeg"
+  ],
+  "heart": [
+   "rose",
+   "violet",
+   "cedar",
+   "oud"
+  ],
+  "base": [
+   "vetiver",
+   "sandalwood",
+   "amber"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.afnan.com/products/rare-carbon"
+ },
+ {
+  "id": "afnan-edict-amberythme",
+  "brand": "Afnan",
+  "name": "Edict Amberythme",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Amber",
+  "accords": [
+   "amber",
+   "spicy",
+   "sweet",
+   "floral",
+   "woody"
+  ],
+  "top": [
+   "amber",
+   "cinnamon",
+   "tonka bean"
+  ],
+  "heart": [
+   "saffron",
+   "jasmine",
+   "vanilla"
+  ],
+  "base": [
+   "ambergris",
+   "cedar",
+   "sandalwood"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date",
+   "special"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.afnan.com/products/edict-amberythme"
+ },
+ {
+  "id": "afnan-9am-pour-femme",
+  "brand": "Afnan",
+  "name": "9AM Pour Femme",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "citrus",
+   "sweet",
+   "musky",
+   "amber"
+  ],
+  "top": [
+   "mandarin",
+   "bergamot",
+   "grapefruit"
+  ],
+  "heart": [
+   "blackcurrant",
+   "raspberry"
+  ],
+  "base": [
+   "musk",
+   "orange",
+   "amber"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.afnan.com/products/9-am-pour-femme"
+ },
+ {
+  "id": "afnan-historic-doria",
+  "brand": "Afnan",
+  "name": "Historic Doria",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "citrus",
+   "fruity",
+   "musky",
+   "woody"
+  ],
+  "top": [
+   "orange blossom",
+   "lemon",
+   "raspberry"
+  ],
+  "heart": [
+   "tuberose",
+   "mandarin",
+   "jasmine",
+   "ambroxan"
+  ],
+  "base": [
+   "musk",
+   "woody notes",
+   "jasmine sambac"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://uae.afnan.com/products/historic-doria"
+ },
+ {
+  "id": "afnan-supremacy-purple",
+  "brand": "Afnan",
+  "name": "Supremacy Purple",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "sweet",
+   "citrus",
+   "musky",
+   "vanilla"
+  ],
+  "top": [
+   "orange",
+   "bergamot",
+   "peach"
+  ],
+  "heart": [
+   "amber",
+   "white musk"
+  ],
+  "base": [
+   "pear",
+   "musk",
+   "vanilla"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://afnan.com/products/supremacy-purple"
+ },
+ {
+  "id": "burberry-her-elixir",
+  "brand": "Burberry",
+  "name": "Her Elixir de Parfum",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "sweet",
+   "vanilla",
+   "amber",
+   "floral"
+  ],
+  "top": [
+   "strawberry",
+   "blackberry"
+  ],
+  "heart": [
+   "jasmine"
+  ],
+  "base": [
+   "vanilla",
+   "amber",
+   "sandalwood"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-gb/p/burberry-her-elixir-eau-de-parfum-100ml-000000000007383516"
+ },
+ {
+  "id": "burberry-her-intense",
+  "brand": "Burberry",
+  "name": "Her Intense",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "floral",
+   "sweet",
+   "woody",
+   "amber"
+  ],
+  "top": [
+   "strawberry"
+  ],
+  "heart": [
+   "orange blossom"
+  ],
+  "base": [
+   "amberwood"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/burberry-burberry-her-intense-eau-de-parfum-50ml-000000000007756521"
+ },
+ {
+  "id": "hugo-boss-the-collection-elegant-vetiver",
+  "brand": "Hugo Boss",
+  "name": "The Collection Elegant Vetiver",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "earthy",
+   "sweet",
+   "amber",
+   "aromatic"
+  ],
+  "top": [
+   "pistachio",
+   "juniper berry"
+  ],
+  "heart": [
+   "vetiver"
+  ],
+  "base": [
+   "labdanum",
+   "cashmeran"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/US/en/product/boss-boss-the-collection-elegant-vetiver-eau-de-parfum-100ml_R03868342/"
+ },
+ {
+  "id": "hugo-boss-the-collection-magnetic-musk",
+  "brand": "Hugo Boss",
+  "name": "The Collection Magnetic Musk",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "musky",
+   "powdery",
+   "woody",
+   "aromatic",
+   "sweet"
+  ],
+  "top": [
+   "clary sage",
+   "beeswax"
+  ],
+  "heart": [
+   "iris",
+   "tonka bean"
+  ],
+  "base": [
+   "sandalwood",
+   "musk"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "evening"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/US/en/product/boss-magnetic-musk-eau-de-parfum-100ml_R03868341/"
+ },
+ {
+  "id": "hugo-boss-the-collection-noble-wood",
+  "brand": "Hugo Boss",
+  "name": "The Collection Noble Wood",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "spicy",
+   "vanilla",
+   "sweet",
+   "amber"
+  ],
+  "top": [
+   "cardamom",
+   "whiskey"
+  ],
+  "heart": [
+   "oak"
+  ],
+  "base": [
+   "cedar",
+   "vanilla"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/US/en/product/boss-boss-the-collection-noble-wood-eau-de-parfum-100ml_R03868338/"
+ },
+ {
+  "id": "hugo-boss-alive",
+  "brand": "Hugo Boss",
+  "name": "Boss Alive",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "floral",
+   "vanilla",
+   "woody",
+   "sweet"
+  ],
+  "top": [
+   "apple",
+   "plum"
+  ],
+  "heart": [
+   "jasmine sambac"
+  ],
+  "base": [
+   "woody notes",
+   "vanilla"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.hugoboss.com/boss-alive-eau-de-parfum-30ml/hbeu58121820_999.html"
+ },
+ {
+  "id": "montblanc-legend-spirit",
+  "brand": "Montblanc",
+  "name": "Legend Spirit",
+  "concentration": "Eau de Toilette",
+  "gender": "masculine",
+  "family": "Fresh",
+  "accords": [
+   "fresh",
+   "citrus",
+   "aquatic",
+   "aromatic",
+   "musky"
+  ],
+  "top": [
+   "grapefruit",
+   "bergamot",
+   "pink pepper"
+  ],
+  "heart": [
+   "water notes",
+   "lavender",
+   "cardamom"
+  ],
+  "base": [
+   "white musk",
+   "white woods",
+   "cashmere wood",
+   "oakmoss"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.montblanc.com/en-us/fragrances/collection/legend"
+ },
+ {
+  "id": "bvlgari-pour-homme-edp",
+  "brand": "Bvlgari",
+  "name": "Pour Homme",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Fresh",
+  "accords": [
+   "fresh",
+   "green",
+   "musky",
+   "woody",
+   "spicy"
+  ],
+  "top": [
+   "tea",
+   "ginger"
+  ],
+  "heart": [
+   "tea",
+   "guaiac wood"
+  ],
+  "base": [
+   "ambrette",
+   "white musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-ae/p/bvlgari-pour-homme-eau-de-parfum-100ml-000000000007603675"
+ },
+ {
+  "id": "bvlgari-rose-goldea-blossom-delight-edp",
+  "brand": "Bvlgari",
+  "name": "Rose Goldea Blossom Delight",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "green",
+   "fruity",
+   "musky",
+   "fresh"
+  ],
+  "top": [
+   "violet leaf",
+   "papaya",
+   "jasmine"
+  ],
+  "heart": [
+   "rose",
+   "lily of the valley"
+  ],
+  "base": [
+   "rose",
+   "white musk",
+   "ambergris"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/bvlgari-rose-goldea-blossom-delight-eau-de-parfum-75ml-000000000006426690"
+ },
+ {
+  "id": "bvlgari-man-rain-essence",
+  "brand": "Bvlgari",
+  "name": "Man Rain Essence",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Fresh",
+  "accords": [
+   "fresh",
+   "green",
+   "citrus",
+   "musky",
+   "woody"
+  ],
+  "top": [
+   "green tea",
+   "orange"
+  ],
+  "heart": [
+   "lotus",
+   "musk"
+  ],
+  "base": [
+   "amber",
+   "guaiac wood"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-id/p/bvlgari-man-rain-essence-eau-de-parfum-60ml-000000000007359580"
+ },
+ {
+  "id": "bvlgari-man-in-black-parfum",
+  "brand": "Bvlgari",
+  "name": "Man in Black",
+  "concentration": "Parfum",
+  "gender": "masculine",
+  "family": "Amber",
+  "accords": [
+   "spicy",
+   "floral",
+   "amber",
+   "woody",
+   "powdery"
+  ],
+  "top": [
+   "spicy notes",
+   "elemi"
+  ],
+  "heart": [
+   "tuberose",
+   "iris"
+  ],
+  "base": [
+   "woody notes",
+   "benzoin"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-lt/p/bvlgari-man-in-black-parfum-60ml-000000000007603676"
+ },
+ {
+  "id": "calvin-klein-euphoria-intense",
+  "brand": "Calvin Klein",
+  "name": "Euphoria Intense",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "earthy",
+   "sweet",
+   "woody"
+  ],
+  "top": [
+   "blackcurrant"
+  ],
+  "heart": [
+   "orchid"
+  ],
+  "base": [
+   "patchouli"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.calvinklein.us/en/euphoria-intense/3614228838139.html"
+ },
+ {
+  "id": "burberry-hero-parfum",
+  "brand": "Burberry",
+  "name": "Hero",
+  "concentration": "Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "earthy",
+   "smoky",
+   "aromatic"
+  ],
+  "top": [
+   "cypriol"
+  ],
+  "heart": [
+   "amyris"
+  ],
+  "base": [
+   "cedar"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/burberry-burberry-hero-parfum-150ml-000000000007620230"
+ },
+ {
+  "id": "afnan-modest-deux",
+  "brand": "Afnan",
+  "name": "Modest Deux",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "floral",
+   "spicy",
+   "woody",
+   "musky"
+  ],
+  "top": [
+   "raspberry",
+   "rose",
+   "blackcurrant"
+  ],
+  "heart": [
+   "pink pepper",
+   "peony",
+   "jasmine"
+  ],
+  "base": [
+   "cedar",
+   "patchouli",
+   "white musk"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.afnan.com/products/modest-deux"
+ },
+ {
+  "id": "burberry-my-burberry",
+  "brand": "Burberry",
+  "name": "My Burberry",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "citrus",
+   "green",
+   "earthy"
+  ],
+  "top": [
+   "sweet pea",
+   "bergamot",
+   "mandarin",
+   "grapefruit",
+   "lemon"
+  ],
+  "heart": [
+   "geranium",
+   "freesia",
+   "quince",
+   "passionfruit",
+   "peach",
+   "green notes",
+   "gardenia"
+  ],
+  "base": [
+   "patchouli",
+   "rose",
+   "leather",
+   "violet",
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/burberry-my-burberry-eau-de-parfum-90-ml-000000000004567083"
+ },
+ {
+  "id": "burberry-my-burberry-black",
+  "brand": "Burberry",
+  "name": "My Burberry Black",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "earthy",
+   "amber",
+   "sweet"
+  ],
+  "top": [
+   "jasmine"
+  ],
+  "heart": [
+   "rose",
+   "peach"
+  ],
+  "base": [
+   "patchouli",
+   "amber"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/burberry-my-burberry-black-eau-de-parfum-90ml-000000000005139324"
+ },
+ {
+  "id": "mfk-aqua-media-cologne-forte",
+  "brand": "Maison Francis Kurkdjian",
+  "name": "Aqua Media Cologne Forte",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "fresh",
+   "green",
+   "musky",
+   "woody"
+  ],
+  "top": [
+   "verbena",
+   "bergamot"
+  ],
+  "heart": [
+   "fennel",
+   "hedione"
+  ],
+  "base": [
+   "musk",
+   "woody notes"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/maison-francis-kurkdjian-aqua-media-cologne-forte-eau-de-parfum-70ml-000000000007424196"
+ },
+ {
+  "id": "memo-paris-kedu",
+  "brand": "Memo Paris",
+  "name": "Kedu",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "fresh",
+   "green",
+   "musky",
+   "woody"
+  ],
+  "top": [
+   "orange",
+   "mandarin",
+   "bergamot",
+   "grapefruit",
+   "tea",
+   "ginger"
+  ],
+  "heart": [
+   "sesame"
+  ],
+  "base": [
+   "cedar",
+   "musk",
+   "moss"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://us.memoparis.com/products/kedu-eau-de-parfum-75ml"
+ },
+ {
+  "id": "mfk-oud-satin-mood-extrait",
+  "brand": "Maison Francis Kurkdjian",
+  "name": "Oud Satin Mood",
+  "concentration": "Extrait de Parfum",
+  "gender": "unisex",
+  "family": "Oud",
+  "accords": [
+   "oud",
+   "floral",
+   "vanilla",
+   "amber",
+   "spicy"
+  ],
+  "top": [
+   "violet",
+   "geranium",
+   "cinnamon"
+  ],
+  "heart": [
+   "rose"
+  ],
+  "base": [
+   "oud",
+   "vanilla",
+   "amber"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-lb/p/maison-francis-kurkdjian-oud-satin-mood-extrait-de-parfum-000000000005773085"
+ },
+ {
+  "id": "mfk-aqua-universalis-cologne-forte",
+  "brand": "Maison Francis Kurkdjian",
+  "name": "Aqua Universalis Cologne Forte",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Fresh",
+  "accords": [
+   "fresh",
+   "citrus",
+   "floral",
+   "musky"
+  ],
+  "top": [
+   "bergamot"
+  ],
+  "heart": [
+   "rose",
+   "mock orange",
+   "sweet pea"
+  ],
+  "base": [
+   "white musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/AU/en/product/maison-francis-kurkdjian-aqua-universalis-cologne-forte-eau-de-parfum-200ml_R03959212/"
+ },
+ {
+  "id": "bvlgari-omnia-pink-sapphire",
+  "brand": "Bvlgari",
+  "name": "Omnia Pink Sapphire",
+  "concentration": "Eau de Toilette",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "citrus",
+   "fresh",
+   "musky",
+   "woody"
+  ],
+  "top": [
+   "pomelo",
+   "pink pepper"
+  ],
+  "heart": [
+   "frangipani",
+   "tiare"
+  ],
+  "base": [
+   "woody notes",
+   "white musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.bulgari.com/en-gb/82938.html"
+ },
+ {
+  "id": "burberry-my-burberry-blush",
+  "brand": "Burberry",
+  "name": "My Burberry Blush",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "floral",
+   "citrus",
+   "fresh",
+   "green"
+  ],
+  "top": [
+   "pomegranate",
+   "lemon"
+  ],
+  "heart": [
+   "rose",
+   "geranium",
+   "green apple"
+  ],
+  "base": [
+   "jasmine",
+   "wisteria"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/burberry-my-burberry-blush-eau-de-parfum-50ml-000000000005703252"
+ },
+ {
+  "id": "burberry-goddess-intense",
+  "brand": "Burberry",
+  "name": "Goddess Intense",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Gourmand",
+  "accords": [
+   "vanilla",
+   "sweet",
+   "aromatic",
+   "earthy",
+   "woody"
+  ],
+  "top": [
+   "lavender"
+  ],
+  "heart": [
+   "vanilla"
+  ],
+  "base": [
+   "patchouli"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.harrods.com/en-us/p/burberry-goddess-eau-de-parfum-intense-50ml-000000000007676336"
+ },
+ {
+  "id": "hugo-boss-the-scent-le-parfum",
+  "brand": "Hugo Boss",
+  "name": "Boss The Scent Le Parfum",
+  "concentration": "Parfum",
+  "gender": "masculine",
+  "family": "Leather",
+  "accords": [
+   "leather",
+   "spicy",
+   "fruity",
+   "powdery",
+   "sweet"
+  ],
+  "top": [
+   "ginger",
+   "maninka"
+  ],
+  "heart": [
+   "iris"
+  ],
+  "base": [
+   "leather"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/US/en/product/boss-boss-the-scent-le-parfum-for-him-50ml_R03899191/"
+ },
+ {
+  "id": "afnan-supremacy-in-heaven",
+  "brand": "Afnan",
+  "name": "Supremacy In Heaven",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Fresh",
+  "accords": [
+   "fresh",
+   "citrus",
+   "green",
+   "fruity",
+   "musky"
+  ],
+  "top": [
+   "bergamot",
+   "mandarin"
+  ],
+  "heart": [
+   "green tea",
+   "blackcurrant"
+  ],
+  "base": [
+   "musk",
+   "sandalwood",
+   "woody notes"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://us.afnan.com/products/supremacy-in-heaven"
+ },
+ {
+  "id": "bvlgari-aqva-divina",
+  "brand": "Bvlgari",
+  "name": "Aqva Divina",
+  "concentration": "Eau de Toilette",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "fresh",
+   "floral",
+   "aquatic",
+   "fruity",
+   "amber"
+  ],
+  "top": [
+   "bergamot",
+   "ginger"
+  ],
+  "heart": [
+   "magnolia",
+   "quince"
+  ],
+  "base": [
+   "beeswax",
+   "amber"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/US/en/product/bvlgari-aqva-divina-eau-de-toilette-65ml_205-78031989-48250/"
+ },
+ {
+  "id": "bvlgari-splendida-magnolia-sensuel",
+  "brand": "Bvlgari",
+  "name": "Splendida Magnolia Sensuel",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "citrus",
+   "vanilla",
+   "earthy",
+   "sweet"
+  ],
+  "top": [
+   "neroli",
+   "mandarin"
+  ],
+  "heart": [
+   "magnolia",
+   "orange blossom"
+  ],
+  "base": [
+   "patchouli",
+   "vanilla"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/US/en/product/bvlgari-splendida-magnolia-sensuel-eau-de-parfum-100ml_205-73060631-97734/"
+ },
+ {
+  "id": "kenzo-flower-by-kenzo",
+  "brand": "Kenzo",
+  "name": "Flower by Kenzo",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "powdery",
+   "vanilla",
+   "musky",
+   "spicy"
+  ],
+  "top": [
+   "pink pepper"
+  ],
+  "heart": [
+   "rose"
+  ],
+  "base": [
+   "vanilla",
+   "white musk"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.kenzoparfums.com/fr/en/fragrance/femme/flower-by-kenzo-femme/flower-by-kenzo-eau-de-parfum/K10100001.html"
+ },
+ {
+  "id": "montblanc-legend-blue",
+  "brand": "Montblanc",
+  "name": "Legend Blue",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Fresh",
+  "accords": [
+   "fresh",
+   "aromatic",
+   "woody",
+   "amber"
+  ],
+  "top": [
+   "spearmint"
+  ],
+  "heart": [
+   "cedar",
+   "sandalwood"
+  ],
+  "base": [
+   "ambroxan"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.dillards.com/p/montblanc-legend-blue-for-men-eau-de-parfum/518498251"
+ },
+ {
+  "id": "burberry-london-for-men",
+  "brand": "Burberry",
+  "name": "London for Men",
+  "concentration": "Eau de Toilette",
+  "gender": "masculine",
+  "family": "Leather",
+  "accords": [
+   "spicy",
+   "leather",
+   "tobacco",
+   "aromatic",
+   "floral"
+  ],
+  "top": [
+   "bergamot",
+   "lavender",
+   "cinnamon"
+  ],
+  "heart": [
+   "mimosa",
+   "leather"
+  ],
+  "base": [
+   "tobacco",
+   "oakmoss"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.macys.com/shop/product/burberry-mens-london-eau-de-toilette-3.3oz?ID=17775177"
+ },
+ {
+  "id": "tom-ford-beau-de-jour",
+  "brand": "Tom Ford",
+  "name": "Beau de Jour",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "green",
+   "fresh",
+   "earthy",
+   "amber"
+  ],
+  "top": [
+   "lavender"
+  ],
+  "heart": [
+   "rosemary",
+   "geranium",
+   "mint",
+   "oakmoss",
+   "basil"
+  ],
+  "base": [
+   "patchouli",
+   "amber"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://www.selfridges.com/US/en/product/tom-ford-beau-de-jour-eau-de-parfum_R00070920/"
+ },
+ {
+  "id": "mugler-angel-muse",
+  "brand": "Mugler",
+  "name": "Angel Muse",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Gourmand",
+  "accords": [
+   "gourmand",
+   "sweet",
+   "earthy",
+   "citrus",
+   "woody"
+  ],
+  "top": [
+   "grapefruit"
+  ],
+  "heart": [
+   "hazelnut"
+  ],
+  "base": [
+   "patchouli",
+   "vetiver"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "daily",
+   "evening",
+   "date"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.mugler.com/discontinued-products/angel-muse/M020403044.html"
+ },
+ {
+  "id": "ralph-lauren-polo-red-rush",
+  "brand": "Ralph Lauren",
+  "name": "Polo Red Rush",
+  "concentration": "Eau de Toilette",
+  "gender": "masculine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "citrus",
+   "fresh",
+   "aromatic",
+   "woody"
+  ],
+  "top": [
+   "mandarin",
+   "grapefruit",
+   "lemon",
+   "pineapple"
+  ],
+  "heart": [
+   "saffron",
+   "orange blossom",
+   "spearmint",
+   "apple",
+   "lavender"
+  ],
+  "base": [
+   "coffee",
+   "musk",
+   "cedar"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.ralphlauren.com/men-accessories-fragrance/polo-red-rush-eau-de-toilette/463900.html"
+ },
+ {
+  "id": "hugo-boss-bottled-triumph-elixir",
+  "brand": "Hugo Boss",
+  "name": "Boss Bottled Triumph Elixir",
+  "concentration": "Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "earthy",
+   "green",
+   "aromatic"
+  ],
+  "top": [
+   "violet leaf"
+  ],
+  "heart": [
+   "vetiver"
+  ],
+  "base": [
+   "patchouli"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.macys.com/shop/product/hugo-boss-mens-boss-bottled-triumph-elixir-parfum-intense-spray-3.3-oz.?ID=17547851"
+ },
+ {
+  "id": "pdm-perseus",
+  "brand": "Parfums de Marly",
+  "name": "Perseus",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "citrus",
+   "fresh",
+   "fruity",
+   "amber"
+  ],
+  "top": [
+   "bergamot",
+   "grapefruit"
+  ],
+  "heart": [
+   "geranium",
+   "blackcurrant"
+  ],
+  "base": [
+   "vetiver",
+   "amberwood",
+   "ambergris"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 4,
+  "comparedTo": null,
+  "source": "https://us.parfums-de-marly.com/products/perseus"
+ },
+ {
+  "id": "hugo-boss-bottled-night",
+  "brand": "Hugo Boss",
+  "name": "Boss Bottled Night",
+  "concentration": "Eau de Toilette",
+  "gender": "masculine",
+  "family": "Woody",
+  "accords": [
+   "woody",
+   "aromatic",
+   "floral",
+   "musky",
+   "spicy"
+  ],
+  "top": [
+   "birch leaf",
+   "lavender",
+   "lemon"
+  ],
+  "heart": [
+   "cardamom",
+   "jasmine",
+   "violet"
+  ],
+  "base": [
+   "woody notes",
+   "musk",
+   "sandalwood"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://shop.nordstrom.com/s/boss-hugo-boss-bottled-night-eau-de-toilette/3234250"
+ },
+ {
+  "id": "hugo-boss-hugo-reversed",
+  "brand": "Hugo Boss",
+  "name": "HUGO Reversed",
+  "concentration": "Eau de Toilette",
+  "gender": "masculine",
+  "family": "Citrus",
+  "accords": [
+   "citrus",
+   "fresh",
+   "aromatic",
+   "earthy",
+   "woody"
+  ],
+  "top": [
+   "bergamot",
+   "grapefruit"
+  ],
+  "heart": [
+   "rosemary",
+   "pamplewood"
+  ],
+  "base": [
+   "vetiver"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://www.notino.co.uk/hugo-boss/hugo-reversed-eau-de-toilette-for-men/"
+ },
+ {
+  "id": "afnan-lynked-forever",
+  "brand": "Afnan",
+  "name": "Lynked Forever",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "sweet",
+   "fruity",
+   "woody",
+   "musky"
+  ],
+  "top": [
+   "mandarin",
+   "berries"
+  ],
+  "heart": [
+   "gardenia",
+   "tuberose",
+   "ylang-ylang"
+  ],
+  "base": [
+   "coconut",
+   "sandalwood",
+   "musk",
+   "dry woods"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://afnan.com/products/lynked-forever"
+ },
+ {
+  "id": "afnan-mystique-bouquet",
+  "brand": "Afnan",
+  "name": "Mystique Bouquet",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "floral",
+   "citrus",
+   "musky",
+   "sweet"
+  ],
+  "top": [
+   "peach",
+   "mandarin",
+   "bergamot",
+   "lychee"
+  ],
+  "heart": [
+   "orange blossom",
+   "vetiver",
+   "mahonia",
+   "peony"
+  ],
+  "base": [
+   "ambroxan",
+   "musk",
+   "vanilla",
+   "oakmoss"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 2,
+  "comparedTo": null,
+  "source": "https://be.afnan.com/en/products/mystique-bouquet"
+ },
+ {
+  "id": "kenzo-flower-by-kenzo-edt",
+  "brand": "Kenzo",
+  "name": "Flower by Kenzo",
+  "concentration": "Eau de Toilette",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "citrus",
+   "powdery",
+   "musky",
+   "fresh"
+  ],
+  "top": [
+   "lemon"
+  ],
+  "heart": [
+   "rose"
+  ],
+  "base": [
+   "white musk",
+   "vanilla"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 3,
+  "comparedTo": null,
+  "source": "https://www.macys.com/shop/product/kenzo-flower-by-kenzo-eau-de-toilette-fragrance-collection?ID=14495038"
+ }
+]

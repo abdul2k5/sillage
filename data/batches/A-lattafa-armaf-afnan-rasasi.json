@@ -1,0 +1,624 @@
+[
+ {
+  "id": "lattafa-oud-mood",
+  "brand": "Lattafa",
+  "name": "Oud Mood",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Oud",
+  "accords": [
+   "oud",
+   "spicy",
+   "leather",
+   "amber",
+   "vanilla"
+  ],
+  "top": [
+   "saffron",
+   "nutmeg",
+   "cinnamon"
+  ],
+  "heart": [
+   "oud",
+   "leather",
+   "sandalwood"
+  ],
+  "base": [
+   "amber",
+   "vanilla"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "special"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://lattafa.com/how-oud-mood-fits-arabic-fragrance-styles/"
+ },
+ {
+  "id": "lattafa-ramz-gold",
+  "brand": "Lattafa",
+  "name": "Ramz Gold",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "floral",
+   "sweet",
+   "vanilla",
+   "musky"
+  ],
+  "top": [
+   "apple",
+   "peach",
+   "black currant",
+   "pear",
+   "sweet orange"
+  ],
+  "heart": [
+   "rose",
+   "jasmine sambac",
+   "orange blossom"
+  ],
+  "base": [
+   "sandalwood",
+   "white musk",
+   "vanilla",
+   "patchouli"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/ramz-gold"
+ },
+ {
+  "id": "lattafa-badee-al-oud-honor-and-glory",
+  "brand": "Lattafa",
+  "name": "Badee Al Oud Honor & Glory",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Gourmand",
+  "accords": [
+   "sweet",
+   "spicy",
+   "fruity",
+   "vanilla",
+   "woody"
+  ],
+  "top": [
+   "pineapple",
+   "creme brulee"
+  ],
+  "heart": [
+   "cinnamon",
+   "turmeric",
+   "black pepper",
+   "benzoin"
+  ],
+  "base": [
+   "vanilla",
+   "sandalwood",
+   "cashmeran",
+   "moss"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/badee-al-oud-honor-and-glory"
+ },
+ {
+  "id": "lattafa-ajwad",
+  "brand": "Lattafa",
+  "name": "Ajwad",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "floral",
+   "sweet",
+   "musky",
+   "vanilla"
+  ],
+  "top": [
+   "fruits"
+  ],
+  "heart": [
+   "rose",
+   "jasmine"
+  ],
+  "base": [
+   "amber",
+   "cedar",
+   "musk",
+   "vanilla"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.perfume.com/lattafa/lattafa-ajwad/women-perfume"
+ },
+ {
+  "id": "lattafa-hayaati",
+  "brand": "Lattafa",
+  "name": "Hayaati",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Amber",
+  "accords": [
+   "amber",
+   "spicy",
+   "fruity",
+   "vanilla",
+   "woody"
+  ],
+  "top": [
+   "bergamot",
+   "pink pepper",
+   "ginger",
+   "apple",
+   "nutmeg"
+  ],
+  "heart": [
+   "labdanum",
+   "cedar",
+   "cinnamon",
+   "incense"
+  ],
+  "base": [
+   "ambergris",
+   "amber",
+   "vanilla",
+   "musk"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.perfume.com/lattafa/lattafa-hayaati/men-cologne"
+ },
+ {
+  "id": "lattafa-yara-moi",
+  "brand": "Lattafa",
+  "name": "Yara Moi",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "sweet",
+   "vanilla",
+   "powdery"
+  ],
+  "top": [
+   "pear",
+   "pink pepper",
+   "black currant"
+  ],
+  "heart": [
+   "tuberose",
+   "jasmine",
+   "almond"
+  ],
+  "base": [
+   "vanilla",
+   "cashmeran",
+   "patchouli"
+  ],
+  "seasons": [
+   "spring",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/yara-moi"
+ },
+ {
+  "id": "lattafa-yara-tous",
+  "brand": "Lattafa",
+  "name": "Yara Tous",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "sweet",
+   "floral",
+   "vanilla",
+   "musky"
+  ],
+  "top": [
+   "mango",
+   "coconut",
+   "passionfruit"
+  ],
+  "heart": [
+   "jasmine",
+   "orange blossom",
+   "heliotrope"
+  ],
+  "base": [
+   "vanilla",
+   "musk",
+   "cashmeran"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/yara-tous"
+ },
+ {
+  "id": "lattafa-asad-zanzibar",
+  "brand": "Lattafa",
+  "name": "Asad Zanzibar",
+  "concentration": "Eau de Parfum",
+  "gender": "masculine",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "sweet",
+   "spicy",
+   "vanilla",
+   "aquatic"
+  ],
+  "top": [
+   "lavender",
+   "black pepper"
+  ],
+  "heart": [
+   "coconut water",
+   "iris",
+   "salt"
+  ],
+  "base": [
+   "vanilla",
+   "incense"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/asad-zanzibar"
+ },
+ {
+  "id": "lattafa-badee-al-oud-noble-blush",
+  "brand": "Lattafa",
+  "name": "Badee Al Oud Noble Blush",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Gourmand",
+  "accords": [
+   "gourmand",
+   "sweet",
+   "vanilla",
+   "floral",
+   "musky"
+  ],
+  "top": [
+   "rose milk"
+  ],
+  "heart": [
+   "meringue",
+   "almond"
+  ],
+  "base": [
+   "vanilla",
+   "musk",
+   "sandalwood"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://lattafa-usa.com/products/badee-al-oud-noble-blush"
+ },
+ {
+  "id": "lattafa-ramz-silver",
+  "brand": "Lattafa",
+  "name": "Ramz Silver",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Aromatic",
+  "accords": [
+   "aromatic",
+   "fruity",
+   "sweet",
+   "vanilla",
+   "amber"
+  ],
+  "top": [
+   "pear",
+   "lavender",
+   "bergamot",
+   "mint"
+  ],
+  "heart": [
+   "cardamom",
+   "sage"
+  ],
+  "base": [
+   "vanilla",
+   "amber",
+   "musk",
+   "patchouli"
+  ],
+  "seasons": [
+   "autumn",
+   "winter",
+   "spring"
+  ],
+  "occasions": [
+   "daily",
+   "evening"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/ramz-silver"
+ },
+ {
+  "id": "lattafa-eclaire",
+  "brand": "Lattafa",
+  "name": "Eclaire",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Gourmand",
+  "accords": [
+   "gourmand",
+   "sweet",
+   "vanilla",
+   "floral",
+   "musky"
+  ],
+  "top": [
+   "caramel",
+   "milk",
+   "sugar"
+  ],
+  "heart": [
+   "honey",
+   "white flowers"
+  ],
+  "base": [
+   "vanilla",
+   "praline",
+   "musk"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/eclaire"
+ },
+ {
+  "id": "lattafa-mayar",
+  "brand": "Lattafa",
+  "name": "Mayar",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fruity",
+   "sweet",
+   "musky",
+   "vanilla"
+  ],
+  "top": [
+   "raspberry",
+   "violet leaf",
+   "lychee"
+  ],
+  "heart": [
+   "peony",
+   "white rose",
+   "jasmine"
+  ],
+  "base": [
+   "vanilla",
+   "musk"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.perfume.com/lattafa/lattafa-mayar/women-perfume"
+ },
+ {
+  "id": "lattafa-haya",
+  "brand": "Lattafa",
+  "name": "Haya",
+  "concentration": "Eau de Parfum",
+  "gender": "feminine",
+  "family": "Fruity",
+  "accords": [
+   "fruity",
+   "floral",
+   "sweet",
+   "citrus",
+   "amber"
+  ],
+  "top": [
+   "champagne",
+   "strawberry",
+   "tangerine",
+   "blood orange",
+   "rose"
+  ],
+  "heart": [
+   "gardenia",
+   "jasmine",
+   "vanilla orchid"
+  ],
+  "base": [
+   "amber",
+   "sandalwood",
+   "chestnut"
+  ],
+  "seasons": [
+   "spring",
+   "summer",
+   "autumn"
+  ],
+  "occasions": [
+   "daily",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/haya"
+ },
+ {
+  "id": "lattafa-atheeri",
+  "brand": "Lattafa",
+  "name": "Atheeri",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Floral",
+  "accords": [
+   "floral",
+   "fresh",
+   "sweet",
+   "vanilla",
+   "woody"
+  ],
+  "top": [
+   "passion flower",
+   "dew drop"
+  ],
+  "heart": [
+   "orchid",
+   "jasmine"
+  ],
+  "base": [
+   "vanilla",
+   "amberwood"
+  ],
+  "seasons": [
+   "spring",
+   "summer"
+  ],
+  "occasions": [
+   "daily",
+   "office"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/atheeri"
+ },
+ {
+  "id": "lattafa-teriaq",
+  "brand": "Lattafa",
+  "name": "Teriaq",
+  "concentration": "Eau de Parfum",
+  "gender": "unisex",
+  "family": "Gourmand",
+  "accords": [
+   "gourmand",
+   "sweet",
+   "leather",
+   "fruity",
+   "vanilla"
+  ],
+  "top": [
+   "caramel",
+   "bitter almond",
+   "apricot",
+   "pink pepper"
+  ],
+  "heart": [
+   "honey",
+   "rhubarb",
+   "white flowers",
+   "rose"
+  ],
+  "base": [
+   "leather",
+   "vanilla",
+   "musk",
+   "vetiver",
+   "labdanum"
+  ],
+  "seasons": [
+   "autumn",
+   "winter"
+  ],
+  "occasions": [
+   "evening",
+   "date"
+  ],
+  "priceTier": 1,
+  "comparedTo": null,
+  "source": "https://www.lattafa-usa.com/products/teriaq"
+ }
+]

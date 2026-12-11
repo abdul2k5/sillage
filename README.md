@@ -8,6 +8,8 @@ season, occasion or note. Find similar scents and cheaper alternatives, compare 
 three side by side, and keep a shortlist. The assistant does all of this from chat, and
 other agent websites can ask it too.
 
+**Live:** https://sillage-fragrance-finder.netlify.app
+
 ## What makes it agentic
 
 - **The assistant uses the site's own functions.** It searches, matches and compares by
@@ -119,6 +121,11 @@ compatible hosts: CORS on the public files, and a locked-down Content-Security-P
 `runtime/sandbox-worker.js`. Do not block framing for `bridge/`: other sites load
 `bridge/action-bridge.html` in a hidden frame. Use HTTPS.
 
+The live site is deployed with Netlify's "Drop files to deploy". Drops skip folders whose
+names start with a dot, so build the zip with `tools/make_drop_zip.sh`: it leaves out tests and
+tools and adds a copy of `.well-known/` as `well-known/`, which `_redirects` serves at
+`/.well-known/`. A Git-connected deploy needs neither.
+
 To list the site where others can find it, open a pull request on the
 [list of agentic websites](https://github.com/cognizant-ai-labs/agentic-web/blob/main/docs/agentic_websites.md).
 
@@ -142,7 +149,9 @@ To list the site where others can find it, open a pull request on the
 | `runtime/` | The browser runtime, unchanged |
 | `tests/` | Node tests |
 | `_headers` | Headers for Netlify |
+| `_redirects` | Serves `/.well-known/` from the drop zip's `well-known/` copy |
 | `tools/serve_site.mjs` | Local server with the right headers |
+| `tools/make_drop_zip.sh` | Builds the zip for a Netlify drag-and-drop deploy |
 
 ## Limits
 

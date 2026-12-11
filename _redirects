@@ -1,0 +1,4 @@
+# Netlify's drag-and-drop deploys skip folders whose names start with a dot, so the drop zip
+# (tools/make_drop_zip.sh) also carries a copy in well-known/. Real files win over this rule,
+# so a Git deploy that includes .well-known/ serves those directly.
+/.well-known/*  /well-known/:splat  200
